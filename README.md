@@ -107,3 +107,12 @@ writes the line without it.
 ## Licence
 
 MIT. Use it, change it, ship it.
+
+## AI Job Search (vendored)
+
+[`ai-job-search/`](ai-job-search/) is a copy of
+[ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)
+(commit `b30cd21`, MIT). Its three skills are also installed at the repo root in `.claude/skills/`:
+`job-application-assistant`, `job-scraper` (`/scrape`) and `upskill`. The slash commands
+(`/setup`, `/apply`, `/rank`, `/interview`, ...) and agents work when Claude Code runs inside
+`ai-job-search/`. Start with `cd ai-job-search && claude`, then `/setup`.
