@@ -1,0 +1,854 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1795955232.9961867,
+    "seen": 1795984514.1705558,
+    "ast_hash": "708c8da688014dc8153a499b07f71232",
+    "semantic_hash": "708c8da688014dc8153a499b07f71232"
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1795955232.9983253,
+    "seen": 1795984514.170565,
+    "ast_hash": "89f00a510590c3a33c76d0b96aba9c1f",
+    "semantic_hash": "89f00a510590c3a33c76d0b96aba9c1f"
+  },
+  "ai-job-search/.github/FUNDING.yml": {
+    "mtime": 1795955233.0559027,
+    "seen": 1795984514.1705685,
+    "ast_hash": "0ebac8dc603ca410c6263b4597b7722c",
+    "semantic_hash": "0ebac8dc603ca410c6263b4597b7722c"
+  },
+  "ai-job-search/.github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1795955233.0562532,
+    "seen": 1795984514.1705701,
+    "ast_hash": "a025f6a5110cc28c560a08f124e1405f",
+    "semantic_hash": "a025f6a5110cc28c560a08f124e1405f"
+  },
+  "ai-job-search/.github/workflows/ci.yml": {
+    "mtime": 1795955233.0562532,
+    "seen": 1795984514.1705718,
+    "ast_hash": "9cde9353ae3775b8aae663fe6ff5b654",
+    "semantic_hash": "9cde9353ae3775b8aae663fe6ff5b654"
+  },
+  "ai-job-search/.github/workflows/pr-title.yml": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.1705732,
+    "ast_hash": "1ad9289ce2bbdad5e6e1d11eff8b5759",
+    "semantic_hash": "1ad9289ce2bbdad5e6e1d11eff8b5759"
+  },
+  "ai-job-search/.github/workflows/release.yml": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.170575,
+    "ast_hash": "4eb5382247edfc6910dcbeae4bbd2df0",
+    "semantic_hash": "4eb5382247edfc6910dcbeae4bbd2df0"
+  },
+  "ai-job-search/.github/workflows/upstream-watch.yml": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.170576,
+    "ast_hash": "d2759a0f05b1f8e900e96f37d453cbac",
+    "semantic_hash": "d2759a0f05b1f8e900e96f37d453cbac"
+  },
+  "ai-job-search/cover_letters/cover.cls": {
+    "mtime": 1795955233.0713909,
+    "seen": 1795984514.1705778,
+    "ast_hash": "2170c595b75550c5cd59ab272691f6e7",
+    "semantic_hash": "2170c595b75550c5cd59ab272691f6e7"
+  },
+  "ai-job-search/salary_lookup.py": {
+    "mtime": 1795955233.0741982,
+    "seen": 1795984514.170579,
+    "ast_hash": "b0de1d3f3df61649944380ce2435def9",
+    "semantic_hash": "b0de1d3f3df61649944380ce2435def9"
+  },
+  "ai-job-search/tests/__init__.py": {
+    "mtime": 1795955233.0741982,
+    "seen": 1795984514.1705801,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": "68b329da9893e34099c7d8ad5cb9c940"
+  },
+  "ai-job-search/tests/_bash.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705818,
+    "ast_hash": "730906c661baad866834404d2dee4d82",
+    "semantic_hash": "730906c661baad866834404d2dee4d82"
+  },
+  "ai-job-search/tests/_upstream.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170583,
+    "ast_hash": "4eb9f55f58a354b051e1502ca948c716",
+    "semantic_hash": "4eb9f55f58a354b051e1502ca948c716"
+  },
+  "ai-job-search/tests/test_add_portal_command.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170584,
+    "ast_hash": "d7f36c72b0492d5ceedc4ea7a9f582a0",
+    "semantic_hash": "d7f36c72b0492d5ceedc4ea7a9f582a0"
+  },
+  "ai-job-search/tests/test_add_template_build_dir.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705856,
+    "ast_hash": "bf3678152cb6cc93d90b63c2fa066f7d",
+    "semantic_hash": "bf3678152cb6cc93d90b63c2fa066f7d"
+  },
+  "ai-job-search/tests/test_apply_host_check.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705866,
+    "ast_hash": "aaa22b20d91936b6524d713a2a4bd4e8",
+    "semantic_hash": "aaa22b20d91936b6524d713a2a4bd4e8"
+  },
+  "ai-job-search/tests/test_apply_page_count.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170588,
+    "ast_hash": "00003817cc16a9f500a616a6f002dabd",
+    "semantic_hash": "00003817cc16a9f500a616a6f002dabd"
+  },
+  "ai-job-search/tests/test_apply_records_application.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705894,
+    "ast_hash": "5a8c95443dc8cee7b68c8f7570a69f11",
+    "semantic_hash": "5a8c95443dc8cee7b68c8f7570a69f11"
+  },
+  "ai-job-search/tests/test_bash.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705906,
+    "ast_hash": "493eb4b08608eb271b7ae696f3d29066",
+    "semantic_hash": "493eb4b08608eb271b7ae696f3d29066"
+  },
+  "ai-job-search/tests/test_changelog_structure.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170592,
+    "ast_hash": "0add11c012a2a53b4106e7a8d4aaaee7",
+    "semantic_hash": "0add11c012a2a53b4106e7a8d4aaaee7"
+  },
+  "ai-job-search/tests/test_check_framework_version.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705935,
+    "ast_hash": "05781946b0f1662d46f8993e141d7c27",
+    "semantic_hash": "05781946b0f1662d46f8993e141d7c27"
+  },
+  "ai-job-search/tests/test_check_upstream_updates.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705945,
+    "ast_hash": "c7d8c883e6a013f98e67744bcb869193",
+    "semantic_hash": "c7d8c883e6a013f98e67744bcb869193"
+  },
+  "ai-job-search/tests/test_company_research_cache.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705966,
+    "ast_hash": "486d6062c8a97e838920b804dc222646",
+    "semantic_hash": "486d6062c8a97e838920b804dc222646"
+  },
+  "ai-job-search/tests/test_convert_salary_excel.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705978,
+    "ast_hash": "1d1341c627f9d6a1fc9a4e78bdec705d",
+    "semantic_hash": "1d1341c627f9d6a1fc9a4e78bdec705d"
+  },
+  "ai-job-search/tests/test_convert_salary_excel_integration.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1705992,
+    "ast_hash": "a894d67eff9fac4c635799d7dcb3f28e",
+    "semantic_hash": "a894d67eff9fac4c635799d7dcb3f28e"
+  },
+  "ai-job-search/tests/test_expand_command.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706004,
+    "ast_hash": "565c9e06df59135ebd63785230ebc802",
+    "semantic_hash": "565c9e06df59135ebd63785230ebc802"
+  },
+  "ai-job-search/tests/test_fetch_page.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706014,
+    "ast_hash": "e3e4c028472b48b5c410db727089e12c",
+    "semantic_hash": "e3e4c028472b48b5c410db727089e12c"
+  },
+  "ai-job-search/tests/test_gmail_sync_command.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706028,
+    "ast_hash": "aca2c17efa72e88a9df452e6c5208fea",
+    "semantic_hash": "aca2c17efa72e88a9df452e6c5208fea"
+  },
+  "ai-job-search/tests/test_html_report_command.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706038,
+    "ast_hash": "924fa4fe8c09a7798d1abc57fbdc3321",
+    "semantic_hash": "924fa4fe8c09a7798d1abc57fbdc3321"
+  },
+  "ai-job-search/tests/test_install_portal_clis.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170605,
+    "ast_hash": "032773aa2458c27183f95c352e10f9c5",
+    "semantic_hash": "032773aa2458c27183f95c352e10f9c5"
+  },
+  "ai-job-search/tests/test_install_portal_hooks.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706066,
+    "ast_hash": "70d65bcde0d886b84624feb025cf5bbc",
+    "semantic_hash": "70d65bcde0d886b84624feb025cf5bbc"
+  },
+  "ai-job-search/tests/test_job_key.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.1706076,
+    "ast_hash": "74f7920ac0e980b3ad0c4c78f1ba5aea",
+    "semantic_hash": "74f7920ac0e980b3ad0c4c78f1ba5aea"
+  },
+  "ai-job-search/tests/test_latex_guidance.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170609,
+    "ast_hash": "80f314b20120dd4bc8dcb25581940868",
+    "semantic_hash": "80f314b20120dd4bc8dcb25581940868"
+  },
+  "ai-job-search/tests/test_lint_skills.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.17061,
+    "ast_hash": "5b26e5b1ab329f98b52a3ed2162da462",
+    "semantic_hash": "5b26e5b1ab329f98b52a3ed2162da462"
+  },
+  "ai-job-search/tests/test_notion_sync_command.py": {
+    "mtime": 1795955233.0746596,
+    "seen": 1795984514.170618,
+    "ast_hash": "a91fbe15db2e0449369a8ef8f345d6f2",
+    "semantic_hash": "a91fbe15db2e0449369a8ef8f345d6f2"
+  },
+  "ai-job-search/tests/test_onboarding_privacy.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706195,
+    "ast_hash": "562f6c788475365f9431494b33c038ec",
+    "semantic_hash": "562f6c788475365f9431494b33c038ec"
+  },
+  "ai-job-search/tests/test_outcome_followup.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706204,
+    "ast_hash": "4188dd762fadc48242e5d8f29854a25c",
+    "semantic_hash": "4188dd762fadc48242e5d8f29854a25c"
+  },
+  "ai-job-search/tests/test_outcome_stale.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706219,
+    "ast_hash": "d5aa2a3327b6b7e1655c93eaeac96256",
+    "semantic_hash": "d5aa2a3327b6b7e1655c93eaeac96256"
+  },
+  "ai-job-search/tests/test_page_decode.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706233,
+    "ast_hash": "35b3561061c85f0a30e136115e57217d",
+    "semantic_hash": "35b3561061c85f0a30e136115e57217d"
+  },
+  "ai-job-search/tests/test_placeholder_integrity.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706245,
+    "ast_hash": "1624c69ddd81f00150ac17f77e60cd8e",
+    "semantic_hash": "1624c69ddd81f00150ac17f77e60cd8e"
+  },
+  "ai-job-search/tests/test_posting_gate_wiring.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706254,
+    "ast_hash": "b6a16a39b39ab7ab601514f11d2f3996",
+    "semantic_hash": "b6a16a39b39ab7ab601514f11d2f3996"
+  },
+  "ai-job-search/tests/test_posting_guard.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706269,
+    "ast_hash": "f25fad51f448a9b2b3bf819f2398ee3a",
+    "semantic_hash": "f25fad51f448a9b2b3bf819f2398ee3a"
+  },
+  "ai-job-search/tests/test_python_command_specs.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170628,
+    "ast_hash": "fcc7b5eb569ecfff7eebc45f6316321b",
+    "semantic_hash": "fcc7b5eb569ecfff7eebc45f6316321b"
+  },
+  "ai-job-search/tests/test_rank_command.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706305,
+    "ast_hash": "57c03ac24b514bfdbdabf6038e904138",
+    "semantic_hash": "57c03ac24b514bfdbdabf6038e904138"
+  },
+  "ai-job-search/tests/test_rank_rounding_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706316,
+    "ast_hash": "9b27855f65d2d7068e8ac96617a7c5cd",
+    "semantic_hash": "9b27855f65d2d7068e8ac96617a7c5cd"
+  },
+  "ai-job-search/tests/test_rank_state.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706326,
+    "ast_hash": "bd65f13d570d0b494da0261a4e286656",
+    "semantic_hash": "bd65f13d570d0b494da0261a4e286656"
+  },
+  "ai-job-search/tests/test_readme_assets.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170634,
+    "ast_hash": "b5aca28fbe77cb17690255742d030b07",
+    "semantic_hash": "b5aca28fbe77cb17690255742d030b07"
+  },
+  "ai-job-search/tests/test_release_workflow.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170635,
+    "ast_hash": "87f3e2fb7801cf32278b392b63f5d9f7",
+    "semantic_hash": "87f3e2fb7801cf32278b392b63f5d9f7"
+  },
+  "ai-job-search/tests/test_reset_command.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170636,
+    "ast_hash": "7c0edca9e30a1cf64d61251ed20549b7",
+    "semantic_hash": "7c0edca9e30a1cf64d61251ed20549b7"
+  },
+  "ai-job-search/tests/test_reset_documents.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706374,
+    "ast_hash": "9f39530977a9d11644d8aa0d726579a9",
+    "semantic_hash": "9f39530977a9d11644d8aa0d726579a9"
+  },
+  "ai-job-search/tests/test_robots_check.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706386,
+    "ast_hash": "2ea852a54990b9e5466225266900a91b",
+    "semantic_hash": "2ea852a54990b9e5466225266900a91b"
+  },
+  "ai-job-search/tests/test_salary_baseline_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706398,
+    "ast_hash": "7934939b53a4641a7f1bf1c5d09be657",
+    "semantic_hash": "7934939b53a4641a7f1bf1c5d09be657"
+  },
+  "ai-job-search/tests/test_salary_chartsheet_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706412,
+    "ast_hash": "5c0e3487f8bd5ac6a191fa11fc7c87d6",
+    "semantic_hash": "5c0e3487f8bd5ac6a191fa11fc7c87d6"
+  },
+  "ai-job-search/tests/test_salary_combined_city_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706424,
+    "ast_hash": "638c4309244d627ca2652bd66c861a6b",
+    "semantic_hash": "638c4309244d627ca2652bd66c861a6b"
+  },
+  "ai-job-search/tests/test_salary_company_header_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706438,
+    "ast_hash": "d479fa179867f3960e0db8bae6f8d39f",
+    "semantic_hash": "d479fa179867f3960e0db8bae6f8d39f"
+  },
+  "ai-job-search/tests/test_salary_count_only_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706448,
+    "ast_hash": "26470371bda2374bc22eb6705f36389b",
+    "semantic_hash": "26470371bda2374bc22eb6705f36389b"
+  },
+  "ai-job-search/tests/test_salary_empty_company_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170646,
+    "ast_hash": "db3b636a8cf1999f83719a50897bb967",
+    "semantic_hash": "db3b636a8cf1999f83719a50897bb967"
+  },
+  "ai-job-search/tests/test_salary_grouping_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706476,
+    "ast_hash": "bac21ce8557c772462f197323041eb41",
+    "semantic_hash": "bac21ce8557c772462f197323041eb41"
+  },
+  "ai-job-search/tests/test_salary_lookup.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706488,
+    "ast_hash": "f9f5d09b13f7a1cf82749af6eb2cbca3",
+    "semantic_hash": "f9f5d09b13f7a1cf82749af6eb2cbca3"
+  },
+  "ai-job-search/tests/test_salary_metadata_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.17065,
+    "ast_hash": "93869b5a36452aaa31d6ae2da2646a83",
+    "semantic_hash": "93869b5a36452aaa31d6ae2da2646a83"
+  },
+  "ai-job-search/tests/test_salary_nonfinite_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706514,
+    "ast_hash": "041e9d58d801e5469f4e05dafeb7416e",
+    "semantic_hash": "041e9d58d801e5469f4e05dafeb7416e"
+  },
+  "ai-job-search/tests/test_salary_notes_sheet_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706526,
+    "ast_hash": "d753d0f4698d559e39f4606b1d1579dd",
+    "semantic_hash": "d753d0f4698d559e39f4606b1d1579dd"
+  },
+  "ai-job-search/tests/test_salary_unicode_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706536,
+    "ast_hash": "c1e6b0e3bde87504e64cf0f71db67568",
+    "semantic_hash": "c1e6b0e3bde87504e64cf0f71db67568"
+  },
+  "ai-job-search/tests/test_salary_wrapped_header_cli.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170655,
+    "ast_hash": "cbd2d2c9924f4f2ded87d51d1e2867d1",
+    "semantic_hash": "cbd2d2c9924f4f2ded87d51d1e2867d1"
+  },
+  "ai-job-search/tests/test_scrape_contract.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170656,
+    "ast_hash": "3904dea2367dd298d5955252a1618ede",
+    "semantic_hash": "3904dea2367dd298d5955252a1618ede"
+  },
+  "ai-job-search/tests/test_scrape_provenance.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170657,
+    "ast_hash": "ad9de13825656a95c68918b2ff52f594",
+    "semantic_hash": "ad9de13825656a95c68918b2ff52f594"
+  },
+  "ai-job-search/tests/test_scrape_seen_jobs_path.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170658,
+    "ast_hash": "40ca0f596e26bcdc3bbd19375150ddab",
+    "semantic_hash": "40ca0f596e26bcdc3bbd19375150ddab"
+  },
+  "ai-job-search/tests/test_scrape_state.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706593,
+    "ast_hash": "f3463f9057095b18e48b4fb8cf2cfd5f",
+    "semantic_hash": "f3463f9057095b18e48b4fb8cf2cfd5f"
+  },
+  "ai-job-search/tests/test_security_guards.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706603,
+    "ast_hash": "1ea60e8b337d24fa90508f9f675c446b",
+    "semantic_hash": "1ea60e8b337d24fa90508f9f675c446b"
+  },
+  "ai-job-search/tests/test_setup_command.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706614,
+    "ast_hash": "ca8f3b41df1c0eda31a354af261c641e",
+    "semantic_hash": "ca8f3b41df1c0eda31a354af261c641e"
+  },
+  "ai-job-search/tests/test_setup_tinytex.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706624,
+    "ast_hash": "e1a3708a03d018b8b69e4273fb523fbc",
+    "semantic_hash": "e1a3708a03d018b8b69e4273fb523fbc"
+  },
+  "ai-job-search/tests/test_tools_utf8_output.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706636,
+    "ast_hash": "e5c55eb181a139c3afc5d76eb7c03087",
+    "semantic_hash": "e5c55eb181a139c3afc5d76eb7c03087"
+  },
+  "ai-job-search/tests/test_tracker_notes_csv_safe.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706648,
+    "ast_hash": "22daa2a1cd011ff8fa0559113a6f8374",
+    "semantic_hash": "22daa2a1cd011ff8fa0559113a6f8374"
+  },
+  "ai-job-search/tests/test_tracker_status_vocab.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706657,
+    "ast_hash": "36930d11072fefd45453d200d2bbae95",
+    "semantic_hash": "36930d11072fefd45453d200d2bbae95"
+  },
+  "ai-job-search/tests/test_untrusted_input_rules.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170667,
+    "ast_hash": "50375e1b7bf44b2ad869ccd733689007",
+    "semantic_hash": "50375e1b7bf44b2ad869ccd733689007"
+  },
+  "ai-job-search/tests/test_upskill_skill.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.1706681,
+    "ast_hash": "a9ce95791cafd3bd6d3f288b2be734b3",
+    "semantic_hash": "a9ce95791cafd3bd6d3f288b2be734b3"
+  },
+  "ai-job-search/tests/test_upstream_checkout.py": {
+    "mtime": 1795955233.0753908,
+    "seen": 1795984514.170669,
+    "ast_hash": "b372e9360e593640817d77c8cc9f17e9",
+    "semantic_hash": "b372e9360e593640817d77c8cc9f17e9"
+  },
+  "ai-job-search/tests/test_upstream_crossrefs.py": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.17067,
+    "ast_hash": "85599b061d8e385504581f86064e0a38",
+    "semantic_hash": "85599b061d8e385504581f86064e0a38"
+  },
+  "ai-job-search/tests/test_upstream_triage.py": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.170671,
+    "ast_hash": "f0131ec0200447e55dd47b388b166d35",
+    "semantic_hash": "f0131ec0200447e55dd47b388b166d35"
+  },
+  "ai-job-search/tests/test_verify_layout.py": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.1706727,
+    "ast_hash": "3df3b71caf96954e70fd254dd34d827a",
+    "semantic_hash": "3df3b71caf96954e70fd254dd34d827a"
+  },
+  "ai-job-search/tests/test_verify_pdf.py": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.1706736,
+    "ast_hash": "dd568d9ab42c1752146f0d144dcd2805",
+    "semantic_hash": "dd568d9ab42c1752146f0d144dcd2805"
+  },
+  "ai-job-search/tests/test_workflow_hardening.py": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.170675,
+    "ast_hash": "2f6f6890b817546cf2ad684991c6e596",
+    "semantic_hash": "2f6f6890b817546cf2ad684991c6e596"
+  },
+  "ai-job-search/tools/check_framework_version.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706762,
+    "ast_hash": "a470326e80fa087e0cae288501fc5189",
+    "semantic_hash": "a470326e80fa087e0cae288501fc5189"
+  },
+  "ai-job-search/tools/check_upstream_updates.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706774,
+    "ast_hash": "6d93c09728099fd7b6ac58dbfcc39be7",
+    "semantic_hash": "6d93c09728099fd7b6ac58dbfcc39be7"
+  },
+  "ai-job-search/tools/convert_salary_excel.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706786,
+    "ast_hash": "deb88e4f1209ddb68bbd2ce8981774a0",
+    "semantic_hash": "deb88e4f1209ddb68bbd2ce8981774a0"
+  },
+  "ai-job-search/tools/fetch_page.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706798,
+    "ast_hash": "f0c1ac762152f3ae5b596de659af75cb",
+    "semantic_hash": "f0c1ac762152f3ae5b596de659af75cb"
+  },
+  "ai-job-search/tools/html_report.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706827,
+    "ast_hash": "9d86807073f0087063ab4afcf3b70674",
+    "semantic_hash": "9d86807073f0087063ab4afcf3b70674"
+  },
+  "ai-job-search/tools/install_portal_clis.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706839,
+    "ast_hash": "042eb9534c6afb7cde32be854573280d",
+    "semantic_hash": "042eb9534c6afb7cde32be854573280d"
+  },
+  "ai-job-search/tools/job_key.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706853,
+    "ast_hash": "8804f9cb4e168afe5ebe6cdf995745ca",
+    "semantic_hash": "8804f9cb4e168afe5ebe6cdf995745ca"
+  },
+  "ai-job-search/tools/lint_skills.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706862,
+    "ast_hash": "76653f7877c2454ee64a8de23c5bf214",
+    "semantic_hash": "76653f7877c2454ee64a8de23c5bf214"
+  },
+  "ai-job-search/tools/page_decode.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706872,
+    "ast_hash": "31899afca174ee6a947290accc0c45a5",
+    "semantic_hash": "31899afca174ee6a947290accc0c45a5"
+  },
+  "ai-job-search/tools/posting_guard.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706886,
+    "ast_hash": "a44e016c55dcd436998912bd862e6b63",
+    "semantic_hash": "a44e016c55dcd436998912bd862e6b63"
+  },
+  "ai-job-search/tools/rank_state.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706898,
+    "ast_hash": "9cd9563f7135003027c7bcb17380f79d",
+    "semantic_hash": "9cd9563f7135003027c7bcb17380f79d"
+  },
+  "ai-job-search/tools/report_data.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706908,
+    "ast_hash": "7922a61fbe0685ca88c75037cb2714a8",
+    "semantic_hash": "7922a61fbe0685ca88c75037cb2714a8"
+  },
+  "ai-job-search/tools/robots_check.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706917,
+    "ast_hash": "27e7d062abe7246ddac924b3d129f28f",
+    "semantic_hash": "27e7d062abe7246ddac924b3d129f28f"
+  },
+  "ai-job-search/tools/scrape_state.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.170693,
+    "ast_hash": "1ca43d1dc6c0f5ed9c67311e1ea86463",
+    "semantic_hash": "1ca43d1dc6c0f5ed9c67311e1ea86463"
+  },
+  "ai-job-search/tools/security_guards.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.170694,
+    "ast_hash": "4fa343b224918ca97cb7d3a84173e4ea",
+    "semantic_hash": "4fa343b224918ca97cb7d3a84173e4ea"
+  },
+  "ai-job-search/tools/upstream_triage.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.170695,
+    "ast_hash": "c9d4d1d5ed806f7c08d261a971aae8cc",
+    "semantic_hash": "c9d4d1d5ed806f7c08d261a971aae8cc"
+  },
+  "ai-job-search/tools/verify_layout.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706965,
+    "ast_hash": "bbf8c83a31aa64dd7e22cf1801da2402",
+    "semantic_hash": "bbf8c83a31aa64dd7e22cf1801da2402"
+  },
+  "ai-job-search/tools/verify_pdf.py": {
+    "mtime": 1795955233.081158,
+    "seen": 1795984514.1706975,
+    "ast_hash": "4f62001bc0f7dfb18549df6511dedb27",
+    "semantic_hash": "4f62001bc0f7dfb18549df6511dedb27"
+  },
+  "openjarvis-claude-render/render.yaml": {
+    "mtime": 1795983839.306066,
+    "seen": 1795984514.1706984,
+    "ast_hash": "f46201301d9872f49094ff909c750966",
+    "semantic_hash": "f46201301d9872f49094ff909c750966"
+  },
+  "skills-lock.json": {
+    "mtime": 1795983839.306066,
+    "seen": 1795984514.1706998,
+    "ast_hash": "3e10c122fe8d39cd251546e81bdbafd6",
+    "semantic_hash": "3e10c122fe8d39cd251546e81bdbafd6"
+  },
+  "skills/yt-chapters/chapters.py": {
+    "mtime": 1795955233.083836,
+    "seen": 1795984514.1707008,
+    "ast_hash": "13f7858ffa2056ca3275f83dc5d2a20e",
+    "semantic_hash": "13f7858ffa2056ca3275f83dc5d2a20e"
+  },
+  "skills/yt-edit/deadair.py": {
+    "mtime": 1795955233.0839908,
+    "seen": 1795984514.1707017,
+    "ast_hash": "c0df1c65f7bdffec3673ce5913521e52",
+    "semantic_hash": "c0df1c65f7bdffec3673ce5913521e52"
+  },
+  "skills/yt-package/title.py": {
+    "mtime": 1795955233.0841055,
+    "seen": 1795984514.170703,
+    "ast_hash": "e96e4c05769a48225e88a0b9a0011b90",
+    "semantic_hash": "e96e4c05769a48225e88a0b9a0011b90"
+  },
+  "skills/yt-retention/retention.py": {
+    "mtime": 1795955233.0842805,
+    "seen": 1795984514.1707044,
+    "ast_hash": "52fed2d9c5245f23a7cb28beeffb2ceb",
+    "semantic_hash": "52fed2d9c5245f23a7cb28beeffb2ceb"
+  },
+  "skills/yt-script/hooks.json": {
+    "mtime": 1795955233.0843947,
+    "seen": 1795984514.1707056,
+    "ast_hash": "db0e936b1818f584ca3716cc6aac910a",
+    "semantic_hash": "db0e936b1818f584ca3716cc6aac910a"
+  },
+  "skills/yt-script/hookscore.py": {
+    "mtime": 1795955233.0843947,
+    "seen": 1795984514.170707,
+    "ast_hash": "564dd86023bdfc85a0cc3a84cd0996e1",
+    "semantic_hash": "564dd86023bdfc85a0cc3a84cd0996e1"
+  },
+  "skills/yt-viral/swipe.py": {
+    "mtime": 1795955233.084759,
+    "seen": 1795984514.1707082,
+    "ast_hash": "d072b601f331554b5dcc9894df0f2ac2",
+    "semantic_hash": "d072b601f331554b5dcc9894df0f2ac2"
+  },
+  "CLAUDE.md": {
+    "mtime": 1795983881.1331036,
+    "seen": 1795984514.1707091,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": "dfe5fa7939121e96d61b54077cc9ab84"
+  },
+  "README.md": {
+    "mtime": 1795955233.0514483,
+    "seen": 1795984514.1707106,
+    "ast_hash": "d2193326b932e0f59c6ab87f9dff0db1",
+    "semantic_hash": "d2193326b932e0f59c6ab87f9dff0db1"
+  },
+  "ai-job-search/.github/ISSUE_TEMPLATE/bug-report.md": {
+    "mtime": 1795955233.0562062,
+    "seen": 1795984514.1707118,
+    "ast_hash": "7106e2df9df5b15ca456ea275a2eb89e",
+    "semantic_hash": "7106e2df9df5b15ca456ea275a2eb89e"
+  },
+  "ai-job-search/.github/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1795955233.0562532,
+    "seen": 1795984514.170713,
+    "ast_hash": "ad372c51a3b7f5d79838991e47018873",
+    "semantic_hash": "ad372c51a3b7f5d79838991e47018873"
+  },
+  "ai-job-search/.github/upstream-wontport.txt": {
+    "mtime": 1795955233.0562532,
+    "seen": 1795984514.1707141,
+    "ast_hash": "6a0efa1ed6a19bbc0a0fcb7601418cbe",
+    "semantic_hash": "6a0efa1ed6a19bbc0a0fcb7601418cbe"
+  },
+  "ai-job-search/AGENTS.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.170715,
+    "ast_hash": "c3357e8d91b6558e6dea6fc35cfe8a0f",
+    "semantic_hash": "c3357e8d91b6558e6dea6fc35cfe8a0f"
+  },
+  "ai-job-search/CHANGELOG.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.1707165,
+    "ast_hash": "ea68218e006442ba5773d4a5d49e1671",
+    "semantic_hash": "ea68218e006442ba5773d4a5d49e1671"
+  },
+  "ai-job-search/CLAUDE.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.1707177,
+    "ast_hash": "6e0e5e1d2148cb6b1c323b5edce20326",
+    "semantic_hash": "6e0e5e1d2148cb6b1c323b5edce20326"
+  },
+  "ai-job-search/CONTRIBUTING.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.170719,
+    "ast_hash": "f994c4c122970cfe82873fd7a6942a29",
+    "semantic_hash": "f994c4c122970cfe82873fd7a6942a29"
+  },
+  "ai-job-search/README.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.17072,
+    "ast_hash": "12f0c2ae5a44be86b6b6e114a454b274",
+    "semantic_hash": "12f0c2ae5a44be86b6b6e114a454b274"
+  },
+  "ai-job-search/SECURITY.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.1707213,
+    "ast_hash": "ea2b7557f8764b0553ab482ec36596a5",
+    "semantic_hash": "ea2b7557f8764b0553ab482ec36596a5"
+  },
+  "ai-job-search/SETUP.md": {
+    "mtime": 1795955233.0564747,
+    "seen": 1795984514.1707225,
+    "ast_hash": "ddde10e327e7684ebd927b8d4e8b1b69",
+    "semantic_hash": "ddde10e327e7684ebd927b8d4e8b1b69"
+  },
+  "ai-job-search/documents/README.md": {
+    "mtime": 1795955233.0713909,
+    "seen": 1795984514.170724,
+    "ast_hash": "494c8b0f593835da23f79cf6225d5203",
+    "semantic_hash": "494c8b0f593835da23f79cf6225d5203"
+  },
+  "ai-job-search/templates/README.md": {
+    "mtime": 1795955233.0741982,
+    "seen": 1795984514.1707249,
+    "ast_hash": "1b0c31a3e783136c3df2b8766905b7ea",
+    "semantic_hash": "1b0c31a3e783136c3df2b8766905b7ea"
+  },
+  "ai-job-search/tools/README_SALARY_TOOL.md": {
+    "mtime": 1795955233.0793908,
+    "seen": 1795984514.1707258,
+    "ast_hash": "ef44c6ff66fe55284d846399ffe2402f",
+    "semantic_hash": "ef44c6ff66fe55284d846399ffe2402f"
+  },
+  "openjarvis-claude-render/README.md": {
+    "mtime": 1795983839.3058023,
+    "seen": 1795984514.1707273,
+    "ast_hash": "b2a8fc6952054b722fc6b10f10bdc163",
+    "semantic_hash": "b2a8fc6952054b722fc6b10f10bdc163"
+  },
+  "skills/yt-audit/SKILL.md": {
+    "mtime": 1795955233.0837262,
+    "seen": 1795984514.1707282,
+    "ast_hash": "960363f1d3039df2dac682db797038dc",
+    "semantic_hash": "960363f1d3039df2dac682db797038dc"
+  },
+  "skills/yt-chapters/SKILL.md": {
+    "mtime": 1795955233.0837262,
+    "seen": 1795984514.1707296,
+    "ast_hash": "e383aa4370f83b9bf8c96e7ed4331b3e",
+    "semantic_hash": "e383aa4370f83b9bf8c96e7ed4331b3e"
+  },
+  "skills/yt-comment/SKILL.md": {
+    "mtime": 1795955233.083836,
+    "seen": 1795984514.1707308,
+    "ast_hash": "0352cefa1ec5494a089cbbe3b32065d3",
+    "semantic_hash": "0352cefa1ec5494a089cbbe3b32065d3"
+  },
+  "skills/yt-edit/SKILL.md": {
+    "mtime": 1795955233.083836,
+    "seen": 1795984514.170732,
+    "ast_hash": "b421a7a04268156cace16a6b84b9bde1",
+    "semantic_hash": "b421a7a04268156cace16a6b84b9bde1"
+  },
+  "skills/yt-package/SKILL.md": {
+    "mtime": 1795955233.0839908,
+    "seen": 1795984514.1707332,
+    "ast_hash": "448676d6b9fce42328bc85fcf78dd6be",
+    "semantic_hash": "448676d6b9fce42328bc85fcf78dd6be"
+  },
+  "skills/yt-plan/SKILL.md": {
+    "mtime": 1795955233.0841055,
+    "seen": 1795984514.1707344,
+    "ast_hash": "cbdf6192d14edbaea1abd58baa93a8aa",
+    "semantic_hash": "cbdf6192d14edbaea1abd58baa93a8aa"
+  },
+  "skills/yt-retention/SKILL.md": {
+    "mtime": 1795955233.0841055,
+    "seen": 1795984514.1707356,
+    "ast_hash": "3bf402a677506f15c8e004931fb9c805",
+    "semantic_hash": "3bf402a677506f15c8e004931fb9c805"
+  },
+  "skills/yt-script/SKILL.md": {
+    "mtime": 1795955233.0842805,
+    "seen": 1795984514.1707366,
+    "ast_hash": "4455d29fe7e0e8889c9d8c61f1cd013d",
+    "semantic_hash": "4455d29fe7e0e8889c9d8c61f1cd013d"
+  },
+  "skills/yt-seo/SKILL.md": {
+    "mtime": 1795955233.0843947,
+    "seen": 1795984514.1707377,
+    "ast_hash": "d17f25fb64b99be72c1aafb2c780df27",
+    "semantic_hash": "d17f25fb64b99be72c1aafb2c780df27"
+  },
+  "skills/yt-shorts/SKILL.md": {
+    "mtime": 1795955233.0843947,
+    "seen": 1795984514.170739,
+    "ast_hash": "71eb864ef8a6c33cf99abfaa67f86222",
+    "semantic_hash": "71eb864ef8a6c33cf99abfaa67f86222"
+  },
+  "skills/yt-viral/SKILL.md": {
+    "mtime": 1795955233.0843947,
+    "seen": 1795984514.17074,
+    "ast_hash": "d758be7cf9098d8a64b11b83c3f35e45",
+    "semantic_hash": "d758be7cf9098d8a64b11b83c3f35e45"
+  },
+  "templates/voice.md": {
+    "mtime": 1795955233.084759,
+    "seen": 1795984514.1707413,
+    "ast_hash": "c93aa3fa26c47f99b6ee15252e5b740e",
+    "semantic_hash": "c93aa3fa26c47f99b6ee15252e5b740e"
+  },
+  "ai-job-search/assets/mascot/pip_flight_loop.gif": {
+    "mtime": 1795955233.0597203,
+    "seen": 1795984514.1707423,
+    "ast_hash": "c091eec7248bdc6558eaa3bd8d7d99d4",
+    "semantic_hash": "c091eec7248bdc6558eaa3bd8d7d99d4"
+  },
+  "ai-job-search/assets/readme/apply.svg": {
+    "mtime": 1795955233.0597203,
+    "seen": 1795984514.1707435,
+    "ast_hash": "cb42de9ea60570608f25a6a48215a1e3",
+    "semantic_hash": "cb42de9ea60570608f25a6a48215a1e3"
+  },
+  "ai-job-search/assets/readme/hero.svg": {
+    "mtime": 1795955233.060027,
+    "seen": 1795984514.1707447,
+    "ast_hash": "f78f08ccaf11b87f8a7ff7e6a914efa8",
+    "semantic_hash": "f78f08ccaf11b87f8a7ff7e6a914efa8"
+  },
+  "ai-job-search/assets/readme/letters.svg": {
+    "mtime": 1795955233.060027,
+    "seen": 1795984514.1707458,
+    "ast_hash": "6f684dc42eaa6edb6eb1a60e0cd9ba84",
+    "semantic_hash": "6f684dc42eaa6edb6eb1a60e0cd9ba84"
+  },
+  "ai-job-search/assets/readme/route.svg": {
+    "mtime": 1795955233.060027,
+    "seen": 1795984514.170747,
+    "ast_hash": "5d6d2beaf8eaa257b04fc9ef5fd07708",
+    "semantic_hash": "5d6d2beaf8eaa257b04fc9ef5fd07708"
+  }
+}
