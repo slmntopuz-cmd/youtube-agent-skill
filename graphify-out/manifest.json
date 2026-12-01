@@ -18,8 +18,8 @@
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/scripts/start-blender.sh": {
-    "mtime": 1796149596.6714623,
-    "seen": 1796149610.9808338,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.337576,
     "ast_hash": "b4c14574d1ff8dfed43041ba55fa9d2b",
     "semantic_hash": ""
   },
@@ -1248,9 +1248,9 @@
     "semantic_hash": ""
   },
   ".mcp.json": {
-    "mtime": 1796149577.263461,
-    "seen": 1796149610.981059,
-    "ast_hash": "fdeef280c976b3977ca8eb875ed9d2a2",
+    "mtime": 1796152065.9490364,
+    "seen": 1796152086.338062,
+    "ast_hash": "401520300cc8299f49511c033e0532a5",
     "semantic_hash": ""
   },
   "ai-job-search/.claude/settings.json": {
@@ -1908,50 +1908,50 @@
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/SKILL.md": {
-    "mtime": 1796149577.2394612,
-    "seen": 1796149610.9812021,
+    "mtime": 1796152029.7414298,
+    "seen": 1796152086.3383982,
     "ast_hash": "95127b293f3445cac80df3f1758ecc84",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/animation.md": {
-    "mtime": 1796149547.168552,
-    "seen": 1796149610.9812033,
+    "mtime": 1796152029.7448816,
+    "seen": 1796152086.338401,
     "ast_hash": "c7d20672187273b7c2465351a0d7daf5",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/bpy.md": {
-    "mtime": 1796149547.1686,
-    "seen": 1796149610.9812043,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.3384032,
     "ast_hash": "f9e50c55dbef36aa642f291a8a6e9e7b",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/level-design.md": {
-    "mtime": 1796149547.1686196,
-    "seen": 1796149610.9812052,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.3384056,
     "ast_hash": "34c05baa22f63555754bbd5d9191fc55",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/materials.md": {
-    "mtime": 1796149547.1686373,
-    "seen": 1796149610.981206,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.338408,
     "ast_hash": "f2b8dba8f7a716ff8849a1a34b396cef",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/retopology.md": {
-    "mtime": 1796149547.1686506,
-    "seen": 1796149610.9812071,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.3384104,
     "ast_hash": "f53c94d9e81cbb2da3829888cd5b10c7",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/rigging.md": {
-    "mtime": 1796149547.1686637,
-    "seen": 1796149610.981208,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.3384125,
     "ast_hash": "f5fcd557dff5c45f079d19d19b13a695",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/references/scene.md": {
-    "mtime": 1796149547.1686773,
-    "seen": 1796149610.9812093,
+    "mtime": 1796152029.7452767,
+    "seen": 1796152086.338415,
     "ast_hash": "7eb2a2d6a2a5cee92695f6e728afdd88",
     "semantic_hash": ""
   },
@@ -5025,6 +5025,306 @@
     "mtime": 1795984956.074635,
     "seen": 1796149610.9816759,
     "ast_hash": "e7e7597bde6612d2ac1a24d5b5590b18",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-watchlist/config.json": {
+    "mtime": 1796152065.9261055,
+    "seen": 1796152086.3383384,
+    "ast_hash": "207cbd5f675a95031b6de5aea3718a8b",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-watchlist/state.json": {
+    "mtime": 1796152065.9261158,
+    "seen": 1796152086.3383417,
+    "ast_hash": "447e6345dc54e45e987a35b84c11e15f",
+    "semantic_hash": ""
+  },
+  ".claude/agents/monetization-team.md": {
+    "mtime": 1796152065.922502,
+    "seen": 1796152086.3383815,
+    "ast_hash": "11c3ce4c0bce7143e9c4369fae792130",
+    "semantic_hash": ""
+  },
+  ".claude/agents/niche-scout.md": {
+    "mtime": 1796152065.9225552,
+    "seen": 1796152086.338384,
+    "ast_hash": "45481b01aa14e4dba2440c1ba1d0a8b2",
+    "semantic_hash": ""
+  },
+  ".claude/agents/packaging-team.md": {
+    "mtime": 1796152065.9225779,
+    "seen": 1796152086.3383858,
+    "ast_hash": "a40ebaa1e0fe11299acc99d282891c48",
+    "semantic_hash": ""
+  },
+  ".claude/agents/script-analyst.md": {
+    "mtime": 1796152065.9225938,
+    "seen": 1796152086.3383887,
+    "ast_hash": "bccea410e1afae61a572c24f0e8973a8",
+    "semantic_hash": ""
+  },
+  ".claude/agents/trend-analyst.md": {
+    "mtime": 1796152065.9226086,
+    "seen": 1796152086.3383915,
+    "ast_hash": "03df8060d090c4086940c67ca851ae1b",
+    "semantic_hash": ""
+  },
+  ".claude/agents/validator.md": {
+    "mtime": 1796152065.9226215,
+    "seen": 1796152086.3383937,
+    "ast_hash": "90f8e9e50eaa857079c19ae050bb17ca",
+    "semantic_hash": ""
+  },
+  ".claude/skills/audit-channel-risk/SKILL.md": {
+    "mtime": 1796152065.9160058,
+    "seen": 1796152086.3383956,
+    "ast_hash": "c5ee007f5f96114113965ac7fb9bf388",
+    "semantic_hash": ""
+  },
+  ".claude/skills/comment-mining/SKILL.md": {
+    "mtime": 1796152065.9162314,
+    "seen": 1796152086.3384678,
+    "ast_hash": "e0bfca25e4760678c1411e82181b8e53",
+    "semantic_hash": ""
+  },
+  ".claude/skills/niche-bending/SKILL.md": {
+    "mtime": 1796152065.9163768,
+    "seen": 1796152086.338809,
+    "ast_hash": "234e5bb3ba127b774f35aff6bb1685c0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/niche-finder/SKILL.md": {
+    "mtime": 1796152065.9164307,
+    "seen": 1796152086.3388119,
+    "ast_hash": "86bb6f9146b7450c5d9209247aa3f852",
+    "semantic_hash": ""
+  },
+  ".claude/skills/niche-validator/SKILL.md": {
+    "mtime": 1796152065.916465,
+    "seen": 1796152086.3388138,
+    "ast_hash": "2b994d72c08bf33a5ee86153cadcf6e3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/niche-watchlist/SKILL.md": {
+    "mtime": 1796152065.9167104,
+    "seen": 1796152086.3388155,
+    "ast_hash": "2d078d2866372c6fbe13b2d4a74625e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/revenue-maxxing/SKILL.md": {
+    "mtime": 1796152065.91707,
+    "seen": 1796152086.3394125,
+    "ast_hash": "3f624484f5d15afe890971b86319b4a3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-engineer-channel/SKILL.md": {
+    "mtime": 1796152065.917245,
+    "seen": 1796152086.339429,
+    "ast_hash": "c7fc17ccb78f6b8ce085ebf3a3cf1af4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-engineer-niche/SKILL.md": {
+    "mtime": 1796152065.917564,
+    "seen": 1796152086.3394313,
+    "ast_hash": "afef97796f8736f43333d5f9b607f7a9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/roast-channel/SKILL.md": {
+    "mtime": 1796152065.917809,
+    "seen": 1796152086.3394332,
+    "ast_hash": "b98afcd7fe269a53c15d689e9a5e5375",
+    "semantic_hash": ""
+  },
+  ".claude/skills/script-breakdown/SKILL.md": {
+    "mtime": 1796152065.9178615,
+    "seen": 1796152086.3394356,
+    "ast_hash": "419074248c5ea5389d312f64b33f3a48",
+    "semantic_hash": ""
+  },
+  ".claude/skills/sponsorship-prospecting/SKILL.md": {
+    "mtime": 1796152065.9178972,
+    "seen": 1796152086.339443,
+    "ast_hash": "939c1de3d6a728e00ea337a32bea06bd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/thumbnail-concepts/SKILL.md": {
+    "mtime": 1796152065.9183052,
+    "seen": 1796152086.3394504,
+    "ast_hash": "e927c5f7f6dae2417a392766426853c8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/title-formulas/SKILL.md": {
+    "mtime": 1796152065.9190211,
+    "seen": 1796152086.339453,
+    "ast_hash": "d402e32d5de2644da420fa55ae77cd01",
+    "semantic_hash": ""
+  },
+  ".claude/skills/trend-report/SKILL.md": {
+    "mtime": 1796152065.9190795,
+    "seen": 1796152086.3394551,
+    "ast_hash": "f208a9cd08598867167dc624c78cb084",
+    "semantic_hash": ""
+  },
+  ".claude/skills/tubelab-mcp/SKILL.md": {
+    "mtime": 1796152065.9191282,
+    "seen": 1796152086.3394573,
+    "ast_hash": "c107039131d6222dcfcb84b7cc0bb11b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/video-ideation/SKILL.md": {
+    "mtime": 1796152065.9191787,
+    "seen": 1796152086.3394618,
+    "ast_hash": "9eab91f46ac0e324651008669c5d16d2",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/README.md": {
+    "mtime": 1796152065.9256847,
+    "seen": 1796152086.3395674,
+    "ast_hash": "28bafad79a8fe334b3e7a3d23c8ece5a",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/audit-channel-risk/2026-11-thepaintexplainer.html": {
+    "mtime": 1796152065.9257555,
+    "seen": 1796152086.3395696,
+    "ast_hash": "25af368ab1f3bbd0580b3e23b02fc6a5",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/comment-mining/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.9259474,
+    "seen": 1796152086.3395715,
+    "ast_hash": "27a216aec29ae7498ed42d18215ceacd",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-bending/2026-11-thepaintexplainer.md": {
+    "mtime": 1796152065.9259906,
+    "seen": 1796152086.3395731,
+    "ast_hash": "d3be7b9b7db1fdee933788f119a1067a",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-finder/2026-11-open-discovery.md": {
+    "mtime": 1796152065.9260173,
+    "seen": 1796152086.3395753,
+    "ast_hash": "7f5dee1266ee6198c46eec5d858955df",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-validator/2026-11-business-advice.md": {
+    "mtime": 1796152065.9260547,
+    "seen": 1796152086.3395777,
+    "ast_hash": "4c297c17a44f20d2ff230ca900335590",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-validator/2026-11-war-dead-dna.md": {
+    "mtime": 1796152065.92607,
+    "seen": 1796152086.3395793,
+    "ast_hash": "718772b8fddd3b4181cdb2dac133f6f2",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/niche-watchlist/2026-11-09.md": {
+    "mtime": 1796152065.9260924,
+    "seen": 1796152086.3395815,
+    "ast_hash": "53f38f7dc642973d1220ab8eee3e9d48",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/revenue-maxxing/2026-11-drsaharyousef.html": {
+    "mtime": 1796152065.9261427,
+    "seen": 1796152086.3395832,
+    "ast_hash": "b44e0ce50d52788292d39b4f73e3eb6d",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/revenue-maxxing/2026-11-lostamericanchristmas.html": {
+    "mtime": 1796152065.9261656,
+    "seen": 1796152086.3395858,
+    "ast_hash": "2948cb5e0136acc0c00478cbaa617cc5",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/revenue-maxxing/2026-11-thekoerneroffice.html": {
+    "mtime": 1796152065.926185,
+    "seen": 1796152086.339588,
+    "ast_hash": "d434f4f0e806999e4d87648584fba2bd",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/reverse-engineer-channel/2026-11-mrbeast.md": {
+    "mtime": 1796152065.9262128,
+    "seen": 1796152086.3395898,
+    "ast_hash": "ceb0cacbf7dcc51a1fb318857f574d9a",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/reverse-engineer-niche/2026-11-ai-side-hustles.html": {
+    "mtime": 1796152065.926245,
+    "seen": 1796152086.3395917,
+    "ast_hash": "68d00aa58aad45ae0875b9ef19d189a9",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/reverse-engineer-niche/2026-11-thekoerneroffice.html": {
+    "mtime": 1796152065.9263365,
+    "seen": 1796152086.339594,
+    "ast_hash": "921169cdf8a4fe31fa3d41b2c336b80b",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/roast-channel/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.9264026,
+    "seen": 1796152086.3395958,
+    "ast_hash": "3d9f5a9543a6a9f353cf92629d4db8df",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/script-breakdown/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.9264302,
+    "seen": 1796152086.3395975,
+    "ast_hash": "3d14169da3c1218cfe50f11a10a8a8b7",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/sponsorship-prospecting/2026-11-bookkeeping-app.md": {
+    "mtime": 1796152065.9264803,
+    "seen": 1796152086.3395994,
+    "ast_hash": "46247a9837548f8624e38612ceda62e8",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/thumbnail-concepts/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.926533,
+    "seen": 1796152086.3396015,
+    "ast_hash": "9bf18cf78727d855a9c92bf2df5fbfd3",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/title-formulas/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.926568,
+    "seen": 1796152086.3396032,
+    "ast_hash": "d9456d8ae80574b4810f6a28d528791f",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/trend-report/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.9266083,
+    "seen": 1796152086.339605,
+    "ast_hash": "1eb782c68fba663ee00f5258b6b82dbf",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/video-ideation/2026-11-alexhormozi.md": {
+    "mtime": 1796152065.926641,
+    "seen": 1796152086.3396068,
+    "ast_hash": "914ee8df745db60cac9a12a553d47218",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/playbooks/launch-a-faceless-channel.md": {
+    "mtime": 1796152065.9256048,
+    "seen": 1796152086.3396087,
+    "ast_hash": "f69722454042d4323e46dae688556b12",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/playbooks/monthly-client-report.md": {
+    "mtime": 1796152065.9256334,
+    "seen": 1796152086.3396103,
+    "ast_hash": "cb878ec156ec60300307933a7be63110",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/playbooks/youtube-agency.md": {
+    "mtime": 1796152065.9256456,
+    "seen": 1796152086.3396122,
+    "ast_hash": "82440d528454ed9c24e7ff07789b3ef1",
+    "semantic_hash": ""
+  },
+  "docs/youtube-research/examples/audit-channel-risk/2026-11-thepaintexplainer.png": {
+    "mtime": 1796152065.9257793,
+    "seen": 1796152086.3397214,
+    "ast_hash": "583714acd1abcdceded1c9d6b9b17c38",
     "semantic_hash": ""
   }
 }
