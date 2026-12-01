@@ -1,0 +1,5030 @@
+{
+  ".claude-plugin/marketplace.json": {
+    "mtime": 1795984956.05808,
+    "seen": 1796149610.9808207,
+    "ast_hash": "708c8da688014dc8153a499b07f71232",
+    "semantic_hash": ""
+  },
+  ".claude-plugin/plugin.json": {
+    "mtime": 1795984956.05961,
+    "seen": 1796149610.9808295,
+    "ast_hash": "89f00a510590c3a33c76d0b96aba9c1f",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1795984956.0596592,
+    "seen": 1796149610.9808323,
+    "ast_hash": "9682254b18185debee8125c1bd7b9e40",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/scripts/start-blender.sh": {
+    "mtime": 1796149596.6714623,
+    "seen": 1796149610.9808338,
+    "ast_hash": "b4c14574d1ff8dfed43041ba55fa9d2b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/figma/scripts/lib/windows-exe-search.mjs": {
+    "mtime": 1795984956.0606256,
+    "seen": 1796149610.9808357,
+    "ast_hash": "65c775d9a2d4aef994e02358fc4f1e80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/figma/scripts/verify-motion.mjs": {
+    "mtime": 1795984956.0606256,
+    "seen": 1796149610.9808369,
+    "ast_hash": "542a7f76f60f0f83cfbfc8fbc1140839",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/bake-basemap.mjs": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.9808385,
+    "ast_hash": "ea633c7246443848e4d02d757e79f961",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/lib/main-module.mjs": {
+    "mtime": 1795984956.0685725,
+    "seen": 1796149610.9808402,
+    "ast_hash": "f31cb90876e1ee4de8e7d60109c790e8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/lib/main-module.test.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808414,
+    "ast_hash": "404d7073189553ea35033fd47c9ad4f7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/lib/windows-exe-search.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808428,
+    "ast_hash": "65c775d9a2d4aef994e02358fc4f1e80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/lib/windows-exe-search.test.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808445,
+    "ast_hash": "da724245353d96f4e8417e0b6d28471c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/locate.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808464,
+    "ast_hash": "38cb3dc848ac401be0c5c8f7ab3d923a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/locate.test.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808478,
+    "ast_hash": "c0cbf3bebe1ca139639e88cdff785408",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/plugin-cli.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808488,
+    "ast_hash": "effb9ed202f904412d94987f62ae6134",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/scripts/plugin-cli.test.mjs": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9808505,
+    "ast_hash": "a0860b0553011155d4d4d9d9902bdf8e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-caption/caption.py": {
+    "mtime": 1795984956.069042,
+    "seen": 1796149610.9808517,
+    "ast_hash": "7c2a1e63ca7fd8a97bd8130dacad0cf3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-human/detect.py": {
+    "mtime": 1795984956.0695052,
+    "seen": 1796149610.9808524,
+    "ast_hash": "2efcf4e02af6f2cbd9aae48087adeb43",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-human/humanize.py": {
+    "mtime": 1795984956.0695052,
+    "seen": 1796149610.9808538,
+    "ast_hash": "0828aacb082d5cda1454aaf6e001e33b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-human/slop.json": {
+    "mtime": 1795984956.0695052,
+    "seen": 1796149610.980855,
+    "ast_hash": "c038af891243c365f342143e694d9792",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-profile/rubric.json": {
+    "mtime": 1795984956.069761,
+    "seen": 1796149610.9808562,
+    "ast_hash": "d9c735ba6492b2914cb4456d1d838d70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-reel/beats.py": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9808576,
+    "ast_hash": "6d45498d6ef8dd9ae34b89f4bfd83974",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-reel/hooks.json": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9808586,
+    "ast_hash": "ce0fad6f6a2b7ce3b947b7e48bc6e6b4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-reel/hookscore.py": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.98086,
+    "ast_hash": "1ca63a46f8f843ee8a5f61702d6b5ff7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-viral/swipe.py": {
+    "mtime": 1795984956.0702288,
+    "seen": 1796149610.980861,
+    "ast_hash": "410115fe50d914c1afb4025305f9db0f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/manifest.json": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.980862,
+    "ast_hash": "17e787d588ba8d2b29a83f5910be70f5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/audio.mjs": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.980863,
+    "ast_hash": "97415ae2ef5f97098d967355bfe34d2e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/audio.test.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.980864,
+    "ast_hash": "456717550d5aa97616963372edbb20cf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/carve.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.980865,
+    "ast_hash": "9327285e63f25461289b456346c54633",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/carve.test.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808657,
+    "ast_hash": "d0801b4bae3b2a1d8543cfa5e5982d23",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/extract-audio-data.py": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808667,
+    "ast_hash": "67644b3456200fb9c1acdc9ca38f0a35",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/gemini-pipeline.test.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.980868,
+    "ast_hash": "11857d819d9f9f3c1ca04a7016d48419",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/heygen-tts.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808693,
+    "ast_hash": "a4f9b8f25448e6b8e252dfa93a6b0d08",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/heygen-tts.test.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808705,
+    "ast_hash": "2d1e02c162a7f458ad07c5d24ecbe550",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/heygen-voice.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808714,
+    "ast_hash": "a84f40003fd565b4ece9a89b1d5c679b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/heygen-voice.test.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808724,
+    "ast_hash": "dddbc0aeb648e4234ebda2fab01801fb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/audio-carve.mjs": {
+    "mtime": 1795984956.07845,
+    "seen": 1796149610.9808738,
+    "ast_hash": "ff5b5547b3c7bb45a12292314034db21",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/audio-meta.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980875,
+    "ast_hash": "8b6afa65555b53da76fdaa8eb91ef3cc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/audio-meta.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808764,
+    "ast_hash": "dc204648e0b2476305df70126f99eb08",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/bgm-volume.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808776,
+    "ast_hash": "56605f1c9dac007f21dfa949c283444d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/bgm.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808784,
+    "ast_hash": "4fe281a5b3c991b92b832bad795c75bd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/bgm.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808795,
+    "ast_hash": "29170949d7420f6991f8729608411d74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/concurrency.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808807,
+    "ast_hash": "7402be1cd900fdd1d34ccacdf2da1814",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/concurrency.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980882,
+    "ast_hash": "bff6054e8e97fdfab6982e1db402cc4d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-auth.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808877,
+    "ast_hash": "953ccaf0544f25ca32ad6a6b1f670ee4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-auth.py": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808888,
+    "ast_hash": "50c7643169451344ccd25dc236712c7e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-auth.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808898,
+    "ast_hash": "bcca8187a69a99df7acb6b41a1103a89",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-auth_test.py": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808912,
+    "ast_hash": "15d275f159a2cacce051ec71e2a873ed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-tts.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808924,
+    "ast_hash": "a6a502c7cc0bc6adb48279c7e7835e5c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/gemini-tts.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808939,
+    "ast_hash": "fb1734612649a1f84042d33c1b5e8a53",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/heygen.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808953,
+    "ast_hash": "f5fe2ea996f52efb953d47b5e4769a6e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/heygen.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808967,
+    "ast_hash": "4c4779788f21ff3b5dcb3f7bfdb63e52",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/main-module.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808974,
+    "ast_hash": "f31cb90876e1ee4de8e7d60109c790e8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/media-record.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808986,
+    "ast_hash": "cfb33202027af72b2e31134ff3edabd1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/media-record.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9808996,
+    "ast_hash": "fc3275005a2fff4956610b734b64ea71",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/openverse.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809008,
+    "ast_hash": "efe6437d54e9b3b6a0f3a3fb58b552d0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/project-path.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809017,
+    "ast_hash": "f3c4837b000d5ba4925f1bfb08e0ad33",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/project-path.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980903,
+    "ast_hash": "e1e4abec053ef250cfddc0c6e3f9c2bc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/python.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980904,
+    "ast_hash": "800f8de09feb78af95085e55b7bf2b6b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/python.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809058,
+    "ast_hash": "2a5433ae94f4bf3e26e0528083dc6dbf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/recording.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809072,
+    "ast_hash": "3dc5eebc228a78104ee204e72b0ba704",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/sfx.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809086,
+    "ast_hash": "972e24479f63f329a7bb6b3808b4106e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/sfx.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809098,
+    "ast_hash": "2b5541b306b38748c365af70bed0cf4a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/tts.cleanup.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809108,
+    "ast_hash": "c855e3972a47eb02a9d3e21cd459b521",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/tts.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980912,
+    "ast_hash": "9cc404869397621084ba1e7ae7d89369",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/tts.spawn.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980913,
+    "ast_hash": "7d4c5ea38b78c01afe5720575146861e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/tts.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809139,
+    "ast_hash": "cdfcb5dd36cdb8a9b6803ae9f59b7f5f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/voice-credit.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809148,
+    "ast_hash": "e6d30b2c1563a82be287de418b489f65",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lib/voice-credit.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980916,
+    "ast_hash": "bf1621f245aa1510d39cdbbef5086887",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/lyria-recipe.py": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809172,
+    "ast_hash": "de59982dcaa17ecb9683796d911602a5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/recording.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809182,
+    "ast_hash": "bbb44cb13639400d599ed3873e95d427",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/trusted-program.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809194,
+    "ast_hash": "2bbe9ceb3c89d5888b75abae40281190",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/trusted_program.py": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809203,
+    "ast_hash": "7357a85c534cc3cd2ad96fc08a9be7a7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/wait-bgm.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.980921,
+    "ast_hash": "9ea430eb1370b083ee4441d9eeeb0c97",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/scripts/wait-bgm.test.mjs": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.9809217,
+    "ast_hash": "7b5d5d4120db7adba14e26dd36680429",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/luts/index.json": {
+    "mtime": 1795984956.0803003,
+    "seen": 1796149610.9809232,
+    "ast_hash": "07f8000081e107266a6c928800091964",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/audio-duck.mjs": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.980924,
+    "ast_hash": "ec67eca8659f67d947a6379abdb4d719",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/compatibility.test.mjs": {
+    "mtime": 1795984956.081032,
+    "seen": 1796149610.980925,
+    "ast_hash": "1e0dcf4f1b2093a0964011f8b52eef66",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/dither.mjs": {
+    "mtime": 1795984956.081032,
+    "seen": 1796149610.980926,
+    "ast_hash": "feacef78e3c7a1e8443dfe65ebb5d11b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/dither.test.mjs": {
+    "mtime": 1795984956.081032,
+    "seen": 1796149610.9809272,
+    "ast_hash": "d0a9c3155617e2c98eadff2263e75f80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/eval.mjs": {
+    "mtime": 1795984956.081032,
+    "seen": 1796149610.9809284,
+    "ast_hash": "f8a1473480ca7f34953d1cd230248b8d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/config-lock.mjs": {
+    "mtime": 1795984956.081032,
+    "seen": 1796149610.9809294,
+    "ast_hash": "60ad06db4f74cbd43994f375fe3cc3ee",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/credit-limit.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809306,
+    "ast_hash": "157f69620dbbf967855ac6bab24df0c2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/cutlist.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809315,
+    "ast_hash": "b009b1d191437c71e7b853614183f563",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/duck.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809327,
+    "ast_hash": "e5f8be1d43c36c1e6212cd4c6f69d5cd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/error-diffusion.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.980934,
+    "ast_hash": "78b2d01dff6920562e75d3873d77ddf9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/index-gen.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.980935,
+    "ast_hash": "024d5b90d5a48f12e3d13e76b54aff0c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/manifest.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809377,
+    "ast_hash": "1c234028aa04fdf31d3e1f05e531c190",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/media-fetch.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809387,
+    "ast_hash": "aaef3c508a20c3c0080e3afe016f690d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/media-home.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809399,
+    "ast_hash": "49aa1de86f2c699c679b7dc89570a7f5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/npx-sync.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809406,
+    "ast_hash": "af7555d49f6ff060d284a705255a72f8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/parakeet-words.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809413,
+    "ast_hash": "b86b1330ebcdffcf22052c0156d6ade8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/prefs-store.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809425,
+    "ast_hash": "2a3fdadefb19b041ddb470ae7721562e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/received-env.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809434,
+    "ast_hash": "2318cba5701f67a0ad42fc0d142c7883",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/recipe-store.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809442,
+    "ast_hash": "c009f2b51b6947e8b856b5d9244d1669",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/telemetry.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809449,
+    "ast_hash": "cc95e4bbfbf2e55a55162533d7b7a2d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/telemetry.test.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809458,
+    "ast_hash": "06d4e6cd6adc28685332f2f7ef49ab32",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/terminal-text.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.980947,
+    "ast_hash": "2f20eeebdecf9f477679f62eee272c80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/transcriptCutFade.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809477,
+    "ast_hash": "4fbf4f8bc9be2aa1ecfbce34d6e816b7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/windows-exe-search.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809487,
+    "ast_hash": "65c775d9a2d4aef994e02358fc4f1e80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/lib/words.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809499,
+    "ast_hash": "6f7617fde53914e86a501b0ff1ca9a13",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/memory-output.test.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809508,
+    "ast_hash": "e195e4bd6015bd4a5eac8095add9ee45",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/prefs.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809518,
+    "ast_hash": "254ad167febb90a8e6100ae75b8909bd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/recipe.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809527,
+    "ast_hash": "5cabf49ff48e61a0281db0650667ce00",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/resolve-plugin.test.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809535,
+    "ast_hash": "bbc13561468c721ab8dadedf8c766c1c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/resolve.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809544,
+    "ast_hash": "c8ce2f3bc5512a21b43e698e32c2b01d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/transcribe.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809551,
+    "ast_hash": "b31ff44159d5a06c9678bf19e0727ac5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/transcribe.test.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.980956,
+    "ast_hash": "42797ee16fc6ae9ed515a3229cc6c978",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/transcript-cut.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.980957,
+    "ast_hash": "41623dad3cb241dc2107a924228737d1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/scripts/transcript-cut.test.mjs": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9809577,
+    "ast_hash": "f7dc70f95d536e61c7563f57aadc09be",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/agents/openai.yaml": {
+    "mtime": 1795984956.084206,
+    "seen": 1796149610.9809587,
+    "ast_hash": "bcf559ccb0c7d6e47653632fe4a104c2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/agents/openai.yaml": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.98096,
+    "ast_hash": "565d2a003bef9e7f254ce409435cb192",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-create/agents/openai.yaml": {
+    "mtime": 1795984956.084434,
+    "seen": 1796149610.9809608,
+    "ast_hash": "712a0975d957d43594cc6299b14c42d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-docs/agents/openai.yaml": {
+    "mtime": 1795984956.0845273,
+    "seen": 1796149610.9809616,
+    "ast_hash": "8ef3a22e4f3c1ea869e4ecaaafedf862",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-interactivity/agents/openai.yaml": {
+    "mtime": 1795984956.0846353,
+    "seen": 1796149610.9809625,
+    "ast_hash": "e0bcafe905bf6a588e42fc0c66e1b0b0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-license/agents/openai.yaml": {
+    "mtime": 1795984956.0847523,
+    "seen": 1796149610.9809632,
+    "ast_hash": "f59d6dd67268f3e54564a687d1278135",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/agents/openai.yaml": {
+    "mtime": 1795984956.0848677,
+    "seen": 1796149610.9809642,
+    "ast_hash": "7ec1b7cc46083737c830f2b09c37959f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "mtime": 1795984956.0849664,
+    "seen": 1796149610.980965,
+    "ast_hash": "971a41d73655cd088b7457fc18a41ee2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "mtime": 1795984956.0850272,
+    "seen": 1796149610.9809656,
+    "ast_hash": "4d57b5da63aacadee3d7caf2ab07bbfe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "mtime": 1795984956.0850272,
+    "seen": 1796149610.9809663,
+    "ast_hash": "de3cc1a0dae9e43b4e20a1e1a600a9d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "mtime": 1795984956.0850272,
+    "seen": 1796149610.9809673,
+    "ast_hash": "d7609dbf420932e402108111337e86ed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "mtime": 1795984956.0850272,
+    "seen": 1796149610.9809682,
+    "ast_hash": "b4d6f359ab8bc8af47f9b72ebdfcbe85",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "mtime": 1795984956.0852222,
+    "seen": 1796149610.980969,
+    "ast_hash": "eb7fbd1004df459b720570c9cb925720",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "mtime": 1795984956.0856075,
+    "seen": 1796149610.98097,
+    "ast_hash": "b93dfadf48f43929c7b9fcae1e89e712",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/agents/openai.yaml": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9809709,
+    "ast_hash": "72749add96ec2c56eb4da2a772df3516",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/agents/openai.yaml": {
+    "mtime": 1795984956.0864525,
+    "seen": 1796149610.9809716,
+    "ast_hash": "7ec1b7cc46083737c830f2b09c37959f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "mtime": 1795984956.0865362,
+    "seen": 1796149610.9809725,
+    "ast_hash": "971a41d73655cd088b7457fc18a41ee2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "mtime": 1795984956.0865898,
+    "seen": 1796149610.9809732,
+    "ast_hash": "4d57b5da63aacadee3d7caf2ab07bbfe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "mtime": 1795984956.0865898,
+    "seen": 1796149610.9809744,
+    "ast_hash": "de3cc1a0dae9e43b4e20a1e1a600a9d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "mtime": 1795984956.0865898,
+    "seen": 1796149610.9809752,
+    "ast_hash": "d7609dbf420932e402108111337e86ed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "mtime": 1795984956.0865898,
+    "seen": 1796149610.980976,
+    "ast_hash": "b4d6f359ab8bc8af47f9b72ebdfcbe85",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "mtime": 1795984956.08675,
+    "seen": 1796149610.980977,
+    "ast_hash": "eb7fbd1004df459b720570c9cb925720",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "mtime": 1795984956.08715,
+    "seen": 1796149610.980978,
+    "ast_hash": "b93dfadf48f43929c7b9fcae1e89e712",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/agents/openai.yaml": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.980979,
+    "ast_hash": "04e0913d7c6df4c8d9cc890bb3f297ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-render/agents/openai.yaml": {
+    "mtime": 1795984956.087642,
+    "seen": 1796149610.98098,
+    "ast_hash": "f38355ef3db675214e00730ae2ecd9de",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/agents/openai.yaml": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9809809,
+    "ast_hash": "fd177038eaa051834016bce6680577b5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-studio/agents/openai.yaml": {
+    "mtime": 1795984956.0879145,
+    "seen": 1796149610.9809818,
+    "ast_hash": "85cf2e7fcb3faf9fbddc31a274780b2b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-upgrade/agents/openai.yaml": {
+    "mtime": 1795984956.087975,
+    "seen": 1796149610.9809828,
+    "ast_hash": "3fe63013cc9c3b084709ca4f51dbafa5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/agents/openai.yaml": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.9809837,
+    "ast_hash": "565d2a003bef9e7f254ce409435cb192",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-create/agents/openai.yaml": {
+    "mtime": 1795984956.088184,
+    "seen": 1796149610.9809847,
+    "ast_hash": "712a0975d957d43594cc6299b14c42d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-docs/agents/openai.yaml": {
+    "mtime": 1795984956.0882576,
+    "seen": 1796149610.9809856,
+    "ast_hash": "8ef3a22e4f3c1ea869e4ecaaafedf862",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-interactivity/agents/openai.yaml": {
+    "mtime": 1795984956.088319,
+    "seen": 1796149610.9809866,
+    "ast_hash": "e0bcafe905bf6a588e42fc0c66e1b0b0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-license/agents/openai.yaml": {
+    "mtime": 1795984956.0884006,
+    "seen": 1796149610.9809873,
+    "ast_hash": "f59d6dd67268f3e54564a687d1278135",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/agents/openai.yaml": {
+    "mtime": 1795984956.0884612,
+    "seen": 1796149610.9809883,
+    "ast_hash": "7ec1b7cc46083737c830f2b09c37959f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "mtime": 1795984956.0885353,
+    "seen": 1796149610.980989,
+    "ast_hash": "971a41d73655cd088b7457fc18a41ee2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "mtime": 1795984956.088584,
+    "seen": 1796149610.9809897,
+    "ast_hash": "4d57b5da63aacadee3d7caf2ab07bbfe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "mtime": 1795984956.088584,
+    "seen": 1796149610.9809904,
+    "ast_hash": "de3cc1a0dae9e43b4e20a1e1a600a9d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "mtime": 1795984956.088584,
+    "seen": 1796149610.9809916,
+    "ast_hash": "d7609dbf420932e402108111337e86ed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "mtime": 1795984956.088584,
+    "seen": 1796149610.9809926,
+    "ast_hash": "b4d6f359ab8bc8af47f9b72ebdfcbe85",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "mtime": 1795984956.0887413,
+    "seen": 1796149610.9809933,
+    "ast_hash": "eb7fbd1004df459b720570c9cb925720",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "mtime": 1795984956.0891652,
+    "seen": 1796149610.980994,
+    "ast_hash": "b93dfadf48f43929c7b9fcae1e89e712",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/agents/openai.yaml": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9809947,
+    "ast_hash": "72749add96ec2c56eb4da2a772df3516",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/agents/openai.yaml": {
+    "mtime": 1795984956.0902085,
+    "seen": 1796149610.9809957,
+    "ast_hash": "7ec1b7cc46083737c830f2b09c37959f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx": {
+    "mtime": 1795984956.0902996,
+    "seen": 1796149610.9809968,
+    "ast_hash": "971a41d73655cd088b7457fc18a41ee2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/assets/cesium-path.json": {
+    "mtime": 1795984956.0904753,
+    "seen": 1796149610.9809976,
+    "ast_hash": "4d57b5da63aacadee3d7caf2ab07bbfe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/assets/city-path.json": {
+    "mtime": 1795984956.0904753,
+    "seen": 1796149610.9809985,
+    "ast_hash": "de3cc1a0dae9e43b4e20a1e1a600a9d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/assets/example-Root.tsx": {
+    "mtime": 1795984956.0904753,
+    "seen": 1796149610.9809995,
+    "ast_hash": "d7609dbf420932e402108111337e86ed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts": {
+    "mtime": 1795984956.0904753,
+    "seen": 1796149610.9810002,
+    "ast_hash": "b4d6f359ab8bc8af47f9b72ebdfcbe85",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs": {
+    "mtime": 1795984956.0906398,
+    "seen": 1796149610.981001,
+    "ast_hash": "eb7fbd1004df459b720570c9cb925720",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts": {
+    "mtime": 1795984956.0910058,
+    "seen": 1796149610.9810016,
+    "ast_hash": "b93dfadf48f43929c7b9fcae1e89e712",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/agents/openai.yaml": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.9810028,
+    "ast_hash": "04e0913d7c6df4c8d9cc890bb3f297ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-render/agents/openai.yaml": {
+    "mtime": 1795984956.0914502,
+    "seen": 1796149610.9810035,
+    "ast_hash": "f38355ef3db675214e00730ae2ecd9de",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/agents/openai.yaml": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9810045,
+    "ast_hash": "fd177038eaa051834016bce6680577b5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-studio/agents/openai.yaml": {
+    "mtime": 1795984956.0917215,
+    "seen": 1796149610.9810054,
+    "ast_hash": "85cf2e7fcb3faf9fbddc31a274780b2b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/run.sh": {
+    "mtime": 1795984956.091818,
+    "seen": 1796149610.9810064,
+    "ast_hash": "dcac29f8b6103a089900f2961f9020d7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/expected.json": {
+    "mtime": 1795984956.0918782,
+    "seen": 1796149610.981007,
+    "ast_hash": "3f7bd915d0b13f149cd8a83477b94e6f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/package.json": {
+    "mtime": 1795984956.0919242,
+    "seen": 1796149610.9810078,
+    "ast_hash": "6dee464d12c38b43f8c92fd0f5f2380f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/remotion.config.ts": {
+    "mtime": 1795984956.0919838,
+    "seen": 1796149610.981009,
+    "ast_hash": "9cc0c60c9dab50ac91a6304cb8dcd57f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/Root.tsx": {
+    "mtime": 1795984956.0919838,
+    "seen": 1796149610.9810097,
+    "ast_hash": "f8e598874b57902cb175c62783d6e7a0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/TitleCard.tsx": {
+    "mtime": 1795984956.0920112,
+    "seen": 1796149610.9810107,
+    "ast_hash": "ac8f0ee52587c5d5b00eec5203279eba",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/src/index.ts": {
+    "mtime": 1795984956.0920112,
+    "seen": 1796149610.9810116,
+    "ast_hash": "d92d9dee1ab16aa44a75ae7fbfb843ca",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/remotion-src/tsconfig.json": {
+    "mtime": 1795984956.0920112,
+    "seen": 1796149610.9810126,
+    "ast_hash": "8b377a3d366d82d8552b3148a1a73f48",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/expected.json": {
+    "mtime": 1795984956.0920594,
+    "seen": 1796149610.981015,
+    "ast_hash": "98d2bae45ff1ad7b7bbfa78d8265e730",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/package.json": {
+    "mtime": 1795984956.0921724,
+    "seen": 1796149610.981016,
+    "ast_hash": "62b70bee932ef563bd4867d7a4a7ecc2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/remotion.config.ts": {
+    "mtime": 1795984956.0922205,
+    "seen": 1796149610.9810166,
+    "ast_hash": "9cc0c60c9dab50ac91a6304cb8dcd57f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/MultiScene.tsx": {
+    "mtime": 1795984956.0922205,
+    "seen": 1796149610.9810176,
+    "ast_hash": "9ef9c4ead276d2832344038819204e6c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/Root.tsx": {
+    "mtime": 1795984956.0922563,
+    "seen": 1796149610.9810183,
+    "ast_hash": "57d8089ac3a021609befb7f16091b8d1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/src/index.ts": {
+    "mtime": 1795984956.0922563,
+    "seen": 1796149610.981019,
+    "ast_hash": "d92d9dee1ab16aa44a75ae7fbfb843ca",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/remotion-src/tsconfig.json": {
+    "mtime": 1795984956.0922563,
+    "seen": 1796149610.98102,
+    "ast_hash": "8b377a3d366d82d8552b3148a1a73f48",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/setup.sh": {
+    "mtime": 1795984956.0922563,
+    "seen": 1796149610.981021,
+    "ast_hash": "ab59f1d1faf8fe06799131accbf3dd61",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/expected.json": {
+    "mtime": 1795984956.0923154,
+    "seen": 1796149610.9810216,
+    "ast_hash": "84dec003762a6ea2932efa9222e8ba23",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/package.json": {
+    "mtime": 1795984956.092401,
+    "seen": 1796149610.9810224,
+    "ast_hash": "2498b2ed7906ddfba69f097cd76f401b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/remotion.config.ts": {
+    "mtime": 1795984956.0924475,
+    "seen": 1796149610.9810233,
+    "ast_hash": "9cc0c60c9dab50ac91a6304cb8dcd57f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Root.tsx": {
+    "mtime": 1795984956.0924475,
+    "seen": 1796149610.9810243,
+    "ast_hash": "90a78cdaf98e15d0577d8833c3967c71",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/Stargazed.tsx": {
+    "mtime": 1795984956.0928574,
+    "seen": 1796149610.981025,
+    "ast_hash": "07245048eb69f3e3f684d3ec464591aa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/AnimatedNumber.tsx": {
+    "mtime": 1795984956.0928574,
+    "seen": 1796149610.9810257,
+    "ast_hash": "66447bcda6d76ef7e8543802eb1d7d19",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/StatCard.tsx": {
+    "mtime": 1795984956.092902,
+    "seen": 1796149610.9810266,
+    "ast_hash": "b6d35fab864e858ceded8ef5ebfef06a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/components/UnderlinedText.tsx": {
+    "mtime": 1795984956.092902,
+    "seen": 1796149610.9810276,
+    "ast_hash": "d1e05ae763260c33e8a0bdb034524d52",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/index.ts": {
+    "mtime": 1795984956.092902,
+    "seen": 1796149610.9810286,
+    "ast_hash": "d92d9dee1ab16aa44a75ae7fbfb843ca",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/OutroScene.tsx": {
+    "mtime": 1795984956.092902,
+    "seen": 1796149610.9810297,
+    "ast_hash": "5a066af9d2aae0cdcdd35e564a602a94",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/StatsScene.tsx": {
+    "mtime": 1795984956.0929646,
+    "seen": 1796149610.9810307,
+    "ast_hash": "7c3678b61271b9acd5fa0eb1a7f7bc1d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/src/scenes/TitleScene.tsx": {
+    "mtime": 1795984956.0929646,
+    "seen": 1796149610.9810317,
+    "ast_hash": "31dc3c4d855daabf0dcbfdf6024a75c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/remotion-src/tsconfig.json": {
+    "mtime": 1795984956.0929646,
+    "seen": 1796149610.9810326,
+    "ast_hash": "8b377a3d366d82d8552b3148a1a73f48",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/01-use-state.tsx": {
+    "mtime": 1795984956.093031,
+    "seen": 1796149610.9810338,
+    "ast_hash": "8b79f5a0bbfe776ebadd43472f4107ac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/02-use-effect-deps.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810348,
+    "ast_hash": "6eae76f669d33cc582e64257bf53dee4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/03-async-metadata.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810357,
+    "ast_hash": "9cf81c0e9501263c0443f1844d7388f5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/04-third-party-react.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.981037,
+    "ast_hash": "414e95300ecc47aa50cfa2d8d2c8c123",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/05-lambda-config.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810462,
+    "ast_hash": "b538d61c221534bd515c083b28aee641",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/06-warnings-only.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810476,
+    "ast_hash": "11d6bdcf81dfa3233be3b6e552434130",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/07-custom-hook.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810483,
+    "ast_hash": "dab577f1b4d4ae89ff1e2bbba0f563ec",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/cases/08-mixed.tsx": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810495,
+    "ast_hash": "1897a4a60b23f8d9f2da6d6ef20c40f2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/expected.json": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810503,
+    "ast_hash": "dab10f40a9637be0a1be65c36a75cf76",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/validate.sh": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9810514,
+    "ast_hash": "84b532519b2e0905e4f5c6dc8d3774a6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/scripts/lint_source.py": {
+    "mtime": 1795984956.0936735,
+    "seen": 1796149610.9810526,
+    "ast_hash": "c00b6dd3b1305d05c92a020a18f0b311",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/scripts/tests/boxSizing.test.mjs": {
+    "mtime": 1795984956.0936735,
+    "seen": 1796149610.9810536,
+    "ast_hash": "621e8308c5dab624cf4532a089c732ba",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/scripts/tests/fixtures/blocker.tsx": {
+    "mtime": 1795984956.093759,
+    "seen": 1796149610.9810548,
+    "ast_hash": "019446987b785bc46312f1e543ed0015",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/scripts/tests/fixtures/clean.tsx": {
+    "mtime": 1795984956.0937808,
+    "seen": 1796149610.9810557,
+    "ast_hash": "4db8ee6dbeb7570ef5c2272f6dae87fb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/scripts/tests/smoke.sh": {
+    "mtime": 1795984956.0937808,
+    "seen": 1796149610.9810567,
+    "ast_hash": "5ed336203f59b4782590065f38360909",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-upgrade/agents/openai.yaml": {
+    "mtime": 1795984956.093848,
+    "seen": 1796149610.9810581,
+    "ast_hash": "3fe63013cc9c3b084709ca4f51dbafa5",
+    "semantic_hash": ""
+  },
+  ".mcp.json": {
+    "mtime": 1796149577.263461,
+    "seen": 1796149610.981059,
+    "ast_hash": "fdeef280c976b3977ca8eb875ed9d2a2",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/settings.json": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.98106,
+    "ast_hash": "7170ce6787c2d86ffb28fb51b58d87a6",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/FUNDING.yml": {
+    "mtime": 1795984956.0966728,
+    "seen": 1796149610.9810615,
+    "ast_hash": "0ebac8dc603ca410c6263b4597b7722c",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1795984956.0968852,
+    "seen": 1796149610.9810624,
+    "ast_hash": "a025f6a5110cc28c560a08f124e1405f",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/workflows/ci.yml": {
+    "mtime": 1795984956.0968852,
+    "seen": 1796149610.9810636,
+    "ast_hash": "9cde9353ae3775b8aae663fe6ff5b654",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/workflows/pr-title.yml": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.9810648,
+    "ast_hash": "1ad9289ce2bbdad5e6e1d11eff8b5759",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/workflows/release.yml": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.981066,
+    "ast_hash": "4eb5382247edfc6910dcbeae4bbd2df0",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/workflows/upstream-watch.yml": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.981067,
+    "ast_hash": "d2759a0f05b1f8e900e96f37d453cbac",
+    "semantic_hash": ""
+  },
+  "ai-job-search/cover_letters/cover.cls": {
+    "mtime": 1795984956.104651,
+    "seen": 1796149610.9810684,
+    "ast_hash": "2170c595b75550c5cd59ab272691f6e7",
+    "semantic_hash": ""
+  },
+  "ai-job-search/salary_lookup.py": {
+    "mtime": 1795984956.1077185,
+    "seen": 1796149610.9810693,
+    "ast_hash": "b0de1d3f3df61649944380ce2435def9",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/__init__.py": {
+    "mtime": 1795984956.1077185,
+    "seen": 1796149610.9810703,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/_bash.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810715,
+    "ast_hash": "730906c661baad866834404d2dee4d82",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/_upstream.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810727,
+    "ast_hash": "4eb9f55f58a354b051e1502ca948c716",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_add_portal_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810739,
+    "ast_hash": "d7f36c72b0492d5ceedc4ea7a9f582a0",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_add_template_build_dir.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810753,
+    "ast_hash": "bf3678152cb6cc93d90b63c2fa066f7d",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_apply_host_check.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810767,
+    "ast_hash": "aaa22b20d91936b6524d713a2a4bd4e8",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_apply_page_count.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810777,
+    "ast_hash": "00003817cc16a9f500a616a6f002dabd",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_apply_records_application.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981079,
+    "ast_hash": "5a8c95443dc8cee7b68c8f7570a69f11",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_bash.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.98108,
+    "ast_hash": "493eb4b08608eb271b7ae696f3d29066",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_changelog_structure.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810808,
+    "ast_hash": "0add11c012a2a53b4106e7a8d4aaaee7",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_check_framework_version.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810822,
+    "ast_hash": "05781946b0f1662d46f8993e141d7c27",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_check_upstream_updates.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810834,
+    "ast_hash": "c7d8c883e6a013f98e67744bcb869193",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_company_research_cache.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810843,
+    "ast_hash": "486d6062c8a97e838920b804dc222646",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_convert_salary_excel.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981086,
+    "ast_hash": "1d1341c627f9d6a1fc9a4e78bdec705d",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_convert_salary_excel_integration.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810872,
+    "ast_hash": "a894d67eff9fac4c635799d7dcb3f28e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_expand_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810882,
+    "ast_hash": "565c9e06df59135ebd63785230ebc802",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_fetch_page.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981089,
+    "ast_hash": "e3e4c028472b48b5c410db727089e12c",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_gmail_sync_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.98109,
+    "ast_hash": "aca2c17efa72e88a9df452e6c5208fea",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_html_report_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810913,
+    "ast_hash": "924fa4fe8c09a7798d1abc57fbdc3321",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_install_portal_clis.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810922,
+    "ast_hash": "032773aa2458c27183f95c352e10f9c5",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_install_portal_hooks.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810934,
+    "ast_hash": "70d65bcde0d886b84624feb025cf5bbc",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_job_key.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810944,
+    "ast_hash": "74f7920ac0e980b3ad0c4c78f1ba5aea",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_latex_guidance.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810953,
+    "ast_hash": "80f314b20120dd4bc8dcb25581940868",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_lint_skills.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810965,
+    "ast_hash": "5b26e5b1ab329f98b52a3ed2162da462",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_notion_sync_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810975,
+    "ast_hash": "a91fbe15db2e0449369a8ef8f345d6f2",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_onboarding_privacy.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810984,
+    "ast_hash": "562f6c788475365f9431494b33c038ec",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_outcome_followup.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9810996,
+    "ast_hash": "4188dd762fadc48242e5d8f29854a25c",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_outcome_stale.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811008,
+    "ast_hash": "d5aa2a3327b6b7e1655c93eaeac96256",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_page_decode.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811015,
+    "ast_hash": "35b3561061c85f0a30e136115e57217d",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_placeholder_integrity.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811027,
+    "ast_hash": "1624c69ddd81f00150ac17f77e60cd8e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_posting_gate_wiring.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981104,
+    "ast_hash": "b6a16a39b39ab7ab601514f11d2f3996",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_posting_guard.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811046,
+    "ast_hash": "f25fad51f448a9b2b3bf819f2398ee3a",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_python_command_specs.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811056,
+    "ast_hash": "fcc7b5eb569ecfff7eebc45f6316321b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_rank_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811068,
+    "ast_hash": "57c03ac24b514bfdbdabf6038e904138",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_rank_rounding_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811075,
+    "ast_hash": "9b27855f65d2d7068e8ac96617a7c5cd",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_rank_state.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811082,
+    "ast_hash": "bd65f13d570d0b494da0261a4e286656",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_readme_assets.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811091,
+    "ast_hash": "b5aca28fbe77cb17690255742d030b07",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_release_workflow.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811103,
+    "ast_hash": "87f3e2fb7801cf32278b392b63f5d9f7",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_reset_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811113,
+    "ast_hash": "7c0edca9e30a1cf64d61251ed20549b7",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_reset_documents.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981112,
+    "ast_hash": "9f39530977a9d11644d8aa0d726579a9",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_robots_check.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811127,
+    "ast_hash": "2ea852a54990b9e5466225266900a91b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_baseline_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811144,
+    "ast_hash": "7934939b53a4641a7f1bf1c5d09be657",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_chartsheet_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811156,
+    "ast_hash": "5c0e3487f8bd5ac6a191fa11fc7c87d6",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_combined_city_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981117,
+    "ast_hash": "638c4309244d627ca2652bd66c861a6b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_company_header_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811182,
+    "ast_hash": "d479fa179867f3960e0db8bae6f8d39f",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_count_only_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811192,
+    "ast_hash": "26470371bda2374bc22eb6705f36389b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_empty_company_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.98112,
+    "ast_hash": "db3b636a8cf1999f83719a50897bb967",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_grouping_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981121,
+    "ast_hash": "bac21ce8557c772462f197323041eb41",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_lookup.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811218,
+    "ast_hash": "f9f5d09b13f7a1cf82749af6eb2cbca3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_metadata_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811227,
+    "ast_hash": "93869b5a36452aaa31d6ae2da2646a83",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_nonfinite_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981124,
+    "ast_hash": "041e9d58d801e5469f4e05dafeb7416e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_notes_sheet_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811246,
+    "ast_hash": "d753d0f4698d559e39f4606b1d1579dd",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_unicode_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811256,
+    "ast_hash": "c1e6b0e3bde87504e64cf0f71db67568",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_salary_wrapped_header_cli.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811265,
+    "ast_hash": "cbd2d2c9924f4f2ded87d51d1e2867d1",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_scrape_contract.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811277,
+    "ast_hash": "3904dea2367dd298d5955252a1618ede",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_scrape_provenance.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811544,
+    "ast_hash": "ad9de13825656a95c68918b2ff52f594",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_scrape_seen_jobs_path.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981156,
+    "ast_hash": "40ca0f596e26bcdc3bbd19375150ddab",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_scrape_state.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981157,
+    "ast_hash": "f3463f9057095b18e48b4fb8cf2cfd5f",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_security_guards.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811583,
+    "ast_hash": "1ea60e8b337d24fa90508f9f675c446b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_setup_command.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981159,
+    "ast_hash": "ca8f3b41df1c0eda31a354af261c641e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_setup_tinytex.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811602,
+    "ast_hash": "e1a3708a03d018b8b69e4273fb523fbc",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_tools_utf8_output.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981161,
+    "ast_hash": "e5c55eb181a139c3afc5d76eb7c03087",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_tracker_notes_csv_safe.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811625,
+    "ast_hash": "22daa2a1cd011ff8fa0559113a6f8374",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_tracker_status_vocab.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811635,
+    "ast_hash": "36930d11072fefd45453d200d2bbae95",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_untrusted_input_rules.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811642,
+    "ast_hash": "50375e1b7bf44b2ad869ccd733689007",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_upskill_skill.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811654,
+    "ast_hash": "a9ce95791cafd3bd6d3f288b2be734b3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_upstream_checkout.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811664,
+    "ast_hash": "b372e9360e593640817d77c8cc9f17e9",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_upstream_crossrefs.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981167,
+    "ast_hash": "85599b061d8e385504581f86064e0a38",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_upstream_triage.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9811683,
+    "ast_hash": "f0131ec0200447e55dd47b388b166d35",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_verify_layout.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.98117,
+    "ast_hash": "3df3b71caf96954e70fd254dd34d827a",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_verify_pdf.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981171,
+    "ast_hash": "dd568d9ab42c1752146f0d144dcd2805",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tests/test_workflow_hardening.py": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.981172,
+    "ast_hash": "2f6f6890b817546cf2ad684991c6e596",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/check_framework_version.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811728,
+    "ast_hash": "a470326e80fa087e0cae288501fc5189",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/check_upstream_updates.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811735,
+    "ast_hash": "6d93c09728099fd7b6ac58dbfcc39be7",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/convert_salary_excel.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811747,
+    "ast_hash": "deb88e4f1209ddb68bbd2ce8981774a0",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/fetch_page.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.981176,
+    "ast_hash": "f0c1ac762152f3ae5b596de659af75cb",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/html_report.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811773,
+    "ast_hash": "9d86807073f0087063ab4afcf3b70674",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/install_portal_clis.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811783,
+    "ast_hash": "042eb9534c6afb7cde32be854573280d",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/job_key.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811797,
+    "ast_hash": "8804f9cb4e168afe5ebe6cdf995745ca",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/lint_skills.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811804,
+    "ast_hash": "76653f7877c2454ee64a8de23c5bf214",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/page_decode.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811814,
+    "ast_hash": "31899afca174ee6a947290accc0c45a5",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/posting_guard.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811826,
+    "ast_hash": "a44e016c55dcd436998912bd862e6b63",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/rank_state.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811835,
+    "ast_hash": "9cd9563f7135003027c7bcb17380f79d",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/report_data.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811842,
+    "ast_hash": "7922a61fbe0685ca88c75037cb2714a8",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/robots_check.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811854,
+    "ast_hash": "27e7d062abe7246ddac924b3d129f28f",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/scrape_state.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9811864,
+    "ast_hash": "1ca43d1dc6c0f5ed9c67311e1ea86463",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/security_guards.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.981187,
+    "ast_hash": "4fa343b224918ca97cb7d3a84173e4ea",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/upstream_triage.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.981188,
+    "ast_hash": "c9d4d1d5ed806f7c08d261a971aae8cc",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/verify_layout.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.981189,
+    "ast_hash": "bbf8c83a31aa64dd7e22cf1801da2402",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/verify_pdf.py": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.98119,
+    "ast_hash": "4f62001bc0f7dfb18549df6511dedb27",
+    "semantic_hash": ""
+  },
+  "openjarvis-claude-render/render.yaml": {
+    "mtime": 1795984956.1128948,
+    "seen": 1796149610.9811907,
+    "ast_hash": "f46201301d9872f49094ff909c750966",
+    "semantic_hash": ""
+  },
+  "skills-lock.json": {
+    "mtime": 1795984956.1128948,
+    "seen": 1796149610.9811919,
+    "ast_hash": "3e10c122fe8d39cd251546e81bdbafd6",
+    "semantic_hash": ""
+  },
+  "skills/yt-chapters/chapters.py": {
+    "mtime": 1795984956.1130571,
+    "seen": 1796149610.981193,
+    "ast_hash": "13f7858ffa2056ca3275f83dc5d2a20e",
+    "semantic_hash": ""
+  },
+  "skills/yt-edit/deadair.py": {
+    "mtime": 1795984956.1131594,
+    "seen": 1796149610.9811943,
+    "ast_hash": "c0df1c65f7bdffec3673ce5913521e52",
+    "semantic_hash": ""
+  },
+  "skills/yt-package/title.py": {
+    "mtime": 1795984956.113228,
+    "seen": 1796149610.9811954,
+    "ast_hash": "e96e4c05769a48225e88a0b9a0011b90",
+    "semantic_hash": ""
+  },
+  "skills/yt-retention/retention.py": {
+    "mtime": 1795984956.1133113,
+    "seen": 1796149610.9811966,
+    "ast_hash": "52fed2d9c5245f23a7cb28beeffb2ceb",
+    "semantic_hash": ""
+  },
+  "skills/yt-script/hooks.json": {
+    "mtime": 1795984956.1133695,
+    "seen": 1796149610.981198,
+    "ast_hash": "db0e936b1818f584ca3716cc6aac910a",
+    "semantic_hash": ""
+  },
+  "skills/yt-script/hookscore.py": {
+    "mtime": 1795984956.1133695,
+    "seen": 1796149610.981199,
+    "ast_hash": "564dd86023bdfc85a0cc3a84cd0996e1",
+    "semantic_hash": ""
+  },
+  "skills/yt-viral/swipe.py": {
+    "mtime": 1795984956.1135263,
+    "seen": 1796149610.9812002,
+    "ast_hash": "d072b601f331554b5dcc9894df0f2ac2",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1795984956.05961,
+    "seen": 1796149610.9812012,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/SKILL.md": {
+    "mtime": 1796149577.2394612,
+    "seen": 1796149610.9812021,
+    "ast_hash": "95127b293f3445cac80df3f1758ecc84",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/animation.md": {
+    "mtime": 1796149547.168552,
+    "seen": 1796149610.9812033,
+    "ast_hash": "c7d20672187273b7c2465351a0d7daf5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/bpy.md": {
+    "mtime": 1796149547.1686,
+    "seen": 1796149610.9812043,
+    "ast_hash": "f9e50c55dbef36aa642f291a8a6e9e7b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/level-design.md": {
+    "mtime": 1796149547.1686196,
+    "seen": 1796149610.9812052,
+    "ast_hash": "34c05baa22f63555754bbd5d9191fc55",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/materials.md": {
+    "mtime": 1796149547.1686373,
+    "seen": 1796149610.981206,
+    "ast_hash": "f2b8dba8f7a716ff8849a1a34b396cef",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/retopology.md": {
+    "mtime": 1796149547.1686506,
+    "seen": 1796149610.9812071,
+    "ast_hash": "f53c94d9e81cbb2da3829888cd5b10c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/rigging.md": {
+    "mtime": 1796149547.1686637,
+    "seen": 1796149610.981208,
+    "ast_hash": "f5fcd557dff5c45f079d19d19b13a695",
+    "semantic_hash": ""
+  },
+  ".claude/skills/blender-mcp/references/scene.md": {
+    "mtime": 1796149547.1686773,
+    "seen": 1796149610.9812093,
+    "ast_hash": "7eb2a2d6a2a5cee92695f6e728afdd88",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-a2a/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812105,
+    "ast_hash": "5ce0c0bb9a6d30c052b3ec3bb1dfb59d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-backup-sync/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812114,
+    "ast_hash": "018c6b749a6e9bf891b9935a58bfa5d9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-batches/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812121,
+    "ast_hash": "9d089d501919554a60cb7419693afa25",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-chat/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812129,
+    "ast_hash": "725aae5ffb1610f65b5fe3fef8d89d53",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-compression/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981214,
+    "ast_hash": "7c6d39ddf2693cbb79d86a50d5832277",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-contexts/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981215,
+    "ast_hash": "22ff2dee75bd54c0e3acbe6307f26db3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-cost-usage/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812157,
+    "ast_hash": "3b0c4cf4d9fc3dc5fdcdf053d08e2248",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-eval/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812167,
+    "ast_hash": "05f449c5e10f64326e16a7817f941285",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-health/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812179,
+    "ast_hash": "89fdb48871bebc9919f1703ae21704ac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-keys/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812188,
+    "ast_hash": "13ae6a560d5d2d5bee61dd545fee1146",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-mcp/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812198,
+    "ast_hash": "f318d4ce3d0e8443b462e0b4821987a1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-models/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981221,
+    "ast_hash": "0cc525d0db23caf3140fad9839e65794",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-plugins-skills/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981222,
+    "ast_hash": "e48299fe6023969edfcd6e8b80d65dd7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-policy-audit/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812229,
+    "ast_hash": "d8419a87fa9e69c235b81c05f791dc6c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-providers/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812236,
+    "ast_hash": "5450eee8b7fe1ac54df53cf6f6e1e4aa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-resilience/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812248,
+    "ast_hash": "c40a1997ed4b7101b69d2df3f9265502",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-routing/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981229,
+    "ast_hash": "bd33553cc5f09c843c6be85af0a96667",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-serve/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812298,
+    "ast_hash": "367402861f14818d6b8468ce980cd850",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-setup/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812305,
+    "ast_hash": "e45bd2652f4fa7835ccdc5795830454c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-skill-collector/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812315,
+    "ast_hash": "54f0b717f44a3800de800c71cf12347b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/cli-tunnel/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812326,
+    "ast_hash": "37d55acb643272cda7ed44e522ca5151",
+    "semantic_hash": ""
+  },
+  ".claude/skills/config-codex-cli/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.9812334,
+    "ast_hash": "f23b8d5485f0472700e61fa68e3ad253",
+    "semantic_hash": ""
+  },
+  ".claude/skills/figma/SKILL.md": {
+    "mtime": 1795984956.059693,
+    "seen": 1796149610.981234,
+    "ast_hash": "c7edf790a29807a679e014eadde4cf4f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/SKILL.md": {
+    "mtime": 1795984956.0610862,
+    "seen": 1796149610.9812353,
+    "ast_hash": "42d1dfbb3128bfbc651d830bfe39e0d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/beats.md": {
+    "mtime": 1795984956.0615551,
+    "seen": 1796149610.981236,
+    "ast_hash": "d3af97edd4353e26d002b8abee6f5628",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/cloud.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812367,
+    "ast_hash": "51927bc4b978c536b583b964465d9af5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/cloudrun.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812376,
+    "ast_hash": "b052b451d1a8e08edce337f1624af063",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/compare-and-batch.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812386,
+    "ast_hash": "a49061fa6125910155b0b41cefc05de2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/conventions.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812396,
+    "ast_hash": "d0bdede0169c8a5deb59a37f248ad8ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/doctor-browser.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812405,
+    "ast_hash": "de0a74b57fa61a043ca86c0c390f6f22",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/feedback.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812417,
+    "ast_hash": "bd13e3bf8fb1cc729ec51281b8c5283d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/init-and-scaffold.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.981243,
+    "ast_hash": "cd339a1302e4b806e239d516156e9fab",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/lambda.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812436,
+    "ast_hash": "e5797eac540792cb2fc3c213f643384c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/lint-validate-inspect.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.981245,
+    "ast_hash": "5cd5181c781ae7dc47026b66fc88afcb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/preview-render.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812458,
+    "ast_hash": "a88e5bff0fed4e44e51a6c318a30ea35",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/unattended.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.9812467,
+    "ast_hash": "e70948049ee20797f6b7db4c3a1fef76",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-cli/references/upgrade-info-misc.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.981248,
+    "ast_hash": "382e219d402806387b41e6531d854d08",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/SKILL.md": {
+    "mtime": 1795984956.0615795,
+    "seen": 1796149610.981249,
+    "ast_hash": "76f6f0024c2bc1e0408bbfdd60ee92b3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/examples/add-block.md": {
+    "mtime": 1795984956.0624166,
+    "seen": 1796149610.9812498,
+    "ast_hash": "23eb91150351d5de8d8f3e91200404a4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/examples/add-component.md": {
+    "mtime": 1795984956.0624428,
+    "seen": 1796149610.981251,
+    "ast_hash": "5bf0c76a45d29930b7bc49fdc10af2ca",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/component-quality-bar.md": {
+    "mtime": 1795984956.0624428,
+    "seen": 1796149610.9812522,
+    "ast_hash": "89b5bb65ffb7a8821ec798f34430fd88",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/contributing.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812531,
+    "ast_hash": "aa51fcbb0599739b57b844e43aff8de9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/demo-html-pattern.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812539,
+    "ast_hash": "2636b50564e61073783b5931305bd418",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/discovery.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812546,
+    "ast_hash": "9206b6724b1c63790303deefb7f5c3f3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/install-locations.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812558,
+    "ast_hash": "2c34f30863689239717903ee3997a2ac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/placeholder-material.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812565,
+    "ast_hash": "01d8f5183f1ab2badf7f6ec5d0a21b91",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/search.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812572,
+    "ast_hash": "efc12c93abc08b55b7447811587e2d9c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/templates.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.9812582,
+    "ast_hash": "0e02988f0eee3046a67e458666e2e5c2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/wiring-blocks.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.981259,
+    "ast_hash": "ffc4c001174ee85d72e7aaddb72c48d9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes-registry/references/wiring-components.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.98126,
+    "ast_hash": "33c159dea082ec37134c0c18030e0e54",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/SKILL.md": {
+    "mtime": 1795984956.0625625,
+    "seen": 1796149610.981261,
+    "ast_hash": "0d9ee2237bb5d77d1ccd7298096460de",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md": {
+    "mtime": 1795984956.0630527,
+    "seen": 1796149610.981262,
+    "ast_hash": "5ba38284a038422a2322ee6c0684af29",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html": {
+    "mtime": 1795984956.0631866,
+    "seen": 1796149610.981263,
+    "ast_hash": "7b5126d5a584181e81944caa17ad3cfc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html": {
+    "mtime": 1795984956.0631866,
+    "seen": 1796149610.9812639,
+    "ast_hash": "14a2db60e142d390ddd0d99557ee577b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blockframe/FRAME.md": {
+    "mtime": 1795984956.0631866,
+    "seen": 1796149610.9812648,
+    "ast_hash": "92006b1d09017e54aa74b56590b56c24",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html": {
+    "mtime": 1795984956.0636358,
+    "seen": 1796149610.9812655,
+    "ast_hash": "148335502243132c5239088e07c10120",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blockframe/frame-showcase.html": {
+    "mtime": 1795984956.0636358,
+    "seen": 1796149610.9812667,
+    "ast_hash": "2c830c8107d6755b24debb3a4437206d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blue-professional/FRAME.md": {
+    "mtime": 1795984956.0636358,
+    "seen": 1796149610.9812677,
+    "ast_hash": "d9358052dfaf784a924835b90c4bacb9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html": {
+    "mtime": 1795984956.0643072,
+    "seen": 1796149610.9812686,
+    "ast_hash": "5cd55b8c3c0e122eb731c9ecbadeca40",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/blue-professional/frame-showcase.html": {
+    "mtime": 1795984956.0643072,
+    "seen": 1796149610.98127,
+    "ast_hash": "626447b0fb5cef5538a73709425c3801",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/bold-poster/FRAME.md": {
+    "mtime": 1795984956.0643072,
+    "seen": 1796149610.981271,
+    "ast_hash": "6973373644c06f2baac86fb46684c43b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html": {
+    "mtime": 1795984956.0645568,
+    "seen": 1796149610.9812717,
+    "ast_hash": "30290587265fd4b252d1f2f0055c8b72",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/bold-poster/frame-showcase.html": {
+    "mtime": 1795984956.0645568,
+    "seen": 1796149610.981273,
+    "ast_hash": "6b074b2ce7c6efc68772545a012c8c74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/broadside/FRAME.md": {
+    "mtime": 1795984956.0645568,
+    "seen": 1796149610.9812741,
+    "ast_hash": "693fd0bdffff4c5ca1ad4ad6ed49953f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/broadside/caption-skin.html": {
+    "mtime": 1795984956.0649529,
+    "seen": 1796149610.981275,
+    "ast_hash": "b95e70907fdbd84da8b56c033c1969d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/broadside/frame-showcase.html": {
+    "mtime": 1795984956.0649529,
+    "seen": 1796149610.9812758,
+    "ast_hash": "2f92f9136b4ddd80b7d504075f7dc265",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/capsule/FRAME.md": {
+    "mtime": 1795984956.0649529,
+    "seen": 1796149610.981277,
+    "ast_hash": "346c4338b3ae5096427bb4189587a990",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/capsule/caption-skin.html": {
+    "mtime": 1795984956.0653405,
+    "seen": 1796149610.981278,
+    "ast_hash": "ed5f9a940381b9dee8c2dab565f9e190",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/capsule/frame-showcase.html": {
+    "mtime": 1795984956.0653405,
+    "seen": 1796149610.9812787,
+    "ast_hash": "cd72b632231c212055b71d1f07758149",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cartesian/FRAME.md": {
+    "mtime": 1795984956.0653405,
+    "seen": 1796149610.9812794,
+    "ast_hash": "4352017c09f9ddea2084ca80a7bf089d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html": {
+    "mtime": 1795984956.065518,
+    "seen": 1796149610.9812806,
+    "ast_hash": "3f38159d6a5d53b758a15b4b7e20c8c9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cartesian/frame-showcase.html": {
+    "mtime": 1795984956.065518,
+    "seen": 1796149610.9812813,
+    "ast_hash": "368da4c00c362edd9de53700f0180723",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cobalt-grid/FRAME.md": {
+    "mtime": 1795984956.065518,
+    "seen": 1796149610.981282,
+    "ast_hash": "782391c4c78b35da693ba0bebc6985ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html": {
+    "mtime": 1795984956.0657725,
+    "seen": 1796149610.9812827,
+    "ast_hash": "ed013fc32b1c3d7aaebeb6f078001360",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html": {
+    "mtime": 1795984956.0657725,
+    "seen": 1796149610.981284,
+    "ast_hash": "ff6d6fee52eca2e81c0c02576969c027",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/FRAME.md": {
+    "mtime": 1795984956.0657725,
+    "seen": 1796149610.9812846,
+    "ast_hash": "363e13898aff87e0ab87d04b5aa7c40b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html": {
+    "mtime": 1795984956.065933,
+    "seen": 1796149610.9812853,
+    "ast_hash": "8a48220038c49d943cea1f29b338f7e1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt": {
+    "mtime": 1795984956.0660179,
+    "seen": 1796149610.981286,
+    "ast_hash": "c3722e191fd09a1822fe8dcd0ad85bf0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt": {
+    "mtime": 1795984956.0660179,
+    "seen": 1796149610.9812872,
+    "ast_hash": "2eeb2b3ada55f38ae966db32bcb1f92a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt": {
+    "mtime": 1795984956.0660179,
+    "seen": 1796149610.9812882,
+    "ast_hash": "85183f249e4d7a1dc1a19abe9c0e3887",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/code-editorial/frame-showcase.html": {
+    "mtime": 1795984956.0660179,
+    "seen": 1796149610.981289,
+    "ast_hash": "fa1c0ff5ce466a3db0c71213232e52e2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/coral/FRAME.md": {
+    "mtime": 1795984956.0660179,
+    "seen": 1796149610.9812896,
+    "ast_hash": "145c9e87c02c1f16a0008d2ecaf44952",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/coral/caption-skin.html": {
+    "mtime": 1795984956.0665503,
+    "seen": 1796149610.9812906,
+    "ast_hash": "a51b537de9f5b7fa449449ceff00eeb4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/coral/frame-showcase.html": {
+    "mtime": 1795984956.0665503,
+    "seen": 1796149610.9812913,
+    "ast_hash": "393f6441ecddd5105b28ba926dd3977e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/creative-mode/FRAME.md": {
+    "mtime": 1795984956.0665503,
+    "seen": 1796149610.9812922,
+    "ast_hash": "ecca34ad8c6faa396aba032bf63416a4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html": {
+    "mtime": 1795984956.0668187,
+    "seen": 1796149610.9812932,
+    "ast_hash": "6364be6eb21ef4b193b200b89b8592bf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/creative-mode/frame-showcase.html": {
+    "mtime": 1795984956.0668187,
+    "seen": 1796149610.9812942,
+    "ast_hash": "3766470894a7eb5d0b6425f2d0ba73b3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/daisy-days/FRAME.md": {
+    "mtime": 1795984956.0668187,
+    "seen": 1796149610.981295,
+    "ast_hash": "b49189649967cafe00146366404d8402",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html": {
+    "mtime": 1795984956.067076,
+    "seen": 1796149610.9812958,
+    "ast_hash": "9e032c24d7e99cbbed25ae5eca222986",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/daisy-days/frame-showcase.html": {
+    "mtime": 1795984956.067076,
+    "seen": 1796149610.9812965,
+    "ast_hash": "4bc097cf67016a27afa4d78a99823a81",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/editorial-forest/FRAME.md": {
+    "mtime": 1795984956.067076,
+    "seen": 1796149610.981298,
+    "ast_hash": "f9868819f7b82fb95748e06c96ce7571",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html": {
+    "mtime": 1795984956.0672805,
+    "seen": 1796149610.9812987,
+    "ast_hash": "95dd8b5e632ce5c32e22fee5559bda55",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html": {
+    "mtime": 1795984956.0672805,
+    "seen": 1796149610.9812996,
+    "ast_hash": "d69733cbdcfec0fa3594655d7adffbc8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/captions.md": {
+    "mtime": 1795984956.0672805,
+    "seen": 1796149610.9813008,
+    "ast_hash": "964733e557339356672e2260dd50179d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/film.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813018,
+    "ast_hash": "405137e1bdd8c836fefcea84a4a6c710",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/format.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813027,
+    "ast_hash": "a8fd5b0df77beec5575b885655e27c2e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/look.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813042,
+    "ast_hash": "4ffd34125bd41bbe6891b5b474e3fcee",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/motion.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.981305,
+    "ast_hash": "f01976dcc45d16063564613f4d2ab6c3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/overlays.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813058,
+    "ast_hash": "a5c6a8e7cd832d1f11edb1430a8df863",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/path-tracing.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813066,
+    "ast_hash": "d4b9a1ba16fd18187937f7a5f0e57054",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/plugin-installation.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813075,
+    "ast_hash": "7dcf7eef984378da5a01c26a2870a75a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/review.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813085,
+    "ast_hash": "0d0e819c911a9aafe86442e4ab010098",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/runtimes.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813092,
+    "ast_hash": "eb2fc8c7219f291a4ab597de49fb3266",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/skill-lifecycle.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.98131,
+    "ast_hash": "8b9c78e0af4c8e0e13fed5ece2559bee",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/sound.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813106,
+    "ast_hash": "635178fc12227683d87253b7418c42bb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/spec.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813116,
+    "ast_hash": "ee314fe8a9051c1630cfe219030537bf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/story.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813125,
+    "ast_hash": "4b45b35f71301ccb61be38ca58a065ea",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/storyboard-format.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.9813132,
+    "ast_hash": "27e9784d09a64f364968d5368db8bb27",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/storyboard.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.981314,
+    "ast_hash": "096f6210e6f001f9be2dc57e741dbe5e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/3d.md": {
+    "mtime": 1795984956.067478,
+    "seen": 1796149610.981315,
+    "ast_hash": "e83e4f03e11176463569689c99406956",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/character.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.9813156,
+    "ast_hash": "05fdbafa48aec434c0927f9c2d57fa08",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/data.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.9813166,
+    "ast_hash": "e7fc35c1f302efeadc6762795fb943cb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/explainer.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.9813173,
+    "ast_hash": "61a75f88c6223d7fe0a3a5265048c812",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/launch.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.9813182,
+    "ast_hash": "a78bfe4fa53d1e2d7eadb75d0a0f560b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/music.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.981319,
+    "ast_hash": "91540ec4b9fc45c665b988d6830c15fe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/hyperframes/references/types/vertical.md": {
+    "mtime": 1795984956.0682795,
+    "seen": 1796149610.98132,
+    "ast_hash": "b5f660a6e5fa9044f0f3013a20e77774",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-audit/SKILL.md": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9813206,
+    "ast_hash": "592c8695eebee723d0cc933be2de2069",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-caption/SKILL.md": {
+    "mtime": 1795984956.0685956,
+    "seen": 1796149610.9813216,
+    "ast_hash": "e9e1a18841dcab20e5c108acf405bdab",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-carousel/SKILL.md": {
+    "mtime": 1795984956.069042,
+    "seen": 1796149610.9813228,
+    "ast_hash": "a7c5d3a3a3c4c982d44405f34d57ac19",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-comment/SKILL.md": {
+    "mtime": 1795984956.069042,
+    "seen": 1796149610.9813235,
+    "ast_hash": "2b98e6fc27cb3dcac68c73da796a5717",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-dm/SKILL.md": {
+    "mtime": 1795984956.069042,
+    "seen": 1796149610.9813244,
+    "ast_hash": "de0550c6e1532737405209efaf810313",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-human/SKILL.md": {
+    "mtime": 1795984956.069042,
+    "seen": 1796149610.9813254,
+    "ast_hash": "d6b4167788ddd3edf9db58e9c9be77d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-plan/SKILL.md": {
+    "mtime": 1795984956.0695052,
+    "seen": 1796149610.981326,
+    "ast_hash": "3f8bb8784f61eae745de7fb1d1e8ffc2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-profile/SKILL.md": {
+    "mtime": 1795984956.0695052,
+    "seen": 1796149610.981327,
+    "ast_hash": "5df090b01c3877defe802194b6305963",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-reel/SKILL.md": {
+    "mtime": 1795984956.069761,
+    "seen": 1796149610.9813278,
+    "ast_hash": "f678c2820bed123430b4be0a5c26ec9d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-reply/SKILL.md": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9813287,
+    "ast_hash": "be7cf591d24d1e347002e4d5bb1f8215",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-repurpose/SKILL.md": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9813294,
+    "ast_hash": "a20f2d288669da01c3ba0becaae3bc69",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-story/SKILL.md": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9813304,
+    "ast_hash": "5d8c27abea5153c76f427a1a0b25f26e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ig-viral/SKILL.md": {
+    "mtime": 1795984956.0698428,
+    "seen": 1796149610.9813318,
+    "ast_hash": "147452596172dfdcafc84d4e97885488",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/01-candidate-profile.md": {
+    "mtime": 1795984956.0702288,
+    "seen": 1796149610.9813325,
+    "ast_hash": "f2e9aba815914d2f8c1729e56cdb02f0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/02-behavioral-profile.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813335,
+    "ast_hash": "5a506615ec87f17371a09b083295442b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/03-writing-style.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.981334,
+    "ast_hash": "8e872925656c8b885284bb1e8c554f17",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/04-job-evaluation.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813347,
+    "ast_hash": "feaaa4537d2eace53a0d0abbc1e6201e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/05-cv-templates.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813359,
+    "ast_hash": "4191b1c786be0fbc3fd486ec18524af6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/06-cover-letter-templates.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813364,
+    "ast_hash": "f957b1d0e0983b28d3eb840838e515bb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/07-interview-prep.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813375,
+    "ast_hash": "66732a7157bfb303c238197da22ab75c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/08-application-forms.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813383,
+    "ast_hash": "37f2f5da2c6ddbc999f54351898d439b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/09-web-research.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813395,
+    "ast_hash": "2f9b13016a857e65b827198ade52de69",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/10-echo-traps.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813402,
+    "ast_hash": "4f9c5d2146e17b526b7ba1853b1e5be4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-application-assistant/SKILL.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.981341,
+    "ast_hash": "16bff9e589d177a3300d4304dd49f3ef",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-scraper/SKILL.md": {
+    "mtime": 1795984956.0703094,
+    "seen": 1796149610.9813416,
+    "ast_hash": "46b8624cc92e607cd95ba4c09ae8f5db",
+    "semantic_hash": ""
+  },
+  ".claude/skills/job-scraper/search-queries.md": {
+    "mtime": 1795984956.0709813,
+    "seen": 1796149610.9813426,
+    "ast_hash": "7933d48ac014a69f9a1e296928fb9aa3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/SKILL.md": {
+    "mtime": 1795984956.0710332,
+    "seen": 1796149610.9813435,
+    "ast_hash": "330276c4275f5409ae26a84118de7a29",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/CREDITS.md": {
+    "mtime": 1795984956.0710785,
+    "seen": 1796149610.9813442,
+    "ast_hash": "58e8dc66d16a0bb83f66e59e7bbff942",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/bgm.md": {
+    "mtime": 1795984956.074635,
+    "seen": 1796149610.981345,
+    "ast_hash": "e48b240a68e9b7cbca2e3fa88c001b74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/captions/authoring.md": {
+    "mtime": 1795984956.0779953,
+    "seen": 1796149610.981346,
+    "ast_hash": "7b21f045931a72c870ffd583777e7202",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/captions/motion.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813468,
+    "ast_hash": "680e97ac552d27c7143c4bf56ac6c77e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/captions/transcript-handling.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813478,
+    "ast_hash": "7695a6214621cd94c3d9e7f069a0cc0c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/remove-background.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813485,
+    "ast_hash": "0d8f9a6c0665e9bdfb4fed4877622caf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/requirements.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.98135,
+    "ast_hash": "41ba681c8ed3447627eb8ca9d40a9209",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/sfx.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.981351,
+    "ast_hash": "c387d0718c2cef5001e8131fa181041e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/transcribe.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813516,
+    "ast_hash": "1f25fb1c1aae3421add0f6dabc6af021",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/tts-to-captions.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813523,
+    "ast_hash": "2379d03c180852d1fc504a8dfc67279f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/references/tts.md": {
+    "mtime": 1795984956.0780585,
+    "seen": 1796149610.9813533,
+    "ast_hash": "42574958e2f63a454d382852b249870b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/luts/README.md": {
+    "mtime": 1795984956.0789242,
+    "seen": 1796149610.981354,
+    "ast_hash": "e29a4f05ded55c6c7093307217741a0a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/audio.md": {
+    "mtime": 1795984956.0803003,
+    "seen": 1796149610.9813547,
+    "ast_hash": "8242dedf38d7742e295112177c525d46",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/grading.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813557,
+    "ast_hash": "388d9188bedd6125cf8651b1503b682f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/heygen.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813569,
+    "ast_hash": "de80613aa0eb20ea5043c0fe5c67176d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/local.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813576,
+    "ast_hash": "49743a0c6d5b7872418a0ae36fae6aaa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/media-treatment-recipes.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813585,
+    "ast_hash": "8f7fda7e23a74010763fdfb2b875b8db",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/media-treatments.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813597,
+    "ast_hash": "b3b74982b6242cb2b5166156cc14f6fe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/memory.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813604,
+    "ast_hash": "b3e07125c97a3436406d6fbc5eb40d27",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/meta.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813612,
+    "ast_hash": "bfc483bc15f73c263bb5c97817105f74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/mixing.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.981362,
+    "ast_hash": "cef5654325cdc80170f532885f1cbb03",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/operations.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813626,
+    "ast_hash": "8800f21e9a26eaa43600b571439b9dc9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/resolve.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813635,
+    "ast_hash": "8b0e7ef5f6e520dad0a50ade5711ebbb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/setup-providers.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813645,
+    "ast_hash": "aea586b3229296237da1cfd6a555c855",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/references/telemetry-dashboard.md": {
+    "mtime": 1795984956.0803523,
+    "seen": 1796149610.9813652,
+    "ast_hash": "6c314a1edba0aeedae9715bf6e26c02e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-agents-a2a/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.981366,
+    "ast_hash": "bd19d94da6105bf61ae2cb13647b4818",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-api-keys/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.981367,
+    "ast_hash": "5c341b3044dabffa660f6538438cac05",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-auth/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9813678,
+    "ast_hash": "252fcf7084e9a1d8cde6d608dc0f156f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-budget/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9813688,
+    "ast_hash": "0b677574dba91ae4e683e5d1b8c76492",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-cache/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9813695,
+    "ast_hash": "a91b420ee89aeb7ee31f34b9b9ae0add",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-cli-tools/SKILL.md": {
+    "mtime": 1795984956.0812423,
+    "seen": 1796149610.9813704,
+    "ast_hash": "378d9f32253da1abddfce6323b48b5a4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-cli-tools/references/endpoints.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.9813714,
+    "ast_hash": "1f6bb9230a2323da0e65f62314b19988",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-combos-routing/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.981372,
+    "ast_hash": "ed547f3e62ad3eed3c0e858bf18741d0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-compression/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.9813735,
+    "ast_hash": "573d40409cb73a957ae3d00851c58c36",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-context-rtk/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.9813743,
+    "ast_hash": "30ff63851ad71b4b6c33428292e7ec48",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-db-backups/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.981375,
+    "ast_hash": "4914a5e41577d1a0ef69c247764a4631",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-github-skills/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.9813757,
+    "ast_hash": "d2e607bef4e508eef004bb7939f23f8f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-inference/SKILL.md": {
+    "mtime": 1795984956.082523,
+    "seen": 1796149610.981377,
+    "ast_hash": "8ad1875377c3c833cc3b9507b77c4496",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-inference/references/endpoints.md": {
+    "mtime": 1795984956.0831506,
+    "seen": 1796149610.9813776,
+    "ast_hash": "3be5e3285732b62e0e6a3db1c235ae18",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-mcp/SKILL.md": {
+    "mtime": 1795984956.0831506,
+    "seen": 1796149610.9813783,
+    "ast_hash": "dfc65451d96d52fbe7e59d80c272b57b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-models/SKILL.md": {
+    "mtime": 1795984956.0831506,
+    "seen": 1796149610.981379,
+    "ast_hash": "70a46698503ce0bf5b0c74bc2bebf65e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-providers/SKILL.md": {
+    "mtime": 1795984956.0831506,
+    "seen": 1796149610.98138,
+    "ast_hash": "b80cd6001cfee82090f38d5fc9dcf0df",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-providers/references/endpoints.md": {
+    "mtime": 1795984956.0835235,
+    "seen": 1796149610.981381,
+    "ast_hash": "a24a321f3a0a686fbbf5899ac8b02113",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-proxies/SKILL.md": {
+    "mtime": 1795984956.0835235,
+    "seen": 1796149610.9813817,
+    "ast_hash": "b1c3fdca7ae27360e011dbb78bfd6290",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-resilience/SKILL.md": {
+    "mtime": 1795984956.0835235,
+    "seen": 1796149610.9813828,
+    "ast_hash": "814358b1cedb38ba035ab66a2b35b7ab",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-settings/SKILL.md": {
+    "mtime": 1795984956.0835235,
+    "seen": 1796149610.9813836,
+    "ast_hash": "13de52206b1d48ef8e2bb33218552f03",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-settings/references/endpoints.md": {
+    "mtime": 1795984956.0837908,
+    "seen": 1796149610.9813845,
+    "ast_hash": "63ffe5752e998094b63d373e61385765",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-sync-cloud/SKILL.md": {
+    "mtime": 1795984956.0837908,
+    "seen": 1796149610.9813852,
+    "ast_hash": "c9f7ddd8e35168992736034ac0e89791",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-tunnels/SKILL.md": {
+    "mtime": 1795984956.0837908,
+    "seen": 1796149610.981386,
+    "ast_hash": "8f7d55fe8132760660e5f7e6853556e8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-usage-logs/SKILL.md": {
+    "mtime": 1795984956.0837908,
+    "seen": 1796149610.981387,
+    "ast_hash": "86e9498ef9ea11a3cebceec409ff3834",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-version-manager/SKILL.md": {
+    "mtime": 1795984956.0837908,
+    "seen": 1796149610.9813879,
+    "ast_hash": "0ebea446ede3e9cefbe0228cfc8cf9a9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-version-manager/references/endpoints.md": {
+    "mtime": 1795984956.0840325,
+    "seen": 1796149610.9813886,
+    "ast_hash": "62efe9fb085d72d03ff77052a2c0b5fc",
+    "semantic_hash": ""
+  },
+  ".claude/skills/omni-webhooks/SKILL.md": {
+    "mtime": 1795984956.0840325,
+    "seen": 1796149610.9813895,
+    "ast_hash": "ac34793d2399cdbd0a8dcf2e6bd453d2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ponytail/SKILL.md": {
+    "mtime": 1795984956.0840325,
+    "seen": 1796149610.9813902,
+    "ast_hash": "eca15b749bb5fb75a4d303280bc706a6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/SKILL.md": {
+    "mtime": 1795984956.0840325,
+    "seen": 1796149610.9813912,
+    "ast_hash": "b3ccbc976af413d2443aad73921a0425",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/REFERENCE.md": {
+    "mtime": 1795984956.084206,
+    "seen": 1796149610.9813921,
+    "ast_hash": "a1f25c667ab1ac93321fba8980bee44e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/display-captions.md": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.9813929,
+    "ast_hash": "440ec9be73b173d27ee16ae9c4e8d312",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/import-srt-captions.md": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.9813938,
+    "ast_hash": "c8cee458326c67488bf58c7664e76ecd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/transcribe-captions.md": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.9813948,
+    "ast_hash": "c3f3e50a950a304d4fece6541325324d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-create/REFERENCE.md": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.9813957,
+    "ast_hash": "56b61caa6678d158c28d012572075ec1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-create/tailwind.md": {
+    "mtime": 1795984956.084434,
+    "seen": 1796149610.9813964,
+    "ast_hash": "3ff8ccdd1bc70c1a4fdef4f1d5604c57",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-create/video-layout.md": {
+    "mtime": 1795984956.084434,
+    "seen": 1796149610.9813972,
+    "ast_hash": "bfdbaca86d6bd4ee8164aa4415fd9c44",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-docs/REFERENCE.md": {
+    "mtime": 1795984956.084434,
+    "seen": 1796149610.9813983,
+    "ast_hash": "f64d156b31b785aeaf7f17956c75040c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-interactivity/REFERENCE.md": {
+    "mtime": 1795984956.0845273,
+    "seen": 1796149610.981399,
+    "ast_hash": "943cf98ab7d16ae096b766ded1d37584",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-interactivity/inline-effects.md": {
+    "mtime": 1795984956.0846353,
+    "seen": 1796149610.9813998,
+    "ast_hash": "5b6fc21663052e5139122df3b21a7640",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-interactivity/timeline-structure.md": {
+    "mtime": 1795984956.0846353,
+    "seen": 1796149610.9814007,
+    "ast_hash": "7cce209e91db22b4f46d06eb5e4e889e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-license/REFERENCE.md": {
+    "mtime": 1795984956.0846353,
+    "seen": 1796149610.9814017,
+    "ast_hash": "58fca8a92c30a0919998407eae6bccd8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/REFERENCE.md": {
+    "mtime": 1795984956.0847523,
+    "seen": 1796149610.9814024,
+    "ast_hash": "d38d581f707366766b50536700784763",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "mtime": 1795984956.08492,
+    "seen": 1796149610.981403,
+    "ast_hash": "f7ca75361c3fb0e1894185cf57202386",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "mtime": 1795984956.0850272,
+    "seen": 1796149610.981404,
+    "ast_hash": "1b40a1095ab83282c89ee3fd8167e8f4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "mtime": 1795984956.0852222,
+    "seen": 1796149610.981405,
+    "ast_hash": "385bd23e9b4e1f2ca09310e4309464e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "mtime": 1795984956.0852222,
+    "seen": 1796149610.981406,
+    "ast_hash": "d652e3755653b3246512ded9d6bcd99c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "mtime": 1795984956.0852222,
+    "seen": 1796149610.9814067,
+    "ast_hash": "31455a442f458b4d2b0b43b1888234ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "mtime": 1795984956.0854344,
+    "seen": 1796149610.9814076,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "mtime": 1795984956.0854344,
+    "seen": 1796149610.9814088,
+    "ast_hash": "f327e9c9ad26ac6bc86211445a14025e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "mtime": 1795984956.085537,
+    "seen": 1796149610.98141,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "mtime": 1795984956.085537,
+    "seen": 1796149610.9814105,
+    "ast_hash": "9cd78e6fae37e6b4a74985b16e496bc1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "mtime": 1795984956.0856075,
+    "seen": 1796149610.9814117,
+    "ast_hash": "b9f90f1791bddbbe22ca599ba2f9810b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "mtime": 1795984956.0856688,
+    "seen": 1796149610.9814126,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "mtime": 1795984956.0856688,
+    "seen": 1796149610.9814134,
+    "ast_hash": "b125c4c94fe7e0ab35bcd8358271812f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/3d.md": {
+    "mtime": 1795984956.0856688,
+    "seen": 1796149610.981414,
+    "ast_hash": "40d292c8f9268f4dfe72d0019b28d53e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/REFERENCE.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814148,
+    "ast_hash": "0bc8b07f6693fbc30683930b25e84597",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/arabic-text.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814157,
+    "ast_hash": "ff42cf6468ed251fe7c95e51b55af991",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/audio-visualization.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814165,
+    "ast_hash": "687ec85f51a09bb359c0805ee65b1f60",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/audio.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814174,
+    "ast_hash": "2faf94017f25e5b77971ceec7a70f0f1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/calculate-metadata.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814181,
+    "ast_hash": "78b9973387b0e8b23b28200c8040beaa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/color-correction.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.981419,
+    "ast_hash": "ee0c341aefb43a8b0015f9c04363128a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/compositions.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.98142,
+    "ast_hash": "2f7f208c966552d0dc14bb41cf2b865a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/connected-compositions.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814208,
+    "ast_hash": "8c6a425ff1e69706241ae64a6842af7f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/cropping.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814215,
+    "ast_hash": "3dc551d53ced1781be20e439b9394997",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/effects.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814224,
+    "ast_hash": "e6e7941ec651791838c497ef6137ae0e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/embedding-videos.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814231,
+    "ast_hash": "384ad529d631cc5ab0facdf659d7f623",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/ffmpeg.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814239,
+    "ast_hash": "cc0864b3a11f5dce10a87435021bc6b3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/gifs.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814246,
+    "ast_hash": "0b182aee7126714c5f451559eb4eb261",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/google-fonts.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814258,
+    "ast_hash": "24c72175f91e15965a24ab5fbc6bd019",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/html-in-canvas.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814265,
+    "ast_hash": "3976d9ef1cc16c17b97e52d5b16f72c6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/images.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814272,
+    "ast_hash": "b143e1e93481cf6beffab36c2416fa81",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/light-leaks.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.981428,
+    "ast_hash": "795f64c3b181edfb68a2d64c56302984",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/local-fonts.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.981429,
+    "ast_hash": "58007c179d6a23fd39ef2d0b2d18242e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/lottie.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814298,
+    "ast_hash": "a2f9603f307eca6fb3c932bdcc6ce733",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/measuring-dom-nodes.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814308,
+    "ast_hash": "890ab376167285b81becf77736a8f002",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/measuring-text.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814315,
+    "ast_hash": "b07574d935dc33b7b850589695bbc06c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/motion-blur.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814324,
+    "ast_hash": "42acc63e5c0e21dba413c5500dddc00d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/multi-scene-video.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814332,
+    "ast_hash": "380750d1e5d425ece816810488ea759a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/parameters.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.981434,
+    "ast_hash": "fc0c4f730bb7db135ffac795dec4483a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9814348,
+    "ast_hash": "d38d581f707366766b50536700784763",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "mtime": 1795984956.0864997,
+    "seen": 1796149610.9814355,
+    "ast_hash": "f7ca75361c3fb0e1894185cf57202386",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "mtime": 1795984956.0865898,
+    "seen": 1796149610.9814365,
+    "ast_hash": "1b40a1095ab83282c89ee3fd8167e8f4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "mtime": 1795984956.08675,
+    "seen": 1796149610.9814372,
+    "ast_hash": "385bd23e9b4e1f2ca09310e4309464e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "mtime": 1795984956.08675,
+    "seen": 1796149610.981438,
+    "ast_hash": "d652e3755653b3246512ded9d6bcd99c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "mtime": 1795984956.08675,
+    "seen": 1796149610.9814389,
+    "ast_hash": "31455a442f458b4d2b0b43b1888234ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "mtime": 1795984956.0869448,
+    "seen": 1796149610.9814398,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "mtime": 1795984956.0869448,
+    "seen": 1796149610.9814405,
+    "ast_hash": "f327e9c9ad26ac6bc86211445a14025e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "mtime": 1795984956.0870519,
+    "seen": 1796149610.9814413,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "mtime": 1795984956.0870519,
+    "seen": 1796149610.9814422,
+    "ast_hash": "9cd78e6fae37e6b4a74985b16e496bc1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "mtime": 1795984956.08715,
+    "seen": 1796149610.9814432,
+    "ast_hash": "b9f90f1791bddbbe22ca599ba2f9810b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814441,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814448,
+    "ast_hash": "d4a08ae7ad4a5b70ebe23dbf0426b6b0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/sequencing.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814456,
+    "ast_hash": "c0f01bf862394dac13be60a117513e37",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/sfx.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814467,
+    "ast_hash": "a68d4ec44fc1a61c2c89ec29b19f43d8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/silence-detection.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814475,
+    "ast_hash": "4b2b7c0750624a3c77d8ed0ef411895a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/text-highlights.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814482,
+    "ast_hash": "4deb75104e42a4c72461b624f5b60c2d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/timing-props.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.981449,
+    "ast_hash": "6e394b9b10652949bb57b9863ed7f5d9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/timing.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814498,
+    "ast_hash": "60f636bfbd639434e26b1c053e347b4d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/transitions.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814508,
+    "ast_hash": "fd3c5d6582a610cf3eba70bf57f61659",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/video-editing.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814515,
+    "ast_hash": "896d44e5966b91dc29d2a7a53b89c419",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/video-matting.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814522,
+    "ast_hash": "2d91bd962a682fff41d075aec385f12c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/REFERENCE.md": {
+    "mtime": 1795984956.0872176,
+    "seen": 1796149610.9814534,
+    "ast_hash": "cfc088d19d28340ced3f9c5e49106f2a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/get-audio-duration.md": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.9814541,
+    "ast_hash": "e63d07ca391bae5be6c0e10d7613a77a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/get-video-dimensions.md": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.9814548,
+    "ast_hash": "fa72e8c5e771d83b15ee32ce0c26a3ce",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/get-video-duration.md": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.9814556,
+    "ast_hash": "bbf74f796dc7ec1cb3c1d09ab3f1551e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-render/REFERENCE.md": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.9814563,
+    "ast_hash": "ccc01f49a2401b6b927ceac95a2fe1c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-render/opentimeline.md": {
+    "mtime": 1795984956.087642,
+    "seen": 1796149610.9814575,
+    "ast_hash": "1b8b0bc89df774541674d3a4b41784d7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-render/transparent-videos.md": {
+    "mtime": 1795984956.087642,
+    "seen": 1796149610.9814582,
+    "ast_hash": "9c4eb35d53624169b032d63739d2cf35",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/REFERENCE.md": {
+    "mtime": 1795984956.087642,
+    "seen": 1796149610.981459,
+    "ast_hash": "d955eae5f6c3ef667ffd2c37f01d25e5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/framework.md": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9814596,
+    "ast_hash": "ec3c4f4b914fd59eb92318a14791aca0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/player.md": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9814606,
+    "ast_hash": "ce1c6b53eb24d9a196a3a7430b6c5a47",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/rendering.md": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9814613,
+    "ast_hash": "7b46aba657d5766e6fe65c8e02388d3e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-studio/REFERENCE.md": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9814622,
+    "ast_hash": "62038b380a683649a9110c21ff213257",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-upgrade/REFERENCE.md": {
+    "mtime": 1795984956.0879145,
+    "seen": 1796149610.981463,
+    "ast_hash": "c29510f3e67ab1a86efcfe9d42c1eb7a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/SKILL.md": {
+    "mtime": 1795984956.087975,
+    "seen": 1796149610.9814644,
+    "ast_hash": "b277994851d548a29fb5c01d690be6f9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/display-captions.md": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.981465,
+    "ast_hash": "440ec9be73b173d27ee16ae9c4e8d312",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/import-srt-captions.md": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.981466,
+    "ast_hash": "c8cee458326c67488bf58c7664e76ecd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/transcribe-captions.md": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.9814668,
+    "ast_hash": "c3f3e50a950a304d4fece6541325324d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-create/SKILL.md": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.9814677,
+    "ast_hash": "f04fd8df239df879b9b8c93d8d714369",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-create/tailwind.md": {
+    "mtime": 1795984956.088184,
+    "seen": 1796149610.9814684,
+    "ast_hash": "3ff8ccdd1bc70c1a4fdef4f1d5604c57",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-create/video-layout.md": {
+    "mtime": 1795984956.088184,
+    "seen": 1796149610.9814692,
+    "ast_hash": "bfdbaca86d6bd4ee8164aa4415fd9c44",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-docs/SKILL.md": {
+    "mtime": 1795984956.088184,
+    "seen": 1796149610.9814699,
+    "ast_hash": "48911d1b3ea40b9cf9b5c84be16412fa",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-interactivity/SKILL.md": {
+    "mtime": 1795984956.0882576,
+    "seen": 1796149610.9814708,
+    "ast_hash": "0abf1d2ba6b0a9469ae62b13750e8d62",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-interactivity/inline-effects.md": {
+    "mtime": 1795984956.088319,
+    "seen": 1796149610.9814718,
+    "ast_hash": "5b6fc21663052e5139122df3b21a7640",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-interactivity/timeline-structure.md": {
+    "mtime": 1795984956.088319,
+    "seen": 1796149610.9814723,
+    "ast_hash": "8781734cf8998367d46d33bb8f624ea1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-license/SKILL.md": {
+    "mtime": 1795984956.088319,
+    "seen": 1796149610.981473,
+    "ast_hash": "58fca8a92c30a0919998407eae6bccd8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/SKILL.md": {
+    "mtime": 1795984956.0884006,
+    "seen": 1796149610.9814737,
+    "ast_hash": "d38d581f707366766b50536700784763",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "mtime": 1795984956.0884998,
+    "seen": 1796149610.9814749,
+    "ast_hash": "f7ca75361c3fb0e1894185cf57202386",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "mtime": 1795984956.088584,
+    "seen": 1796149610.9814756,
+    "ast_hash": "1b40a1095ab83282c89ee3fd8167e8f4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "mtime": 1795984956.0887413,
+    "seen": 1796149610.9814763,
+    "ast_hash": "385bd23e9b4e1f2ca09310e4309464e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "mtime": 1795984956.0887413,
+    "seen": 1796149610.981477,
+    "ast_hash": "d652e3755653b3246512ded9d6bcd99c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "mtime": 1795984956.0887413,
+    "seen": 1796149610.981478,
+    "ast_hash": "31455a442f458b4d2b0b43b1888234ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "mtime": 1795984956.0889704,
+    "seen": 1796149610.9814787,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "mtime": 1795984956.0889704,
+    "seen": 1796149610.9814794,
+    "ast_hash": "f327e9c9ad26ac6bc86211445a14025e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "mtime": 1795984956.089075,
+    "seen": 1796149610.9814804,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "mtime": 1795984956.089075,
+    "seen": 1796149610.9814813,
+    "ast_hash": "9cd78e6fae37e6b4a74985b16e496bc1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "mtime": 1795984956.0891652,
+    "seen": 1796149610.981482,
+    "ast_hash": "b9f90f1791bddbbe22ca599ba2f9810b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "mtime": 1795984956.0892286,
+    "seen": 1796149610.9814827,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "mtime": 1795984956.0892286,
+    "seen": 1796149610.9814837,
+    "ast_hash": "2bcc5c02c5137496df379c52373ed9b6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/3d.md": {
+    "mtime": 1795984956.0892286,
+    "seen": 1796149610.981485,
+    "ast_hash": "40d292c8f9268f4dfe72d0019b28d53e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/SKILL.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814856,
+    "ast_hash": "5c5f9969264d2b26cd099cc99410b5c5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/arabic-text.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814863,
+    "ast_hash": "ff42cf6468ed251fe7c95e51b55af991",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/audio-visualization.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981487,
+    "ast_hash": "687ec85f51a09bb359c0805ee65b1f60",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/audio.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981488,
+    "ast_hash": "5665b1112029e872f3fa338e1026e712",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/calculate-metadata.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981489,
+    "ast_hash": "98e108ad1293049b787bd0f299045ddd",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/color-correction.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814897,
+    "ast_hash": "ee0c341aefb43a8b0015f9c04363128a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/compositions.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814904,
+    "ast_hash": "73566fd12b1eea4485f49bc59b44bca6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/connected-compositions.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981491,
+    "ast_hash": "5e44acf5388cc9e2526cd82a08abf3b5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/cropping.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814923,
+    "ast_hash": "ed7f0453443db365808d8079ed1c8bb7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/effects.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981493,
+    "ast_hash": "e6e7941ec651791838c497ef6137ae0e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/embedding-videos.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814937,
+    "ast_hash": "384ad529d631cc5ab0facdf659d7f623",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/ffmpeg.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814944,
+    "ast_hash": "cc0864b3a11f5dce10a87435021bc6b3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/gifs.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814956,
+    "ast_hash": "0b182aee7126714c5f451559eb4eb261",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/google-fonts.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814963,
+    "ast_hash": "24c72175f91e15965a24ab5fbc6bd019",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/html-in-canvas.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981497,
+    "ast_hash": "3976d9ef1cc16c17b97e52d5b16f72c6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/images.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814978,
+    "ast_hash": "b143e1e93481cf6beffab36c2416fa81",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/light-leaks.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981499,
+    "ast_hash": "795f64c3b181edfb68a2d64c56302984",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/local-fonts.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9814997,
+    "ast_hash": "58007c179d6a23fd39ef2d0b2d18242e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/lottie.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9815004,
+    "ast_hash": "a2f9603f307eca6fb3c932bdcc6ce733",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/measuring-dom-nodes.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981501,
+    "ast_hash": "890ab376167285b81becf77736a8f002",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/measuring-text.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9815023,
+    "ast_hash": "b07574d935dc33b7b850589695bbc06c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/motion-blur.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9815032,
+    "ast_hash": "42acc63e5c0e21dba413c5500dddc00d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/multi-scene-video.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981504,
+    "ast_hash": "0dc20ff302ff7e857a6d5f14ffe75428",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/parameters.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.981505,
+    "ast_hash": "fc0c4f730bb7db135ffac795dec4483a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/REFERENCE.md": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9815059,
+    "ast_hash": "d38d581f707366766b50536700784763",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md": {
+    "mtime": 1795984956.0902576,
+    "seen": 1796149610.9815066,
+    "ast_hash": "f7ca75361c3fb0e1894185cf57202386",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md": {
+    "mtime": 1795984956.0904753,
+    "seen": 1796149610.9815075,
+    "ast_hash": "1b40a1095ab83282c89ee3fd8167e8f4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md": {
+    "mtime": 1795984956.0906398,
+    "seen": 1796149610.9815083,
+    "ast_hash": "385bd23e9b4e1f2ca09310e4309464e9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/cesium/references/3d-troubleshooting.md": {
+    "mtime": 1795984956.0906398,
+    "seen": 1796149610.9815092,
+    "ast_hash": "d652e3755653b3246512ded9d6bcd99c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md": {
+    "mtime": 1795984956.0906398,
+    "seen": 1796149610.9815102,
+    "ast_hash": "31455a442f458b4d2b0b43b1888234ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/mapbox/references/render-stability.md": {
+    "mtime": 1795984956.0908363,
+    "seen": 1796149610.9815109,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md": {
+    "mtime": 1795984956.0908363,
+    "seen": 1796149610.9815116,
+    "ast_hash": "f327e9c9ad26ac6bc86211445a14025e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maplibre/references/render-stability.md": {
+    "mtime": 1795984956.0909395,
+    "seen": 1796149610.9815128,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md": {
+    "mtime": 1795984956.0909395,
+    "seen": 1796149610.9815135,
+    "ast_hash": "9cd78e6fae37e6b4a74985b16e496bc1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md": {
+    "mtime": 1795984956.0910058,
+    "seen": 1796149610.9815142,
+    "ast_hash": "b9f90f1791bddbbe22ca599ba2f9810b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/maptiler/references/render-stability.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.981515,
+    "ast_hash": "96a9f7df09b2127e7aabf734b84b8a70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/techniques/static-map/TECHNIQUE.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815161,
+    "ast_hash": "7a217fa281b29edf54f42508e701305d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/sequencing.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815168,
+    "ast_hash": "735283e518c5cfcae147dfc8fa468ea8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/sfx.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815176,
+    "ast_hash": "a68d4ec44fc1a61c2c89ec29b19f43d8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/silence-detection.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815183,
+    "ast_hash": "4b2b7c0750624a3c77d8ed0ef411895a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/text-highlights.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815195,
+    "ast_hash": "f19be87d34230a975ca3c8f2471c4909",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/timing-props.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815202,
+    "ast_hash": "c5dd85174d8113eef6c150668e843208",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/timing.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.981521,
+    "ast_hash": "60f636bfbd639434e26b1c053e347b4d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/transitions.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815216,
+    "ast_hash": "9589da4b67e7a8d29070951f11735459",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/video-editing.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815228,
+    "ast_hash": "ba806e3b399da8e1eeca5d26db6523ba",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/video-matting.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815235,
+    "ast_hash": "2d91bd962a682fff41d075aec385f12c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/SKILL.md": {
+    "mtime": 1795984956.0910685,
+    "seen": 1796149610.9815242,
+    "ast_hash": "cfc088d19d28340ced3f9c5e49106f2a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/get-audio-duration.md": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.981525,
+    "ast_hash": "e63d07ca391bae5be6c0e10d7613a77a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/get-video-dimensions.md": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.9815307,
+    "ast_hash": "fa72e8c5e771d83b15ee32ce0c26a3ce",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/get-video-duration.md": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.9815314,
+    "ast_hash": "bbf74f796dc7ec1cb3c1d09ab3f1551e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-render/SKILL.md": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.9815323,
+    "ast_hash": "02d3fddc74dcdad2d54dc427224878ae",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-render/opentimeline.md": {
+    "mtime": 1795984956.0914502,
+    "seen": 1796149610.9815333,
+    "ast_hash": "1b8b0bc89df774541674d3a4b41784d7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-render/transparent-videos.md": {
+    "mtime": 1795984956.0914502,
+    "seen": 1796149610.981534,
+    "ast_hash": "9c4eb35d53624169b032d63739d2cf35",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/SKILL.md": {
+    "mtime": 1795984956.0914502,
+    "seen": 1796149610.981535,
+    "ast_hash": "d955eae5f6c3ef667ffd2c37f01d25e5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/framework.md": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9815357,
+    "ast_hash": "ec3c4f4b914fd59eb92318a14791aca0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/player.md": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9815366,
+    "ast_hash": "ce1c6b53eb24d9a196a3a7430b6c5a47",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/rendering.md": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9815373,
+    "ast_hash": "9a33554867847e036d356dea1cf9b10a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-studio/SKILL.md": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9815383,
+    "ast_hash": "62038b380a683649a9110c21ff213257",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/SKILL.md": {
+    "mtime": 1795984956.0917215,
+    "seen": 1796149610.9815392,
+    "ast_hash": "3576eec8cf9c199db16ccc3d7d1107d1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/README.md": {
+    "mtime": 1795984956.0918782,
+    "seen": 1796149610.9815402,
+    "ast_hash": "90b9f1c558f88a0815ae3e7e2c6b4e37",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/compositions/title.html": {
+    "mtime": 1795984956.0919242,
+    "seen": 1796149610.9815412,
+    "ast_hash": "f92fe678a32bf2f3f9b3cd59706aee80",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-1-title-card/hf-src/index.html": {
+    "mtime": 1795984956.0919242,
+    "seen": 1796149610.9815423,
+    "ast_hash": "0ddf5baeaaa8f38ceb56cac9cc563b99",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/README.md": {
+    "mtime": 1795984956.0920594,
+    "seen": 1796149610.9815435,
+    "ast_hash": "151b42c376d45409cdea40a55ca40fb6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-1.html": {
+    "mtime": 1795984956.0921326,
+    "seen": 1796149610.9815445,
+    "ast_hash": "789efb9f5211e530f6e5ead5af1419a9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-2.html": {
+    "mtime": 1795984956.0921724,
+    "seen": 1796149610.9815452,
+    "ast_hash": "7033fb842490827ded68f52cc8bf8c74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/compositions/scene-3.html": {
+    "mtime": 1795984956.0921724,
+    "seen": 1796149610.981546,
+    "ast_hash": "1d38612581607a9790a276938b60bcb2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-2-multi-scene/hf-src/index.html": {
+    "mtime": 1795984956.0921724,
+    "seen": 1796149610.9815466,
+    "ast_hash": "fbb1e8af9e153c6ca5a04981ffc52d1b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/README.md": {
+    "mtime": 1795984956.0923154,
+    "seen": 1796149610.9815476,
+    "ast_hash": "d67f9dc7f1cb23be0d213fc46d966e96",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-1.html": {
+    "mtime": 1795984956.0923843,
+    "seen": 1796149610.9815485,
+    "ast_hash": "d31e2dd626dd0707fec0c6a835ab4900",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-2.html": {
+    "mtime": 1795984956.092401,
+    "seen": 1796149610.9815493,
+    "ast_hash": "49aebe2945d59a211032f960dfbf0325",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/compositions/scene-3.html": {
+    "mtime": 1795984956.092401,
+    "seen": 1796149610.9815497,
+    "ast_hash": "6902bc9fae02eb951fb285733b8a7dd3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-3-data-driven/hf-src/index.html": {
+    "mtime": 1795984956.092401,
+    "seen": 1796149610.981551,
+    "ast_hash": "63341d91572c77bb67002b981992d830",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/assets/test-corpus/tier-4-escape-hatch/README.md": {
+    "mtime": 1795984956.0929646,
+    "seen": 1796149610.9815516,
+    "ast_hash": "1908386f0de7dd2232a860aecb9d0fe1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/api-map.md": {
+    "mtime": 1795984956.0930722,
+    "seen": 1796149610.9815524,
+    "ast_hash": "bc0dc8fbded8038ce6636a068e343544",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/escape-hatch.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981553,
+    "ast_hash": "2ee6ad97429aa601c9adc1f2668ca859",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/eval.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981554,
+    "ast_hash": "f3fee9baa2d880a82eb5cc7faf9f6949",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/fonts.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981555,
+    "ast_hash": "89b7334ac99949e617880c24ef11b626",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/limitations.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.9815557,
+    "ast_hash": "4d107f39c9918924e4f245ddb66b4675",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/lottie.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.9815564,
+    "ast_hash": "4320a42b0776c78c3d5cf15f228f73e7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/media.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.9815571,
+    "ast_hash": "f0849dd707aac86bef17e16cfcc63b06",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/parameters.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981558,
+    "ast_hash": "90dc8cf3a59db73c735befbbe8794a8f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/sequencing.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981559,
+    "ast_hash": "8c5e5ac2e1c329e924a36ae039cc94c1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/timing.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.9815598,
+    "ast_hash": "86f9497d04b36e84455e5f46a3d9a9e6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-to-hyperframes/references/transitions.md": {
+    "mtime": 1795984956.0933397,
+    "seen": 1796149610.981561,
+    "ast_hash": "e7f682b5a5847a39fcda6271f4ba8ec8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-upgrade/SKILL.md": {
+    "mtime": 1795984956.0937808,
+    "seen": 1796149610.981562,
+    "ast_hash": "c29510f3e67ab1a86efcfe9d42c1eb7a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-any-video/SKILL.md": {
+    "mtime": 1795984956.093848,
+    "seen": 1796149610.9815626,
+    "ast_hash": "c06318a5b78e23c4c8f5c89d69a56493",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-any-video/references/animated.md": {
+    "mtime": 1795984956.093931,
+    "seen": 1796149610.9815636,
+    "ast_hash": "0050c5700fba9e6b96fc4420d4515bec",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-any-video/references/match.md": {
+    "mtime": 1795984956.0939565,
+    "seen": 1796149610.9815648,
+    "ast_hash": "b256018a4e6a8878dd1dfc9897757d8a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-any-video/references/people.md": {
+    "mtime": 1795984956.0939565,
+    "seen": 1796149610.9815657,
+    "ast_hash": "d35f6fb4798d21e2bd62b06dc73eef74",
+    "semantic_hash": ""
+  },
+  ".claude/skills/reverse-any-video/references/start.md": {
+    "mtime": 1795984956.0939565,
+    "seen": 1796149610.9815664,
+    "ast_hash": "89aeb113b15a757d80e5be93f930a0fe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/slideshow/SKILL.md": {
+    "mtime": 1795984956.0939565,
+    "seen": 1796149610.9815671,
+    "ast_hash": "2aded17e9a3d5d2cc647e19c64ff61e4",
+    "semantic_hash": ""
+  },
+  ".claude/skills/slideshow/references/standalone-harness.md": {
+    "mtime": 1795984956.0941238,
+    "seen": 1796149610.9815683,
+    "ast_hash": "b1ac4a386f77c41d6a7705aaf2e5deed",
+    "semantic_hash": ""
+  },
+  ".claude/skills/style-sampling/SKILL.md": {
+    "mtime": 1795984956.0941238,
+    "seen": 1796149610.981569,
+    "ast_hash": "35d0615c32b9f0407c8de7a5fc36fa76",
+    "semantic_hash": ""
+  },
+  ".claude/skills/style-sampling/references/remix.md": {
+    "mtime": 1795984956.0943592,
+    "seen": 1796149610.98157,
+    "ast_hash": "e2627bf4c8b32d4960b38813111abf70",
+    "semantic_hash": ""
+  },
+  ".claude/skills/upskill/SKILL.md": {
+    "mtime": 1795984956.0943592,
+    "seen": 1796149610.9815707,
+    "ast_hash": "aae1758e370370b318068ec04db2d4d0",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795984956.0943592,
+    "seen": 1796149610.9815717,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795984956.0943592,
+    "seen": 1796149610.9815803,
+    "ast_hash": "d2193326b932e0f59c6ab87f9dff0db1",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/agents/application-reviewer.md": {
+    "mtime": 1795984956.0946019,
+    "seen": 1796149610.981581,
+    "ast_hash": "f208c6accb482882545346a5346ce8c3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/agents/posting-fetcher.md": {
+    "mtime": 1795984956.0946338,
+    "seen": 1796149610.981582,
+    "ast_hash": "1321dbf0665719f16ac5154fb0826a71",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/agents/posting-scorer.md": {
+    "mtime": 1795984956.0946338,
+    "seen": 1796149610.981583,
+    "ast_hash": "35a093d076a710b0baf86f3dc95ad0af",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/add-portal.md": {
+    "mtime": 1795984956.0946338,
+    "seen": 1796149610.981584,
+    "ast_hash": "1da45d3cd68c19cd7441c36d95a38065",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/add-template.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815848,
+    "ast_hash": "750857dab878918adc177f8f30054320",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/apply.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815862,
+    "ast_hash": "9f1718bad6b68f976a52240fa694794b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/expand.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.981587,
+    "ast_hash": "cf676e2b53fabc5082234658bbe1d79b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/gmail-sync.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815876,
+    "ast_hash": "0ad09d8489af6bc60ab69e0ef8f60aaf",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/html-report.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815888,
+    "ast_hash": "4a7cc4f733ac3373f08305e490f01760",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/interview.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815896,
+    "ast_hash": "bf81ab0fc3b353b039fb1671c7340711",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/notion-sync.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815905,
+    "ast_hash": "3a0bb12bd7f1bfd4fb3bd550237c2124",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/outcome.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815912,
+    "ast_hash": "9f6bb9a19e3b1bc822e8bb86c800832e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/rank.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815924,
+    "ast_hash": "215ff16cf204a213cf1ca956b7e2dbe6",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/reset.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.9815934,
+    "ast_hash": "70e06a7de5d25950b6fb313ef76a93f9",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/commands/setup.md": {
+    "mtime": 1795984956.0947762,
+    "seen": 1796149610.981594,
+    "ast_hash": "316bcdaaa8ed137ee49e5f175407d1ae",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/01-candidate-profile.md": {
+    "mtime": 1795984956.0959349,
+    "seen": 1796149610.981595,
+    "ast_hash": "f2e9aba815914d2f8c1729e56cdb02f0",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/02-behavioral-profile.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.981596,
+    "ast_hash": "5a506615ec87f17371a09b083295442b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/03-writing-style.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.981597,
+    "ast_hash": "8e872925656c8b885284bb1e8c554f17",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/04-job-evaluation.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9815974,
+    "ast_hash": "feaaa4537d2eace53a0d0abbc1e6201e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/05-cv-templates.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9815984,
+    "ast_hash": "4191b1c786be0fbc3fd486ec18524af6",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/06-cover-letter-templates.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9815993,
+    "ast_hash": "f957b1d0e0983b28d3eb840838e515bb",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/07-interview-prep.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9816,
+    "ast_hash": "66732a7157bfb303c238197da22ab75c",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/08-application-forms.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9816008,
+    "ast_hash": "37f2f5da2c6ddbc999f54351898d439b",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/09-web-research.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9816017,
+    "ast_hash": "2f9b13016a857e65b827198ade52de69",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/10-echo-traps.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.981603,
+    "ast_hash": "4f9c5d2146e17b526b7ba1853b1e5be4",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-application-assistant/SKILL.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9816036,
+    "ast_hash": "a971bfab7793e5dfaa15a2823fb0b98c",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-scraper/SKILL.md": {
+    "mtime": 1795984956.0959647,
+    "seen": 1796149610.9816043,
+    "ast_hash": "c35489f0a7efdf480c035dd371759d97",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/job-scraper/search-queries.md": {
+    "mtime": 1795984956.0966728,
+    "seen": 1796149610.981605,
+    "ast_hash": "7933d48ac014a69f9a1e296928fb9aa3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.claude/skills/upskill/SKILL.md": {
+    "mtime": 1795984956.0966728,
+    "seen": 1796149610.981606,
+    "ast_hash": "0dcb65e83c3112acaf104f25982cb9c3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/ISSUE_TEMPLATE/bug-report.md": {
+    "mtime": 1795984956.0968668,
+    "seen": 1796149610.9816067,
+    "ast_hash": "7106e2df9df5b15ca456ea275a2eb89e",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1795984956.0968852,
+    "seen": 1796149610.9816074,
+    "ast_hash": "ad372c51a3b7f5d79838991e47018873",
+    "semantic_hash": ""
+  },
+  "ai-job-search/.github/upstream-wontport.txt": {
+    "mtime": 1795984956.0968852,
+    "seen": 1796149610.9816084,
+    "ast_hash": "6a0efa1ed6a19bbc0a0fcb7601418cbe",
+    "semantic_hash": ""
+  },
+  "ai-job-search/AGENTS.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.981609,
+    "ast_hash": "c3357e8d91b6558e6dea6fc35cfe8a0f",
+    "semantic_hash": ""
+  },
+  "ai-job-search/CHANGELOG.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.98161,
+    "ast_hash": "ea68218e006442ba5773d4a5d49e1671",
+    "semantic_hash": ""
+  },
+  "ai-job-search/CLAUDE.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.9816108,
+    "ast_hash": "6e0e5e1d2148cb6b1c323b5edce20326",
+    "semantic_hash": ""
+  },
+  "ai-job-search/CONTRIBUTING.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.9816113,
+    "ast_hash": "f994c4c122970cfe82873fd7a6942a29",
+    "semantic_hash": ""
+  },
+  "ai-job-search/README.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.9816122,
+    "ast_hash": "12f0c2ae5a44be86b6b6e114a454b274",
+    "semantic_hash": ""
+  },
+  "ai-job-search/SECURITY.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.9816132,
+    "ast_hash": "ea2b7557f8764b0553ab482ec36596a5",
+    "semantic_hash": ""
+  },
+  "ai-job-search/SETUP.md": {
+    "mtime": 1795984956.0969875,
+    "seen": 1796149610.981614,
+    "ast_hash": "ddde10e327e7684ebd927b8d4e8b1b69",
+    "semantic_hash": ""
+  },
+  "ai-job-search/documents/README.md": {
+    "mtime": 1795984956.104651,
+    "seen": 1796149610.981615,
+    "ast_hash": "494c8b0f593835da23f79cf6225d5203",
+    "semantic_hash": ""
+  },
+  "ai-job-search/templates/README.md": {
+    "mtime": 1795984956.1077185,
+    "seen": 1796149610.9816158,
+    "ast_hash": "1b0c31a3e783136c3df2b8766905b7ea",
+    "semantic_hash": ""
+  },
+  "ai-job-search/tools/README_SALARY_TOOL.md": {
+    "mtime": 1795984956.107929,
+    "seen": 1796149610.9816167,
+    "ast_hash": "ef44c6ff66fe55284d846399ffe2402f",
+    "semantic_hash": ""
+  },
+  "openjarvis-claude-render/README.md": {
+    "mtime": 1795984956.1112556,
+    "seen": 1796149610.9816175,
+    "ast_hash": "b2a8fc6952054b722fc6b10f10bdc163",
+    "semantic_hash": ""
+  },
+  "skills/yt-audit/SKILL.md": {
+    "mtime": 1795984956.1130066,
+    "seen": 1796149610.9816184,
+    "ast_hash": "960363f1d3039df2dac682db797038dc",
+    "semantic_hash": ""
+  },
+  "skills/yt-chapters/SKILL.md": {
+    "mtime": 1795984956.1130066,
+    "seen": 1796149610.9816191,
+    "ast_hash": "e383aa4370f83b9bf8c96e7ed4331b3e",
+    "semantic_hash": ""
+  },
+  "skills/yt-comment/SKILL.md": {
+    "mtime": 1795984956.1130571,
+    "seen": 1796149610.9816203,
+    "ast_hash": "0352cefa1ec5494a089cbbe3b32065d3",
+    "semantic_hash": ""
+  },
+  "skills/yt-edit/SKILL.md": {
+    "mtime": 1795984956.1130571,
+    "seen": 1796149610.981621,
+    "ast_hash": "b421a7a04268156cace16a6b84b9bde1",
+    "semantic_hash": ""
+  },
+  "skills/yt-package/SKILL.md": {
+    "mtime": 1795984956.1131594,
+    "seen": 1796149610.9816222,
+    "ast_hash": "448676d6b9fce42328bc85fcf78dd6be",
+    "semantic_hash": ""
+  },
+  "skills/yt-plan/SKILL.md": {
+    "mtime": 1795984956.113228,
+    "seen": 1796149610.981623,
+    "ast_hash": "cbdf6192d14edbaea1abd58baa93a8aa",
+    "semantic_hash": ""
+  },
+  "skills/yt-retention/SKILL.md": {
+    "mtime": 1795984956.113228,
+    "seen": 1796149610.981624,
+    "ast_hash": "3bf402a677506f15c8e004931fb9c805",
+    "semantic_hash": ""
+  },
+  "skills/yt-script/SKILL.md": {
+    "mtime": 1795984956.1133113,
+    "seen": 1796149610.9816248,
+    "ast_hash": "4455d29fe7e0e8889c9d8c61f1cd013d",
+    "semantic_hash": ""
+  },
+  "skills/yt-seo/SKILL.md": {
+    "mtime": 1795984956.1133695,
+    "seen": 1796149610.9816256,
+    "ast_hash": "d17f25fb64b99be72c1aafb2c780df27",
+    "semantic_hash": ""
+  },
+  "skills/yt-shorts/SKILL.md": {
+    "mtime": 1795984956.1133695,
+    "seen": 1796149610.9816263,
+    "ast_hash": "71eb864ef8a6c33cf99abfaa67f86222",
+    "semantic_hash": ""
+  },
+  "skills/yt-viral/SKILL.md": {
+    "mtime": 1795984956.1133695,
+    "seen": 1796149610.9816275,
+    "ast_hash": "d758be7cf9098d8a64b11b83c3f35e45",
+    "semantic_hash": ""
+  },
+  "templates/voice.md": {
+    "mtime": 1795984956.1135263,
+    "seen": 1796149610.9816282,
+    "ast_hash": "c93aa3fa26c47f99b6ee15252e5b740e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/assets/remotion-icon.svg": {
+    "mtime": 1795984956.084206,
+    "seen": 1796149610.9816291,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-captions/assets/remotion-icon.svg": {
+    "mtime": 1795984956.08428,
+    "seen": 1796149610.9816303,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-create/assets/remotion-icon.svg": {
+    "mtime": 1795984956.084434,
+    "seen": 1796149610.9816313,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-docs/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0845273,
+    "seen": 1796149610.981632,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-interactivity/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0846353,
+    "seen": 1796149610.981633,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-license/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0847523,
+    "seen": 1796149610.981634,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-maps/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0848677,
+    "seen": 1796149610.9816346,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0857432,
+    "seen": 1796149610.9816353,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-markup/remotion-maps/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0864525,
+    "seen": 1796149610.9816363,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-multimedia/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0875218,
+    "seen": 1796149610.9816375,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-render/assets/remotion-icon.svg": {
+    "mtime": 1795984956.087642,
+    "seen": 1796149610.9816384,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-saas/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0878022,
+    "seen": 1796149610.9816391,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-studio/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0879145,
+    "seen": 1796149610.9816399,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-best-practices/remotion-upgrade/assets/remotion-icon.svg": {
+    "mtime": 1795984956.087975,
+    "seen": 1796149610.981641,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-captions/assets/remotion-icon.svg": {
+    "mtime": 1795984956.088028,
+    "seen": 1796149610.9816418,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-create/assets/remotion-icon.svg": {
+    "mtime": 1795984956.088184,
+    "seen": 1796149610.9816425,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-docs/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0882576,
+    "seen": 1796149610.9816434,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-interactivity/assets/remotion-icon.svg": {
+    "mtime": 1795984956.088319,
+    "seen": 1796149610.9816444,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-license/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0884006,
+    "seen": 1796149610.9816456,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-maps/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0884612,
+    "seen": 1796149610.9816463,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0893018,
+    "seen": 1796149610.9816473,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-markup/remotion-maps/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0902085,
+    "seen": 1796149610.9816482,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-multimedia/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0913699,
+    "seen": 1796149610.9816492,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-render/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0914502,
+    "seen": 1796149610.9816499,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-saas/assets/remotion-icon.svg": {
+    "mtime": 1795984956.091608,
+    "seen": 1796149610.9816506,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-studio/assets/remotion-icon.svg": {
+    "mtime": 1795984956.0917215,
+    "seen": 1796149610.9816518,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/remotion-upgrade/assets/remotion-icon.svg": {
+    "mtime": 1795984956.093848,
+    "seen": 1796149610.9816525,
+    "ast_hash": "b5c64da470eb3e3705453858790fe6b2",
+    "semantic_hash": ""
+  },
+  "ai-job-search/assets/mascot/pip_flight_loop.gif": {
+    "mtime": 1795984956.0988564,
+    "seen": 1796149610.9816532,
+    "ast_hash": "c091eec7248bdc6558eaa3bd8d7d99d4",
+    "semantic_hash": ""
+  },
+  "ai-job-search/assets/readme/apply.svg": {
+    "mtime": 1795984956.0988564,
+    "seen": 1796149610.9816542,
+    "ast_hash": "cb42de9ea60570608f25a6a48215a1e3",
+    "semantic_hash": ""
+  },
+  "ai-job-search/assets/readme/hero.svg": {
+    "mtime": 1795984956.0990326,
+    "seen": 1796149610.9816551,
+    "ast_hash": "f78f08ccaf11b87f8a7ff7e6a914efa8",
+    "semantic_hash": ""
+  },
+  "ai-job-search/assets/readme/letters.svg": {
+    "mtime": 1795984956.0990326,
+    "seen": 1796149610.9816558,
+    "ast_hash": "6f684dc42eaa6edb6eb1a60e0cd9ba84",
+    "semantic_hash": ""
+  },
+  "ai-job-search/assets/readme/route.svg": {
+    "mtime": 1795984956.0990326,
+    "seen": 1796149610.981657,
+    "ast_hash": "5d6d2beaf8eaa257b04fc9ef5fd07708",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/chime.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816582,
+    "ast_hash": "e466b99ab7e28be6035a7755c45986c0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/click-soft.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816592,
+    "ast_hash": "7f90c47fcc5f15e0c0e94b3bfb6467f7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/click.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.98166,
+    "ast_hash": "7f90c47fcc5f15e0c0e94b3bfb6467f7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/error.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816608,
+    "ast_hash": "e77530478844f5163034f37ec0df559f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/glitch-1.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981662,
+    "ast_hash": "efc6377036b966277abe5969d718415f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/glitch-2.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981663,
+    "ast_hash": "c1fd5c1d66134ebf06265d80c8b2ccd2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/glitch-3.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981664,
+    "ast_hash": "d8bb50944a0bb1e09b781a1876708f64",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/impact-bass-1.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816647,
+    "ast_hash": "2ede2174d78ffd20cb4a2e526e5f1535",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/impact-bass-2.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816658,
+    "ast_hash": "db82ef8ce4c5f350ca9cd7dc50be1d08",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/key-press.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981667,
+    "ast_hash": "55e2b9bd93f20d3378dd5a78bb6782ec",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/notification.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981668,
+    "ast_hash": "02dfd453e36c5478c1449413f0e97876",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/ping.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981669,
+    "ast_hash": "7f9c4eebbd788db39983eb557cedd658",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/pop.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816697,
+    "ast_hash": "f7573505e51e4db50ba516a03844ef55",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/riser.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.9816709,
+    "ast_hash": "70640c1caa0dc736ab2ea72fad017eda",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/sparkle.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981672,
+    "ast_hash": "2581ca6b0e0c006bb0b670f9a861503c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/typing.mp3": {
+    "mtime": 1795984956.0711312,
+    "seen": 1796149610.981673,
+    "ast_hash": "47534526463f9241ad1a9215465f345e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/whoosh-cinematic.mp3": {
+    "mtime": 1795984956.074635,
+    "seen": 1796149610.981674,
+    "ast_hash": "b88d7ac2c94867f9674961084298afbe",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/whoosh-short.mp3": {
+    "mtime": 1795984956.074635,
+    "seen": 1796149610.9816747,
+    "ast_hash": "e7e7597bde6612d2ac1a24d5b5590b18",
+    "semantic_hash": ""
+  },
+  ".claude/skills/media-use/audio/assets/sfx/whoosh.mp3": {
+    "mtime": 1795984956.074635,
+    "seen": 1796149610.9816759,
+    "ast_hash": "e7e7597bde6612d2ac1a24d5b5590b18",
+    "semantic_hash": ""
+  }
+}
