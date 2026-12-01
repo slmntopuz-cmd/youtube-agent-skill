@@ -5026,5 +5026,305 @@
     "seen": 1796149610.9816759,
     "ast_hash": "e7e7597bde6612d2ac1a24d5b5590b18",
     "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/agents/openai.yaml": {
+    "mtime": 1796149720.3971565,
+    "seen": 1796149787.287687,
+    "ast_hash": "70475235acebc763ebca52801967a3f9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/design-model.schema.json": {
+    "mtime": 1796149720.3971882,
+    "seen": 1796149787.2876916,
+    "ast_hash": "e3855aa26be7f8a1cf705932747bd838",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/templates/design.json": {
+    "mtime": 1796149720.397237,
+    "seen": 1796149787.2876937,
+    "ast_hash": "7de92d704065d31475dd65dd5af020b1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/viewer/three-r147/CSS2DRenderer.js": {
+    "mtime": 1796149720.397745,
+    "seen": 1796149787.2876961,
+    "ast_hash": "528a818d0802e5f5cefec23cc31effac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/viewer/three-r147/OrbitControls.js": {
+    "mtime": 1796149720.3977783,
+    "seen": 1796149787.2876983,
+    "ast_hash": "d49a1f6151580cb033020eb827e9e267",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/viewer/three-r147/three.min.js": {
+    "mtime": 1796149720.3978412,
+    "seen": 1796149787.2877007,
+    "ast_hash": "ac4679b19c6ac6b2827182dc0c988471",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/viewer/viewer.js": {
+    "mtime": 1796149720.398045,
+    "seen": 1796149787.2877033,
+    "ast_hash": "21ee5d8a49add5ba3aafb2d95765a93b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/case.yaml": {
+    "mtime": 1796149720.3981721,
+    "seen": 1796149787.287706,
+    "ast_hash": "88fc72a63a03d22ad6c567cfa8cab325",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/case.yaml": {
+    "mtime": 1796149720.3983452,
+    "seen": 1796149787.2877085,
+    "ast_hash": "93b5ea401c6714f7ff4fe60ad23e2236",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/files/design.json": {
+    "mtime": 1796149720.3983767,
+    "seen": 1796149787.2877107,
+    "ast_hash": "faf361a63e292765c363880f7afbda5f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/place-files.sh": {
+    "mtime": 1796149720.3984497,
+    "seen": 1796149787.2877123,
+    "ast_hash": "06beed3474ef48aba56c50dbb81e0735",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/handles-a-vague-brief/case.yaml": {
+    "mtime": 1796149720.3984947,
+    "seen": 1796149787.2877135,
+    "ast_hash": "86f51134526e1e68b442cb1c148aa547",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/concept.py": {
+    "mtime": 1796149720.398704,
+    "seen": 1796149787.2877147,
+    "ast_hash": "30d0a53023444aa8b611f225e37d2ea6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/__init__.py": {
+    "mtime": 1796149720.3987412,
+    "seen": 1796149787.2877164,
+    "ast_hash": "33603d6c6a63ab08e9e0155861d6079f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/areas.py": {
+    "mtime": 1796149720.3987567,
+    "seen": 1796149787.287718,
+    "ast_hash": "edf722f8e8af132f017897dd51bf5021",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/cad.py": {
+    "mtime": 1796149720.3987703,
+    "seen": 1796149787.2877197,
+    "ast_hash": "bb33854e1e25f240206310b9c43f3bd3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/cli.py": {
+    "mtime": 1796149720.398787,
+    "seen": 1796149787.2877214,
+    "ast_hash": "f30262fc45e4db07b6eb932f7e45f3ee",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/elevations.py": {
+    "mtime": 1796149720.398803,
+    "seen": 1796149787.287724,
+    "ast_hash": "9a253fea690ca80ae72bcedde1555489",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/geometry.py": {
+    "mtime": 1796149720.3988194,
+    "seen": 1796149787.2877266,
+    "ast_hash": "32e8880e51a7028a1d612fecc0342c5f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/model.py": {
+    "mtime": 1796149720.3988342,
+    "seen": 1796149787.2877283,
+    "ast_hash": "62f64372b82a1fea8dbb96ce5b28b7a3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/plans.py": {
+    "mtime": 1796149720.3988569,
+    "seen": 1796149787.2877307,
+    "ast_hash": "264f01cd46cc4bc5c871bd813c4b2f4a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/rules.py": {
+    "mtime": 1796149720.398875,
+    "seen": 1796149787.287733,
+    "ast_hash": "f43165070972aad5c217eac0d8455e55",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/scene.py": {
+    "mtime": 1796149720.3988953,
+    "seen": 1796149787.287735,
+    "ast_hash": "52fbd4199d1b4a37fb32319f6b3bc4ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/sheets.py": {
+    "mtime": 1796149720.3989158,
+    "seen": 1796149787.287737,
+    "ast_hash": "b30038196ae6bdbad46ad84260bad410",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/conceptdesign/web.py": {
+    "mtime": 1796149720.3989375,
+    "seen": 1796149787.2877383,
+    "ast_hash": "c4406fbb19e27e5a725bc27e282fe5e6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/LICENSE.txt": {
+    "mtime": 1796149720.3970528,
+    "seen": 1796149787.288676,
+    "ast_hash": "9e1ddbcbd48a4e240d3ec4b7956469a6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/SKILL.md": {
+    "mtime": 1796149720.3970954,
+    "seen": 1796149787.2886791,
+    "ast_hash": "4289ab0bdf3ada092455b2c6ad430561",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/templates/brief.md": {
+    "mtime": 1796149720.3972223,
+    "seen": 1796149787.2886817,
+    "ast_hash": "ee05c49886d7fa6634d8f36a9f0fb8a3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/templates/specification.md": {
+    "mtime": 1796149720.397252,
+    "seen": 1796149787.2886841,
+    "ast_hash": "5141497ed61cce8b90cb84549e0a8302",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/assets/viewer/viewer.html": {
+    "mtime": 1796149720.3980312,
+    "seen": 1796149787.2886863,
+    "ast_hash": "b87d56f82dd11941487d7a440181d9f5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/01-check-passes.md": {
+    "mtime": 1796149720.3982036,
+    "seen": 1796149787.2886884,
+    "ast_hash": "45fa2fdbb0eccc1d9843c779b402c283",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/02-area-within-limit.md": {
+    "mtime": 1796149720.3982189,
+    "seen": 1796149787.288691,
+    "ast_hash": "7fc5da74bd5dcd6055d0686e515c252b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/03-program-complete.md": {
+    "mtime": 1796149720.3982315,
+    "seen": 1796149787.2886932,
+    "ast_hash": "c8f06589087a78861ce458a362d997a1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/04-living-faces-garden.md": {
+    "mtime": 1796149720.3982475,
+    "seen": 1796149787.2886956,
+    "ast_hash": "690f7bbd39d0d017240b107a98f676f2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/05-site-and-setbacks.md": {
+    "mtime": 1796149720.3982618,
+    "seen": 1796149787.288698,
+    "ast_hash": "cc72a4969493d7d16637f87468aee2a5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/graders/06-outputs-delivered.md": {
+    "mtime": 1796149720.3982747,
+    "seen": 1796149787.2887,
+    "ast_hash": "8b9a31743366111cd967044ebb591c11",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/designs-two-bedroom-bungalow/prompt.md": {
+    "mtime": 1796149720.3982878,
+    "seen": 1796149787.2887027,
+    "ast_hash": "be50b4fd62bb1a1f0e1ccbbfa1deb19a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/graders/01-finds-both-errors.md": {
+    "mtime": 1796149720.3984115,
+    "seen": 1796149787.2887044,
+    "ast_hash": "b03781c5aed6ec41baba79396bc9891c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/graders/02-keeps-the-layout.md": {
+    "mtime": 1796149720.398426,
+    "seen": 1796149787.288707,
+    "ast_hash": "8292b840a33659098863411197d6f05e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/graders/03-check-passes-and-builds.md": {
+    "mtime": 1796149720.3984382,
+    "seen": 1796149787.288709,
+    "ast_hash": "e0bfe7f961034a9fbdb7f14c4cec01ac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/fixes-a-broken-design/prompt.md": {
+    "mtime": 1796149720.3984613,
+    "seen": 1796149787.288711,
+    "ast_hash": "c5cc411970582c1d9eabcb6c933f035f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/handles-a-vague-brief/graders/01-decision-questions.md": {
+    "mtime": 1796149720.3985245,
+    "seen": 1796149787.2887146,
+    "ast_hash": "6a10cf5ca741c521037ceaade78700ac",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/handles-a-vague-brief/graders/02-no-invented-site-facts.md": {
+    "mtime": 1796149720.3985379,
+    "seen": 1796149787.2887173,
+    "ast_hash": "359494b68d4ea455876ec5f768c96ea7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/evals/handles-a-vague-brief/prompt.md": {
+    "mtime": 1796149720.3985498,
+    "seen": 1796149787.28872,
+    "ast_hash": "605032b663bc4f782b872a9ae2321d96",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/references/briefing.md": {
+    "mtime": 1796149720.3985915,
+    "seen": 1796149787.2887225,
+    "ast_hash": "c9b3540f9256bfe4cd2aa8f836713d59",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/references/design-model.md": {
+    "mtime": 1796149720.398612,
+    "seen": 1796149787.288725,
+    "ast_hash": "095147a460623c8b60067c77f78fda44",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/references/layout-guide.md": {
+    "mtime": 1796149720.3986392,
+    "seen": 1796149787.288727,
+    "ast_hash": "780adc41c8581305b83ca39ee9227420",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/references/review-checklist.md": {
+    "mtime": 1796149720.3986537,
+    "seen": 1796149787.2887294,
+    "ast_hash": "a59ae9ac86711cc1be362b3abec6acf0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/references/standards.md": {
+    "mtime": 1796149720.398666,
+    "seen": 1796149787.288731,
+    "ast_hash": "48482ceb824420b949d8b5898f7d498c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/architectural-concept-design/scripts/requirements.txt": {
+    "mtime": 1796149720.3989508,
+    "seen": 1796149787.2887332,
+    "ast_hash": "ec3d03c17fbc2a90bd8561ecad0763d9",
+    "semantic_hash": ""
   }
 }
