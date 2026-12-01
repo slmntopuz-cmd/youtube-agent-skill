@@ -1248,9 +1248,9 @@
     "semantic_hash": ""
   },
   ".mcp.json": {
-    "mtime": 1796152065.9490364,
-    "seen": 1796152086.338062,
-    "ast_hash": "401520300cc8299f49511c033e0532a5",
+    "mtime": 1796152300.115185,
+    "seen": 1796152306.7282941,
+    "ast_hash": "f32fbb6d22748a84a4a552140b15fdf4",
     "semantic_hash": ""
   },
   "ai-job-search/.claude/settings.json": {
@@ -5325,6 +5325,426 @@
     "mtime": 1796152065.9257793,
     "seen": 1796152086.3397214,
     "ast_hash": "583714acd1abcdceded1c9d6b9b17c38",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-comment-insights/agents/openai.yaml": {
+    "mtime": 1796152300.0738533,
+    "seen": 1796152306.728265,
+    "ast_hash": "9b1df197577a9ef3979965d946fabc4d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-competitor-watchlist/agents/openai.yaml": {
+    "mtime": 1796152300.0740387,
+    "seen": 1796152306.7282681,
+    "ast_hash": "ab4059c9207d01717577795aa13518ff",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-get-started/agents/openai.yaml": {
+    "mtime": 1796152300.074178,
+    "seen": 1796152306.7282703,
+    "ast_hash": "71f0dc2c1828917043d674c893b09788",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-new-upload-review/agents/openai.yaml": {
+    "mtime": 1796152300.0743477,
+    "seen": 1796152306.7282727,
+    "ast_hash": "c5800b7f15d0159cbb91c9625974781c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-next-video-planner/agents/openai.yaml": {
+    "mtime": 1796152300.0744798,
+    "seen": 1796152306.7282746,
+    "ast_hash": "0d39c47e7f7bc1813262308cb40509d9",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/agents/openai.yaml": {
+    "mtime": 1796152300.0746384,
+    "seen": 1796152306.7282765,
+    "ast_hash": "3fc6afb3af7ce18e59468741b49611f8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/agents/openai.yaml": {
+    "mtime": 1796152300.0748441,
+    "seen": 1796152306.7282782,
+    "ast_hash": "1eb5c7c4b998b6523c46383d4d4281ea",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-retention-analysis/agents/openai.yaml": {
+    "mtime": 1796152300.0750213,
+    "seen": 1796152306.7282803,
+    "ast_hash": "96c921d5b10d8818f317f70d1b756656",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-shorts-inspiration/agents/openai.yaml": {
+    "mtime": 1796152300.0751834,
+    "seen": 1796152306.7282822,
+    "ast_hash": "e16fe52af4cf594bd372937ab46d5b60",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-trend-radar/agents/openai.yaml": {
+    "mtime": 1796152300.07543,
+    "seen": 1796152306.728284,
+    "ast_hash": "c3919d20ed74fcd69bc740392b1673d5",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-breakdown/agents/openai.yaml": {
+    "mtime": 1796152300.0757346,
+    "seen": 1796152306.7282858,
+    "ast_hash": "673473c19898155d47ba27081bcab36d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-ideas/agents/openai.yaml": {
+    "mtime": 1796152300.0763621,
+    "seen": 1796152306.7282877,
+    "ast_hash": "5efe1bf7185557a7df8639a764b6977a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-metadata/agents/openai.yaml": {
+    "mtime": 1796152300.0765426,
+    "seen": 1796152306.7282898,
+    "ast_hash": "5f1673b160d992e389c2c3b81408c984",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-youtube-seo/agents/openai.yaml": {
+    "mtime": 1796152300.076715,
+    "seen": 1796152306.7282915,
+    "ast_hash": "77b3fef7c62ddfb29f145453ae901cba",
+    "semantic_hash": ""
+  },
+  ".claude/agents/vidiq-mcp.md": {
+    "mtime": 1796152300.0787327,
+    "seen": 1796152306.7285986,
+    "ast_hash": "eeab0c69000043ef075465342774f2ef",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-comment-insights/SKILL.md": {
+    "mtime": 1796152300.0737834,
+    "seen": 1796152306.7296321,
+    "ast_hash": "5a39626d95f580b5887e277bbd91fb15",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-comment-insights/references/discovery-evidence.md": {
+    "mtime": 1796152300.0738957,
+    "seen": 1796152306.7296345,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-comment-insights/references/job-lifecycle.md": {
+    "mtime": 1796152300.073916,
+    "seen": 1796152306.729637,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-comment-insights/references/live-surface-notes.md": {
+    "mtime": 1796152300.0739315,
+    "seen": 1796152306.7296388,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-competitor-watchlist/SKILL.md": {
+    "mtime": 1796152300.0739892,
+    "seen": 1796152306.729641,
+    "ast_hash": "f82eebc6cc5d9ce709453c70c7563f03",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-competitor-watchlist/references/discovery-evidence.md": {
+    "mtime": 1796152300.0740762,
+    "seen": 1796152306.7296424,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-competitor-watchlist/references/live-surface-notes.md": {
+    "mtime": 1796152300.0740936,
+    "seen": 1796152306.7296448,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-get-started/SKILL.md": {
+    "mtime": 1796152300.0741403,
+    "seen": 1796152306.7296467,
+    "ast_hash": "fb930e6a7b4ed37cbce4f8739191e18a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-get-started/references/job-recovery.md": {
+    "mtime": 1796152300.0742142,
+    "seen": 1796152306.7296484,
+    "ast_hash": "72e3bf547f0e26b34b3bc225e92fc2c2",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-get-started/references/live-surface-notes.md": {
+    "mtime": 1796152300.0742342,
+    "seen": 1796152306.7296505,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-get-started/references/troubleshooting.md": {
+    "mtime": 1796152300.0742497,
+    "seen": 1796152306.7296526,
+    "ast_hash": "8e0c64b634cd2818da8fd54a40148fc1",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-new-upload-review/SKILL.md": {
+    "mtime": 1796152300.0742917,
+    "seen": 1796152306.7296546,
+    "ast_hash": "92dd26086cf68ab1b348856c1914c639",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-new-upload-review/references/live-surface-notes.md": {
+    "mtime": 1796152300.0743895,
+    "seen": 1796152306.729657,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-next-video-planner/SKILL.md": {
+    "mtime": 1796152300.0744407,
+    "seen": 1796152306.7296588,
+    "ast_hash": "0e3220f7e28759448df762f33939ceb6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-next-video-planner/references/discovery-evidence.md": {
+    "mtime": 1796152300.0745144,
+    "seen": 1796152306.7296612,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-next-video-planner/references/job-lifecycle.md": {
+    "mtime": 1796152300.0745323,
+    "seen": 1796152306.7296631,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-next-video-planner/references/live-surface-notes.md": {
+    "mtime": 1796152300.0745473,
+    "seen": 1796152306.7296653,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/SKILL.md": {
+    "mtime": 1796152300.0745947,
+    "seen": 1796152306.7296672,
+    "ast_hash": "98bd9f9037fe77d0be93fa5b2db8586c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/references/discovery-evidence.md": {
+    "mtime": 1796152300.0746727,
+    "seen": 1796152306.729669,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/references/job-lifecycle.md": {
+    "mtime": 1796152300.0746891,
+    "seen": 1796152306.7296712,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/references/live-surface-notes.md": {
+    "mtime": 1796152300.0747027,
+    "seen": 1796152306.729673,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/references/production.md": {
+    "mtime": 1796152300.0747175,
+    "seen": 1796152306.729675,
+    "ast_hash": "e49fb3086c9b3be20a8d3c20c1f75c4f",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-packaging-studio/references/research.md": {
+    "mtime": 1796152300.0747352,
+    "seen": 1796152306.7296767,
+    "ast_hash": "1f87d892f831d690c9241e43cc7f912a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/SKILL.md": {
+    "mtime": 1796152300.0748022,
+    "seen": 1796152306.7296789,
+    "ast_hash": "c7c7c1a389980aa126832793aed6c906",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/references/delivery-and-recovery.md": {
+    "mtime": 1796152300.074878,
+    "seen": 1796152306.729681,
+    "ast_hash": "ec12836cd4173e48ab8dbb6c6437b45b",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/references/job-lifecycle.md": {
+    "mtime": 1796152300.0748978,
+    "seen": 1796152306.7296827,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/references/live-surface-notes.md": {
+    "mtime": 1796152300.0749123,
+    "seen": 1796152306.7296848,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/references/platform-limits.md": {
+    "mtime": 1796152300.0749285,
+    "seen": 1796152306.7296863,
+    "ast_hash": "fa14d85ace96a03e58aae58ec4a6f9df",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-publishing/references/platforms-and-media.md": {
+    "mtime": 1796152300.0749452,
+    "seen": 1796152306.7296884,
+    "ast_hash": "146fe6faaa068928b186b51f2a4204bb",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-retention-analysis/SKILL.md": {
+    "mtime": 1796152300.0749872,
+    "seen": 1796152306.72969,
+    "ast_hash": "9cdeb559853809c6680383def2876c87",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-retention-analysis/references/job-lifecycle.md": {
+    "mtime": 1796152300.0750744,
+    "seen": 1796152306.7296922,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-retention-analysis/references/live-surface-notes.md": {
+    "mtime": 1796152300.0750933,
+    "seen": 1796152306.7296941,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-shorts-inspiration/SKILL.md": {
+    "mtime": 1796152300.0751443,
+    "seen": 1796152306.7296963,
+    "ast_hash": "d4e829f2a7e37670ceea8bbe3278d49e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-shorts-inspiration/references/discovery-evidence.md": {
+    "mtime": 1796152300.0752418,
+    "seen": 1796152306.7296977,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-shorts-inspiration/references/job-lifecycle.md": {
+    "mtime": 1796152300.0752594,
+    "seen": 1796152306.7297,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-shorts-inspiration/references/live-surface-notes.md": {
+    "mtime": 1796152300.0752714,
+    "seen": 1796152306.7297022,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-trend-radar/SKILL.md": {
+    "mtime": 1796152300.075342,
+    "seen": 1796152306.729704,
+    "ast_hash": "49cd591d245f9eb2c54a1025ea36e5b7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-trend-radar/references/discovery-evidence.md": {
+    "mtime": 1796152300.0754673,
+    "seen": 1796152306.7297058,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-trend-radar/references/live-surface-notes.md": {
+    "mtime": 1796152300.0754838,
+    "seen": 1796152306.7297077,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-breakdown/SKILL.md": {
+    "mtime": 1796152300.0755277,
+    "seen": 1796152306.72971,
+    "ast_hash": "d51355140aa620d8e2b31661cc4c4c0e",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-breakdown/references/discovery-evidence.md": {
+    "mtime": 1796152300.07603,
+    "seen": 1796152306.7297125,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-breakdown/references/job-lifecycle.md": {
+    "mtime": 1796152300.0760703,
+    "seen": 1796152306.7297149,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-breakdown/references/live-surface-notes.md": {
+    "mtime": 1796152300.0761025,
+    "seen": 1796152306.729717,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-ideas/SKILL.md": {
+    "mtime": 1796152300.0762608,
+    "seen": 1796152306.729719,
+    "ast_hash": "b6ec7c442e92f16669435264fc3ba9df",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-ideas/references/discovery-evidence.md": {
+    "mtime": 1796152300.0764418,
+    "seen": 1796152306.729721,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-ideas/references/live-surface-notes.md": {
+    "mtime": 1796152300.0764587,
+    "seen": 1796152306.729723,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-metadata/SKILL.md": {
+    "mtime": 1796152300.076505,
+    "seen": 1796152306.729725,
+    "ast_hash": "8fc19acbe176a5655a7fc5371bb55fc3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-metadata/references/job-lifecycle.md": {
+    "mtime": 1796152300.07659,
+    "seen": 1796152306.7297268,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-video-metadata/references/live-surface-notes.md": {
+    "mtime": 1796152300.0766075,
+    "seen": 1796152306.7297285,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-youtube-seo/SKILL.md": {
+    "mtime": 1796152300.0766864,
+    "seen": 1796152306.7297304,
+    "ast_hash": "37bcb415237ee0e21cd4e5495c31914a",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-youtube-seo/references/discovery-evidence.md": {
+    "mtime": 1796152300.0767663,
+    "seen": 1796152306.729732,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  ".claude/skills/vidiq-youtube-seo/references/live-surface-notes.md": {
+    "mtime": 1796152300.076788,
+    "seen": 1796152306.7297342,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
+    "semantic_hash": ""
+  },
+  "docs/vidiq/references/discovery-evidence.md": {
+    "mtime": 1796152300.085386,
+    "seen": 1796152306.7298439,
+    "ast_hash": "b46dcbbd0bae7e502d0e7f8e5b1853c7",
+    "semantic_hash": ""
+  },
+  "docs/vidiq/references/job-lifecycle.md": {
+    "mtime": 1796152300.0854225,
+    "seen": 1796152306.729846,
+    "ast_hash": "2186506c66d764de3ff4241d2b59a19d",
+    "semantic_hash": ""
+  },
+  "docs/vidiq/references/live-surface-notes.md": {
+    "mtime": 1796152300.0854387,
+    "seen": 1796152306.7298481,
+    "ast_hash": "09bdb5d47b0e1bfd431dba6dccb99927",
     "semantic_hash": ""
   }
 }
