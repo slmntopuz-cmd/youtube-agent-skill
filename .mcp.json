@@ -2,11 +2,17 @@
   "mcpServers": {
     "blender": {
       "command": "uvx",
-      "args": ["mcp-for-blender==2.4.1"],
+      "args": [
+        "mcp-for-blender==2.4.1"
+      ],
       "env": {
         "DISABLE_TELEMETRY": "true",
         "BLENDERMCP_NO_UPDATE_CHECK": "1"
       }
+    },
+    "tubelab": {
+      "type": "http",
+      "url": "https://public-api.tubelab.net/mcp"
     }
   }
 }
