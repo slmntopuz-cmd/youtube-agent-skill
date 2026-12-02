@@ -5824,5 +5824,11 @@
     "seen": 1796239622.342748,
     "ast_hash": "c715179208a6ec60426f0c1b9793c4dd",
     "semantic_hash": ""
+  },
+  "docs/n8n-mcp-kurulum.md": {
+    "mtime": 1796239751.9537168,
+    "seen": 1796239762.7204978,
+    "ast_hash": "a3074a9124953eb93d6668cfdb2b0c45",
+    "semantic_hash": ""
   }
 }
