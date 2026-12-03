@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   ".claude/settings.json": {
-    "mtime": 1796323198.2776675,
-    "seen": 1796324098.3040085,
-    "ast_hash": "9682254b18185debee8125c1bd7b9e40",
+    "mtime": 1796324288.939562,
+    "seen": 1796324303.407007,
+    "ast_hash": "9b99b4ebb8a9286cc14208ae896e267e",
     "semantic_hash": ""
   },
   ".claude/skills/blender-mcp/scripts/start-blender.sh": {
@@ -1248,9 +1248,9 @@
     "semantic_hash": ""
   },
   ".mcp.json": {
-    "mtime": 1796324079.996646,
-    "seen": 1796324098.3044982,
-    "ast_hash": "d3bf6802607bc8bd0ff7333729851bb8",
+    "mtime": 1796324288.9337878,
+    "seen": 1796324303.4072363,
+    "ast_hash": "79aa397b5943035ff2cab78d19984fe5",
     "semantic_hash": ""
   },
   "ai-job-search/.claude/settings.json": {
@@ -5841,6 +5841,12 @@
     "mtime": 1796324079.9740465,
     "seen": 1796324098.304794,
     "ast_hash": "b02d9ea667bf33b86414ae8f895bc7bf",
+    "semantic_hash": ""
+  },
+  ".claude/hooks/context-mode-hook.sh": {
+    "mtime": 1796324257.2663953,
+    "seen": 1796324303.4070036,
+    "ast_hash": "f9cce714062e85b940730876141ef988",
     "semantic_hash": ""
   }
 }

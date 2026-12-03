@@ -14,7 +14,7 @@
       "type": "http",
       "url": "https://public-api.tubelab.net/mcp"
     },
-    "context-mode": {
+    "plugin_context-mode_context-mode": {
       "command": "npx",
       "args": [
         "-y",
