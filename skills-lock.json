@@ -155,6 +155,27 @@
       "skillPath": "skills/config-codex-cli/SKILL.md",
       "computedHash": "084b202cf3eda2b55c804df84ce38d1b79616abe88d6b620a0739679f48bbdbb"
     },
+    "ctx-doctor": {
+      "source": "mksglu/context-mode",
+      "commit": "653852178a59b245b61ba4af66acd9f2c9f74f7f",
+      "sourceType": "github",
+      "skillPath": "skills/ctx-doctor/SKILL.md",
+      "computedHash": "8712881622c9905aa4836af50d903042d34a91506264e459bc7839331f6f0192"
+    },
+    "ctx-stats": {
+      "source": "mksglu/context-mode",
+      "commit": "653852178a59b245b61ba4af66acd9f2c9f74f7f",
+      "sourceType": "github",
+      "skillPath": "skills/ctx-stats/SKILL.md",
+      "computedHash": "4ff03de9581acbb827266eb9461aa34c8da5c3d01d51a3738064e582bf466a79"
+    },
+    "ctx-upgrade": {
+      "source": "mksglu/context-mode",
+      "commit": "653852178a59b245b61ba4af66acd9f2c9f74f7f",
+      "sourceType": "github",
+      "skillPath": "skills/ctx-upgrade/SKILL.md",
+      "computedHash": "db6f9c006bc864a7271f1eeffb1e316ebb537a3414f1c22f8b9de0a896e8e3c5"
+    },
     "figma": {
       "source": "heygen-com/hyperframes",
       "commit": "de4c73264e98f27f8f312fa55edc46f5446c48cf",

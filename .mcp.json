@@ -13,6 +13,20 @@
     "tubelab": {
       "type": "http",
       "url": "https://public-api.tubelab.net/mcp"
+    },
+    "context-mode": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "-p",
+        "node@24",
+        "-p",
+        "context-mode@2.2.6",
+        "context-mode",
+        "server",
+        "--agent",
+        "claude-code"
+      ]
     }
   }
 }
