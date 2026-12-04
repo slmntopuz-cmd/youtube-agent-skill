@@ -1248,8 +1248,8 @@
     "semantic_hash": ""
   },
   ".mcp.json": {
-    "mtime": 1796324079.996646,
-    "seen": 1796324098.3044982,
+    "mtime": 1796413035.813931,
+    "seen": 1796413248.6999137,
     "ast_hash": "d3bf6802607bc8bd0ff7333729851bb8",
     "semantic_hash": ""
   },
@@ -1854,8 +1854,8 @@
     "semantic_hash": ""
   },
   "skills-lock.json": {
-    "mtime": 1796324079.9974618,
-    "seen": 1796324098.304701,
+    "mtime": 1796413035.8419309,
+    "seen": 1796413248.7000682,
     "ast_hash": "4bb9e48f71febddb8a5d87f3ace7a8b5",
     "semantic_hash": ""
   },
@@ -5826,21 +5826,69 @@
     "semantic_hash": ""
   },
   ".claude/skills/ctx-doctor/SKILL.md": {
-    "mtime": 1796324079.967938,
-    "seen": 1796324098.3047905,
+    "mtime": 1796413035.813931,
+    "seen": 1796413248.7001245,
     "ast_hash": "cad7954858e2cf570fc07cf50aeb96c2",
     "semantic_hash": ""
   },
   ".claude/skills/ctx-stats/SKILL.md": {
-    "mtime": 1796324079.9711585,
-    "seen": 1796324098.3047926,
+    "mtime": 1796413035.813931,
+    "seen": 1796413248.7001257,
     "ast_hash": "ad3099e8245f7e9bcfdcfc1be181ca60",
     "semantic_hash": ""
   },
   ".claude/skills/ctx-upgrade/SKILL.md": {
-    "mtime": 1796324079.9740465,
-    "seen": 1796324098.304794,
+    "mtime": 1796413035.813931,
+    "seen": 1796413248.7001266,
     "ast_hash": "b02d9ea667bf33b86414ae8f895bc7bf",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-dedupe/scripts/immich_cleanup.py": {
+    "mtime": 1796413230.0060892,
+    "seen": 1796413248.6996381,
+    "ast_hash": "daba100666b892f716d09c30a34f12ce",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-sd-sync/scripts/immich_sd_sync.py": {
+    "mtime": 1796413230.0122352,
+    "seen": 1796413248.6996412,
+    "ast_hash": "c7252c29b56fe538ddad6650c73ea612",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-dedupe/SKILL.md": {
+    "mtime": 1796413230.0095215,
+    "seen": 1796413248.7003136,
+    "ast_hash": "c9563e66988fd79efce28370f1f53817",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-sd-sync/SKILL.md": {
+    "mtime": 1796413230.015359,
+    "seen": 1796413248.7003152,
+    "ast_hash": "55e9b62612af818dec1ace087d28d49c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-upgrade/SKILL.md": {
+    "mtime": 1796413230.0207427,
+    "seen": 1796413248.7003162,
+    "ast_hash": "58850177d11d7f20c363d937ae787c17",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-upgrade/references/upgrade-path.md": {
+    "mtime": 1796413230.0208297,
+    "seen": 1796413248.7003174,
+    "ast_hash": "7a3853202a3e1134fc29fcc1505b218c",
+    "semantic_hash": ""
+  },
+  ".claude/skills/immich-upgrade/references/verify.md": {
+    "mtime": 1796413230.0208595,
+    "seen": 1796413248.7003188,
+    "ast_hash": "af4e5681ab2ea13d149868346ef47b00",
+    "semantic_hash": ""
+  },
+  ".claude/skills/wrap-up/SKILL.md": {
+    "mtime": 1796413035.813931,
+    "seen": 1796413248.7007475,
+    "ast_hash": "6454e39f0018f7e11fc697afe00acb8e",
     "semantic_hash": ""
   }
 }
