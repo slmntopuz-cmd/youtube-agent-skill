@@ -27,6 +27,14 @@
         "--agent",
         "claude-code"
       ]
+    },
+    "world-intel": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/marc-shade/world-intel-mcp@fdebf9a8de6e00ed688053dd647cafedc179708b",
+        "world-intel-mcp"
+      ]
     }
   }
 }
