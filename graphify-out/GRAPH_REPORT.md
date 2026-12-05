@@ -1,17 +1,17 @@
-# Graph Report - youtube-agent-skill  (2026-12-04)
+# Graph Report - youtube-agent-skill  (2026-12-05)
 
 ## Corpus Check
-- 884 files · ~916,206 words
+- 949 files · ~1,068,549 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 78 file(s) not represented in the graph (top: (none) 24, .n8n-skills 15, .ttf 10)
+- Unclassified: 80 file(s) not represented in the graph (top: (none) 25, .n8n-skills 15, .ttf 10)
 
 ## Summary
-- 11605 nodes · 15779 edges · 882 communities (738 shown, 144 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 214 edges (avg confidence: 0.88)
+- 12893 nodes · 18708 edges · 922 communities (784 shown, 138 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 297 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `48bba8a0`
+- Built from commit: `d15a76f3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -35,7 +35,7 @@
 - HtmlReportScriptTests
 - audio.mjs
 - received-env.mjs
-- detect.py
+- live-browser.js
 - Endpoints
 - environment
 - telemetry.mjs
@@ -44,7 +44,7 @@
 - argparse
 - remotion-markup/REFERENCE.md
 - Lambda rendering on AWS
-- transcript-cut.mjs
+- resumeSession
 - json
 - Subcommands
 - parse_sheet
@@ -80,14 +80,14 @@
 - run_guards
 - Page
 - posting_guard.py
-- ig-reel/hookscore.py
+- setLiveState
 - Placeholder material
 - remotion-interactivity/REFERENCE.md
 - test_salary_lookup.py
 - installed_portal_skills
 - test_company_research_cache.py
-- TestResetCoversEveryDocumentsSubfolder
-- section
+- el
+- test_reset_command.py
 - triage
 - InstallPortalClis
 - Subcommands
@@ -118,7 +118,7 @@
 - Interview Preparation Guide
 - n8n MCP Tools Expert
 - n8n Node Configuration
-- verify_layout.py
+- initPageChat
 - Subcommands
 - Subcommands
 - Blocks
@@ -170,7 +170,7 @@
 - remotion-best-practices/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
 - Using audio in Remotion
 - skills/remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs
-- ValidateDataTests
+- impeccable/SKILL.md
 - UpskillSkillSpec
 - verify-motion.mjs
 - Story
@@ -185,7 +185,7 @@
 - SetupPathAProjectsIngestion
 - examples/README.md
 - Cover Letter Templates and Tailoring Guide
-- search_company
+- connectSSE
 - tier-3-data-driven/remotion-src/package.json
 - Stargazed.tsx
 - Standalone HyperFrames Slideshow Harness
@@ -251,7 +251,7 @@
 - Web Research and Fetching
 - immich_cleanup.py
 - FrameworkVersionGateTests
-- TestCvSentinelsAreDataLocated
+- is_upstream_checkout
 - ResetDocuments
 - UnicodeSalaryCLI
 - ScrapeStateTests
@@ -310,7 +310,7 @@
 - /rank - Triage Scraped Jobs into a Ranked Shortlist
 - Application Form Fields
 - Customization
-- find_bash
+- live.md
 - PageRequestRoute
 - OutcomeStaleBranchSpecTests
 - SeenJobsEmploymentTypeTests
@@ -327,7 +327,7 @@
 - AuthenticationTests
 - Ponytail
 - job_key.py
-- remotion-best-practices/remotion-maps/REFERENCE.md
+- MapTiler maps in Remotion
 - Audio Visualization in Remotion
 - Using Animated images in Remotion
 - immich_sd_sync.py
@@ -349,7 +349,7 @@
 - CountOnlySalaryCLI
 - ScrapeProvenanceSpec
 - verify_pdf
-- ImmichClient
+- showToast
 - marketplace.json
 - Scene design
 - Blender MCP
@@ -402,7 +402,7 @@
 - CurlArgvShape
 - HtmlReportGitignoreTests
 - TestBulletBracketTrap
-- ArchiveWiring
+- modern-screenshot.umd.js
 - x-n8n-env
 - PostedDateStalenessSpec
 - TestArgumentHardening
@@ -439,7 +439,7 @@
 - Using Three.js and React Three Fiber in Remotion
 - Using `<HtmlInCanvas>` in Remotion
 - Measuring text in Remotion
-- test_fetch_page.py
+- section
 - remotion-best-practices/remotion-markup/timing.md
 - remotion-maps/SKILL.md
 - CesiumJS — 3D flyovers in Remotion
@@ -501,12 +501,12 @@
 - Embeddings
 - Text-to-speech
 - Speech-to-text
-- ImmichClient
+- updatePendingCounter
 - Upgrade Immich
 - Map element data sources
 - Moving Map Render Stability
 - remotion-best-practices/remotion-markup/local-fonts.md
-- TestResetTargetsTheHeadingsTheShippedFilesHave
+- Responsive Design
 - ApplyHostVerificationSpecTests
 - Map element data sources
 - Moving Map Render Stability
@@ -675,7 +675,7 @@
 - Error Catalog
 - Common False Positives
 - Agent tools
-- plugin-cli.mjs
+- document.md
 - Agent memory
 - Sub-workflow as agent tool
 - Per-Node Error Outputs
@@ -684,7 +684,7 @@
 - Native Nodes for Data Jobs
 - n8n
 - The deploy flow
-- MapTiler maps in Remotion
+- animate.md
 - Chat agent patterns: shell + core + sub-agents
 - Human review for agent tools
 - n8n Expression Examples
@@ -723,14 +723,14 @@
 - Using n8n-mcp Skills (Router)
 - Structured output
 - The CDN / URL Requirement for Chat Surfaces
-- NullShapeEndToEndTests
+- onboard.md
 - n8n Code Python Skill
 - Code Tool Error Patterns
 - Input Schema for Code Tool (Structured Mode)
 - HTTP Request (nodes-base.httpRequest)
 - Naming and discovery
 - Using the n8n-mcp Skills
-- ValidateFlagTests
+- createLiveBrowserDomHelpers
 - n8n Custom Code Tool
 - Common Mistakes (Full Deep-Dive)
 - IF (nodes-base.if)
@@ -754,15 +754,15 @@
 - Production Gotchas
 - Example 4: Date Formatting
 - n8n_manage_folders (FOLDER MANAGEMENT)
-- n8n_workflow_versions (VERSION CONTROL)
+- humanize.py
 - displayOptions Structure
 - Common Dependency Patterns
 - Operation Patterns Guide
 - Checklist for Scheduled Workflows
 - Batch Processing Pattern
-- _asset_names
+- Impeccable Asset Producer
 - Immich Dedupe
-- RefusedVerdictWiring
+- test_posting_gate_wiring.py
 - Data Access Patterns - JavaScript Code Node
 - Examples
 - Pattern 3: $input.item - Current Item (Each Item Mode)
@@ -785,20 +785,20 @@
 - Checklist for Database Workflows
 - Database Operations Pattern
 - Common Use Cases
-- CesiumJS — 3D flyovers in Remotion
+- Operate mode depth (and Read notes)
 - Testing & Debugging
-- Core Components
-- Checklist for API Integration
+- The Toolkit
+- createLiveBrowserSessionState
 - Request Configuration
 - Core Components
 - Common Workflow Components
 - Common Gotchas
-- Data Flow Patterns
+- transcribe.mjs
 - Quick Start Examples
 - Common Use Cases
 - Core Components
-- Checklist for Webhook Workflows
-- Delaying, trimming
+- resolveLiveInjectionAnchor
+- Editable video timelines
 - /wrap-up — Oturum Kapanışı
 - Pattern 4: $node - Reference Other Nodes
 - Debugging Tips
@@ -807,13 +807,13 @@
 - Example 5: Array Operations
 - Validation Rules
 - Data Type Handling
-- Detailed Guides
-- n8n_manage_variables (VARIABLES)
+- Extract Flow
+- actOnAgentTarget
 - Common Dependency Patterns
 - Schedule Trigger (nodes-base.scheduleTrigger)
 - Postgres (nodes-base.postgres)
 - Common Node Patterns
-- get_node Detail Levels
+- onAnnotDown
 - 1. missing_required
 - Validation Profiles
 - Recovery Strategies
@@ -823,13 +823,13 @@
 - Error Handling Patterns
 - Testing Scheduled Workflows
 - Schedule Configuration
-- Workflow Creation Checklist
-- Testing Webhooks
+- carve.mjs
+- Generate Report
 - BareCountIndexPairingTests
 - .test_gate_obeys_a_browser_fetched_policy_strictly
 - _quantity_range
 - Immich SD Card Sync
-- Moving Map Render Stability
+- Handle `generate`
 - Quick Start
 - Example 8: Fields with Spaces
 - Example 3: Multi-Node Data Flow
@@ -838,8 +838,8 @@
 - When NOT to Use Expressions
 - Debugging Expressions
 - Working Examples
-- Common Patterns from Telemetry
-- n8n_executions (EXECUTION MANAGEMENT)
+- new-work-world.md
+- New visual work
 - Advanced Patterns
 - Complex Dependency Examples
 - Finding Property Dependencies
@@ -848,14 +848,14 @@
 - Batch Processing
 - Error Handling
 - Transaction Handling
-- Moving Map Render Stability
-- Rate Limiting
+- new-work-comp.md
+- optimize.md
 - Timezone Considerations
 - [1.3.0] - 2026-08-03
 - Authentication & Security
-- Error Handling
-- FrozenChangelogTests
-- SetupPathAWritesIntoSectionsTheShippedFilesHave
+- scheduleAcceptCleanup
+- k
+- critique.md
 - Return Format
 - Tool Name and Description
 - The Two Input Modes
@@ -871,9 +871,48 @@
 - Error #7: $env is not defined / Cannot access $env
 - Error Handling
 - Monitoring & Logging
-- Performance Considerations
-- Video matting
+- yt-script/hookscore.py
+- Simplify the Design
 - TestRecencyFallback
+- Hardening Dimensions
+- clarify.md
+- Generate Combined Critique Report
+- Nielsen's 10 Heuristics
+- polish.md
+- quieter.md
+- L
+- Cognitive Load Assessment
+- Init flow
+- syncEditBadgeHitProxies
+- Common Cognitive Load Violations
+- iOS platform
+- Shape
+- lint_skills.py
+- Android platform
+- Persona-Based Design Testing
+- Impeccable Finish Reviewer
+- Impeccable Manual Edit Applier
+- Generate Report
+- Impeccable Finish Reviewer
+- Impeccable Manual Edit Applier
+- live-browser-ignores.js
+- remotion-best-practices/remotion-maps/REFERENCE.md
+- CesiumJS — 3D flyovers in Remotion
+- Impeccable Motion Reviewer
+- Diagnostic Scan
+- Authentication Methods
+- Remotion Maps
+- Moving Map Render Stability
+- Moving Map Render Stability
+- Impeccable Documenter
+- Adaptation Strategies
+- /impeccable foundations
+- Tool Selection Guide
+- Scoring the report
+- remotion-best-practices/remotion-markup/images.md
+- RankBatchFetchSpecTests
+- WebResearchEscalationOrderTests
+- _Handler
 
 ## God Nodes (most connected - your core abstractions)
 1. `Table of contents` - 143 edges
@@ -896,17 +935,17 @@
   ai-job-search/CHANGELOG.md → ai-job-search/tools/job_key.py
 - `Step 4: Deduplicate & Store` --references--> `make_key()`  [INFERRED]
   ai-job-search/.claude/skills/job-scraper/SKILL.md → ai-job-search/tools/job_key.py
-- `Permission level` --references--> `verify_pdf()`  [INFERRED]
-  ai-job-search/SECURITY.md → ai-job-search/tools/verify_pdf.py
+- `Fixed` --references--> `format_entry()`  [INFERRED]
+  ai-job-search/CHANGELOG.md → ai-job-search/salary_lookup.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (882 total, 144 thin omitted)
+## Communities (922 total, 138 thin omitted)
 
 ### Community 0 - "sys"
-Cohesion: 0.03
-Nodes (15): TestAddPortalCommand, AddTemplateKeepsIntermediatesInBuild, WindowsGitPathTests, InterviewWiring, TrustBoundaryWiring, tracked_document_subfolders(), symlinks_available(), setUpModule() (+7 more)
+Cohesion: 0.04
+Nodes (10): TestAddPortalCommand, AddTemplateKeepsIntermediatesInBuild, WindowsGitPathTests, symlinks_available(), setUpModule(), ScrapeSeenJobsPathSpec, find_pdftotext(), authenticate() (+2 more)
 
 ### Community 1 - "Table of contents"
 Cohesion: 0.01
@@ -918,7 +957,7 @@ Nodes (108): DELETE /api/settings/cache-metrics, DELETE /api/settings/feature-fl
 
 ### Community 3 - "ref_node_fs"
 Cohesion: 0.04
-Nodes (36): CLI_MEDIA_USE, SKILLS, skillScripts(), guards, here, readdirTree(), scripts(), skillsRoot (+28 more)
+Nodes (35): CLI_MEDIA_USE, SKILLS, skillScripts(), guards, here, readdirTree(), scripts(), skillsRoot (+27 more)
 
 ### Community 4 - "Table of contents"
 Cohesion: 0.03
@@ -946,7 +985,7 @@ Nodes (41): HERE, sfxLibDir, downloadTo(), agentWritePath(), isPlainFileName(), 
 
 ### Community 10 - "re"
 Cohesion: 0.05
-Nodes (44): ApplyRunsThePageCountCheck, page_count_invocations(), section(), tinytex_snippet(), check_command(), check_settings(), check_skill(), main() (+36 more)
+Nodes (42): ApplyRunsThePageCountCheck, page_count_invocations(), section(), tinytex_snippet(), bar(), check_burstiness(), check_fingerprint(), check_slop() (+34 more)
 
 ### Community 11 - "make_key"
 Cohesion: 0.14
@@ -965,8 +1004,8 @@ Cohesion: 0.06
 Nodes (36): Choosing the Right Pattern, Combining Patterns, Common Patterns - JavaScript Code Node, Complete Example, Complete Example, Complete Example, Complete Example, Complete Example (+28 more)
 
 ### Community 15 - "heygen.mjs"
-Cohesion: 0.07
-Nodes (48): clone(), list(), main(), MEDIA_TYPES, run(), savedEnv, billingRefusal(), envFileStates (+40 more)
+Cohesion: 0.08
+Nodes (43): clone(), list(), main(), MEDIA_TYPES, run(), billingRefusal(), envFileStates, envFileText() (+35 more)
 
 ### Community 17 - "audio.mjs"
 Cohesion: 0.06
@@ -976,9 +1015,9 @@ Nodes (38): anomalies, argv, bgmFields, bgmModeOverride, HERE, hyperframesDir, l
 Cohesion: 0.08
 Nodes (51): addNamed(), allReceivedAround(), allReceivedAtOrAbove(), BUILD_OUTPUT_FOLDERS, CODE_FILE, contentHash(), contentRecordKind(), CREDENTIAL_CONFIG_FOLDERS (+43 more)
 
-### Community 19 - "detect.py"
-Cohesion: 0.18
-Nodes (13): bar(), check_burstiness(), check_fingerprint(), check_slop(), check_specificity(), check_voice(), clamp(), main() (+5 more)
+### Community 19 - "live-browser.js"
+Cohesion: 0.03
+Nodes (143): absolutizeUrls(), addManualContextText(), applyGlobalBarLabelState(), applyPlaceholderSizingStyles(), averageRgb01(), bufferToBase64(), buildCollapsible(), buildColorModels() (+135 more)
 
 ### Community 20 - "Endpoints"
 Cohesion: 0.04
@@ -989,8 +1028,8 @@ Cohesion: 0.14
 Nodes (34): DB_POSTGRESDB_DATABASE, DB_POSTGRESDB_HOST, DB_POSTGRESDB_PASSWORD, DB_POSTGRESDB_PORT, DB_POSTGRESDB_USER, DB_TYPE, EXECUTIONS_DATA_MAX_AGE, EXECUTIONS_DATA_PRUNE (+26 more)
 
 ### Community 22 - "telemetry.mjs"
-Cohesion: 0.07
-Nodes (46): Dashboard tiles, Event catalog (verified present in-project), Identity (see `scripts/lib/telemetry.mjs`), media-use usage dashboard, Recreate in an analytics dashboard, withFileLock(), globalMediaDir(), mediaHome() (+38 more)
+Cohesion: 0.09
+Nodes (40): Dashboard tiles, Event catalog (verified present in-project), Identity (see `scripts/lib/telemetry.mjs`), media-use usage dashboard, Recreate in an analytics dashboard, withFileLock(), globalMediaDir(), mediaHome() (+32 more)
 
 ### Community 23 - "remotion-markup/SKILL.md"
 Cohesion: 0.04
@@ -1001,20 +1040,20 @@ Cohesion: 0.08
 Nodes (4): Fetching, FetchPageFixture, RobotsGate, SchemeAndPathGuards
 
 ### Community 25 - "argparse"
-Cohesion: 0.10
-Nodes (19): E(), _force_utf8_output(), hbars(), hidden_table(), iso_date(), main(), over_time(), render() (+11 more)
+Cohesion: 0.12
+Nodes (17): E(), _force_utf8_output(), hbars(), hidden_table(), iso_date(), main(), over_time(), render() (+9 more)
 
 ### Community 26 - "remotion-markup/REFERENCE.md"
 Cohesion: 0.04
-Nodes (46): Dynamic image paths, Getting image dimensions, Sizing and positioning, Measuring DOM nodes in Remotion, Measuring element dimensions, Color picker, 3D content, Advanced Images (+38 more)
+Nodes (46): Measuring DOM nodes in Remotion, Measuring element dimensions, Color picker, 3D content, Advanced Images, Advanced sequencing, Arabic and right-to-left text, Assets (+38 more)
 
 ### Community 27 - "Lambda rendering on AWS"
 Cohesion: 0.05
 Nodes (39): Archive size and `.hyperframesignore`, Authentication, cloud — HeyGen-hosted rendering (zero-infra), Fire-and-forget and webhooks, Managing renders, Render options, Safe retries, Templates and variables (+31 more)
 
-### Community 28 - "transcript-cut.mjs"
-Cohesion: 0.24
-Nodes (14): ownFolder(), fadeFilterFor(), round3(), cutSegment(), encodeArgsFor(), escapeConcatPath(), fmt(), isAudioOnly() (+6 more)
+### Community 28 - "resumeSession"
+Cohesion: 0.05
+Nodes (85): applyParamDefaults(), applyParamValue(), applyPlaceholderDimensions(), applySavedParamValues(), applySavedSessionMeta(), buildParamsPanel(), clampVariantIndex(), clearHandled() (+77 more)
 
 ### Community 29 - "json"
 Cohesion: 0.11
@@ -1029,8 +1068,8 @@ Cohesion: 0.11
 Nodes (5): CompoundCategoryPairingTests, DetectColumnTypeTests, FakeWorksheet, QualifiedCompanyHeaderNextToQualifiedSalaryHeader, parse_sheet()
 
 ### Community 32 - "audio-carve.mjs"
-Cohesion: 0.12
-Nodes (36): attrOf(), carveSources(), decode(), DEFAULT_STRENGTH, detectTracks(), escapeAttr(), fail(), groupSourceRefusal() (+28 more)
+Cohesion: 0.16
+Nodes (20): A(), ae(), be(), ee(), G(), ge(), he(), ke() (+12 more)
 
 ### Community 33 - "UpstreamCheckerRepoFixture"
 Cohesion: 0.10
@@ -1085,8 +1124,8 @@ Cohesion: 0.08
 Nodes (4): ReaderCases, ReadersBucketMap, section(), VocabularyBlockExists
 
 ### Community 47 - "os"
-Cohesion: 0.10
-Nodes (15): find_bun(), _force_utf8_output(), install(), main(), compute_band_edges(), compute_fft_bands(), decode_audio(), extract() (+7 more)
+Cohesion: 0.14
+Nodes (11): compute_band_edges(), compute_fft_bands(), decode_audio(), extract(), main(), _comparable(), _contains(), _expand_home() (+3 more)
 
 ### Community 48 - "Subcommands"
 Cohesion: 0.06
@@ -1145,28 +1184,28 @@ Cohesion: 0.14
 Nodes (3): RealRepoTests, run_guards(), SkillGrantGuardTests
 
 ### Community 62 - "Page"
-Cohesion: 0.05
-Nodes (18): at(), line(), TestFooterBand, TestGapAndBottomSpace, TestHeadingAndIndentDetection, TestOrphans, TestOrphansReadTextX, TestTextStart (+10 more)
+Cohesion: 0.06
+Nodes (11): at(), line(), TestFooterBand, TestGapAndBottomSpace, TestHeadingAndIndentDetection, TestOrphans, TestOrphansReadTextX, find_orphans() (+3 more)
 
 ### Community 63 - "posting_guard.py"
 Cohesion: 0.07
 Nodes (27): LegacyCharsets, page(), UnchangedBehaviour, declared_codec(), decode_page(), _attrs(), clean_html(), flush_hidden() (+19 more)
 
-### Community 64 - "ig-reel/hookscore.py"
-Cohesion: 0.22
-Nodes (12): bar(), check_address(), check_frontload(), check_length(), check_specificity(), check_stakes(), clamp(), main() (+4 more)
+### Community 64 - "setLiveState"
+Cohesion: 0.08
+Nodes (71): abortSvelteComponentInjection(), applyEditing(), beginNewLiveConfiguration(), cancelEditing(), cancelEditingToPicking(), cancelInsertConfigure(), cleanup(), cleanupAcceptedSession() (+63 more)
 
 ### Community 65 - "Placeholder material"
 Cohesion: 0.07
 Nodes (25): All types, Caption blocks, Contributing a Block or Component to the Registry, Quality Gate, Step 1: Clarify, Step 2: Scaffold, Step 3: Build, Step 4: Validate (+17 more)
 
 ### Community 66 - "remotion-interactivity/REFERENCE.md"
-Cohesion: 0.06
-Nodes (29): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep composition metadata inline, Keep SVG paths editable with `Interactive.Path` (+21 more)
+Cohesion: 0.05
+Nodes (35): Effects should be inline too, Animate using `interpolate()`, Choose schema fields, Effects should be inline too, Give interactive elements a descriptive name, Keep all CSS styles inline, Keep composition metadata inline, Keep SVG paths editable with `Interactive.Path` (+27 more)
 
 ### Community 67 - "test_salary_lookup.py"
-Cohesion: 0.06
-Nodes (20): anglicize(), collect_validation_issues(), extract_core_words(), fail_data_error(), _force_utf8_output(), load_data(), main(), match_score() (+12 more)
+Cohesion: 0.04
+Nodes (32): anglicize(), collect_validation_issues(), extract_core_words(), fail_data_error(), _force_utf8_output(), load_data(), main(), match_score() (+24 more)
 
 ### Community 68 - "installed_portal_skills"
 Cohesion: 0.13
@@ -1176,33 +1215,37 @@ Nodes (7): CopiedPortalDiscoveryTests, discover_installed_portal_hosts(), instal
 Cohesion: 0.10
 Nodes (6): _apply_research_step(), _interview_research_step(), _sections(), TestApplyWiring, TestCacheDefinition, TestInterviewWiring
 
-### Community 71 - "section"
-Cohesion: 0.10
-Nodes (6): section(), setup_path_a_inference_rules(), setup_step3_skill_files(), TestResetCoversEveryPersonalizedSkillFile, TestResetCoversPathAInferredContent, TestResetRestoresEveryJobEvaluationValue
+### Community 70 - "el"
+Cohesion: 0.07
+Nodes (59): actionLabel(), applyConfigureBarChrome(), bindConfigureCountPillTooltip(), bindConfigureInlineControlHover(), bindConfigureModifierPillHover(), buildConfigureActionControl(), buildConfigureCountControl(), buildConfigureRow() (+51 more)
+
+### Community 71 - "test_reset_command.py"
+Cohesion: 0.05
+Nodes (16): find_bash(), BashDiscoveryTests, appear_in_order(), frontmatter(), h2_headings(), section(), setup_path_a_inference_rules(), setup_step3_skill_files() (+8 more)
 
 ### Community 72 - "triage"
 Cohesion: 0.08
 Nodes (25): GH_REPO, GH_TOKEN, jobs, triage, name, on, schedule, workflow_dispatch (+17 more)
 
 ### Community 73 - "InstallPortalClis"
-Cohesion: 0.17
-Nodes (5): FakeRun, install(), InstallPortalClis, discover(), unsafe_reason()
+Cohesion: 0.16
+Nodes (6): FakeRun, install(), InstallPortalClis, discover(), install(), unsafe_reason()
 
 ### Community 74 - "Subcommands"
 Cohesion: 0.08
 Nodes (25): CI integration, Comparing models, Create a suite, Errors, `eval`, `eval cancel <runId>`, `eval create`, `eval get <runId>` (+17 more)
 
 ### Community 75 - "bgm.mjs"
-Cohesion: 0.13
-Nodes (23): Background music (BGM), Driving it from the request, Failure modes, HeyGen retrieval (default), Local generation (fallback) — Lyria → MusicGen, Lyria knobs (direct recipe use), Mood inference (the generate prompt), BGM_PY_DEPS (+15 more)
+Cohesion: 0.09
+Nodes (29): Background music (BGM), Driving it from the request, Failure modes, HeyGen retrieval (default), Local generation (fallback) — Lyria → MusicGen, Lyria knobs (direct recipe use), Mood inference (the generate prompt), BGM_PY_DEPS (+21 more)
 
 ### Community 76 - "test_scrape_contract.py"
 Cohesion: 0.10
 Nodes (7): derive_contract_fields(), derive_stored_fields(), PortalQuerySyntaxTests, ScrapeSearchOutputContractTests, search_output_source(), SeenJobsDedupContinuityTests, SeenJobsPostingDateTests
 
 ### Community 77 - "parse_pdf"
-Cohesion: 0.10
-Nodes (3): TestExtractorFailure, fake_run(), fake_which()
+Cohesion: 0.07
+Nodes (9): TestExtractorFailure, fake_run(), fake_which(), TestTextStart, _force_utf8_output(), main(), parse_pdf(), report() (+1 more)
 
 ### Community 78 - "Subcommands"
 Cohesion: 0.08
@@ -1273,8 +1316,8 @@ Cohesion: 0.08
 Nodes (23): Aggregate mode, Aggregate mode, Compose the report, Confirm to user, Diff against profile, Diff section (aggregate mode only), For each gap:, Group by theme (+15 more)
 
 ### Community 96 - "tts.mjs"
-Cohesion: 0.10
-Nodes (32): GEMINI_TTS_MODEL, GEMINI_TTS_MODELS, pcmToWav(), synthesizeGemini(), withCause(), heygenMessage(), elevenlabsAvailable(), ffmpegDurationFallback() (+24 more)
+Cohesion: 0.08
+Nodes (40): argv, dur, output, positional, GEMINI_TTS_MODEL, GEMINI_TTS_MODELS, pcmToWav(), synthesizeGemini() (+32 more)
 
 ### Community 97 - "Using calculateMetadata"
 Cohesion: 0.05
@@ -1290,15 +1333,15 @@ Nodes (22): 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED]), 2. [PROJECT_NAME] ([SKILL_
 
 ### Community 100 - "n8n MCP Tools Expert"
 Cohesion: 0.06
-Nodes (32): Agents, Best Practices, Common Mistakes, Conversion, Credential Management, Critical: Node JSON Hygiene When Creating Workflows, Critical: nodeType Formats, Data Table Management (+24 more)
+Nodes (32): Agents, Best Practices, Common Mistakes, Conversion, Credential Management, Critical: nodeType Formats, Data Table Management, Detailed Guides (+24 more)
 
 ### Community 101 - "n8n Node Configuration"
 Cohesion: 0.07
 Nodes (28): 1. Progressive Disclosure Works, 2. Operations Determine Requirements, 3. Dependencies Control Visibility, 4. Configuration is Iterative, 5. Common Gotchas Exist, Author, Complementary:, Core Concepts (+20 more)
 
-### Community 102 - "verify_layout.py"
-Cohesion: 0.12
-Nodes (7): _find_matching_paren(), Finding, lint_file(), main(), _regex_matcher(), Rule, _use_effect_with_deps()
+### Community 102 - "initPageChat"
+Cohesion: 0.08
+Nodes (51): armPageChatForTyping(), attachSteerFocusDebug(), attachSteerFocusGuard(), clearSteerAwaitTimer(), clearSteerFocusRecoverTimer(), collapsePageChat(), configureVoiceContext(), expandPageChat() (+43 more)
 
 ### Community 103 - "Subcommands"
 Cohesion: 0.09
@@ -1433,8 +1476,8 @@ Cohesion: 0.10
 Nodes (19): 1. Technical Skills Match (0-100), 2. Experience Match (0-100), 3. Behavioral/Culture Fit (0-100), 4. Location & Logistics (Pass/Fail + Notes), 5. Career Alignment & Motivation (0-100), 6. Salary Benchmark (Optional), Company Research Cache, Eligibility Gate — run before scoring (+11 more)
 
 ### Community 138 - "n8n Node Configuration"
-Cohesion: 0.07
-Nodes (27): 1. Operation-Aware Configuration, 2. Property Dependencies, 3. Progressive Discovery, Best Practices, Configuration Anti-Patterns, Configuration Philosophy, Configuration Workflow, Core Concepts (+19 more)
+Cohesion: 0.06
+Nodes (32): 1. Operation-Aware Configuration, 2. Property Dependencies, 3. Progressive Discovery, Best Practices, Configuration Anti-Patterns, Configuration Philosophy, Configuration Workflow, Core Concepts (+24 more)
 
 ### Community 139 - "remotion-saas/REFERENCE.md"
 Cohesion: 0.11
@@ -1488,6 +1531,10 @@ Nodes (17): Delaying, Importing Audio, Looping, Muting, Pitch, Prerequisites, Sp
 Cohesion: 0.12
 Nodes (15): A, AB, B, clip, __dir, even, havKm(), hs (+7 more)
 
+### Community 154 - "impeccable/SKILL.md"
+Cohesion: 0.06
+Nodes (35): Assess Adaptation Challenge, Implement & Verify, Recommended Actions, Save the Report, Craft (deprecated alias), Impeccable Documenter, Input Contract, Output Contract (+27 more)
+
 ### Community 156 - "verify-motion.mjs"
 Cohesion: 0.11
 Nodes (11): crop, dims, dir, interval, min, minMotion, refDur, reference (+3 more)
@@ -1536,9 +1583,9 @@ Nodes (11): 💬 Their Words, 🧵 Themes, 💡 Video Ideas, 🗣️ Voice of Au
 Cohesion: 0.12
 Nodes (16): Bullet Lists, Checklist Before Finalizing, Compile-and-Inspect Loop (MANDATORY), Compile command, Cover Letter Templates and Tailoring Guide, Document Structure, Key Commands Reference, Known template pitfall: itemize inside `\lettercontent{}` (+8 more)
 
-### Community 169 - "search_company"
-Cohesion: 0.19
-Nodes (8): search_company(), _entry(), _make_data(), SearchCompanyRefactoredTests, SearchCompanyTests, TestSearchCompanyBasicMatch, TestSearchCompanyCityFilter, TestSearchCompanyScoreThreshold
+### Community 169 - "connectSSE"
+Cohesion: 0.08
+Nodes (44): agentHasWorkInFlight(), agentStatusText(), applyLiveBarPreference(), barPaletteForTheme(), brandMarkSvg(), buildSteerQueueHint(), connectSSE(), cursorForInsertAxis() (+36 more)
 
 ### Community 170 - "tier-3-data-driven/remotion-src/package.json"
 Cohesion: 0.15
@@ -1585,8 +1632,8 @@ Cohesion: 0.12
 Nodes (15): Authentication, Endpoints, GET /api/tunnels/cloudflared, GET /api/tunnels/ngrok, GET /api/tunnels/tailscale, GET /api/tunnels/tailscale/check, Overview, Payloads (+7 more)
 
 ### Community 183 - "remotion-captions/REFERENCE.md"
-Cohesion: 0.13
-Nodes (13): Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file, Using imported captions, Displaying captions, Generating captions, Importing captions, Post-creation (+5 more)
+Cohesion: 0.10
+Nodes (18): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Importing .srt subtitles into Remotion, Prerequisites, Reading an .srt file (+10 more)
 
 ### Community 184 - "The YouTube agent skill"
 Cohesion: 0.12
@@ -1665,16 +1712,16 @@ Cohesion: 0.19
 Nodes (3): InvisibleText, selector_spelled(), tag_spelled()
 
 ### Community 209 - "fetch_page.py"
-Cohesion: 0.06
-Nodes (26): Fixed, Security, RankBatchFetchSpecTests, WebResearchEscalationOrderTests, build_curl_argv(), _curl_supports_compressed(), _default_out(), fetch_with_curl() (+18 more)
+Cohesion: 0.07
+Nodes (24): Fixed, Security, build_curl_argv(), _curl_supports_compressed(), _default_out(), fetch_with_curl(), _force_utf8_output(), _inside_repo() (+16 more)
 
 ### Community 210 - "Component quality bar"
 Cohesion: 0.15
 Nodes (12): Calibration, Checklist, Component quality bar, Duplicates, which one survives, Fatal, cut the item, Fixable, keep and repair, How an audit runs, Mechanical first pass (+4 more)
 
 ### Community 211 - "locate.mjs"
-Cohesion: 0.09
-Nodes (11): CENTER, COUNTRIES, framesDir, MARGIN, N, [cmd, ...rest], FONT_FILES, fontOption() (+3 more)
+Cohesion: 0.07
+Nodes (24): CENTER, COUNTRIES, framesDir, MARGIN, N, isMainModule(), [cmd, ...rest], FONT_FILES (+16 more)
 
 ### Community 212 - "Endpoints"
 Cohesion: 0.15
@@ -1753,12 +1800,12 @@ Cohesion: 0.18
 Nodes (10): Check robots.txt before retrying (required), Escalation order, Login walls are a different failure, Prefer the employer's own posting, Reading the extracted text, The 403 problem (read this before concluding a page is unavailable), The retry: `tools/fetch_page.py`, Trust boundary (applies to everything below) (+2 more)
 
 ### Community 233 - "immich_cleanup.py"
-Cohesion: 0.09
-Nodes (22): build_config(), build_rules(), Config, discover_rules_path(), find_cleanup_candidates(), find_heic_jpg_pair(), find_plus_n_pair(), find_raw_jpg_pair() (+14 more)
+Cohesion: 0.06
+Nodes (29): _asset_names(), build_config(), build_rules(), Config, discover_rules_path(), find_cleanup_candidates(), find_edited_pair(), has_edited() (+21 more)
 
-### Community 235 - "TestCvSentinelsAreDataLocated"
-Cohesion: 0.18
-Nodes (3): personalize_cv(), TestCvSentinelsAreDataLocated, TestProfileSentinelIsDataLocated
+### Community 235 - "is_upstream_checkout"
+Cohesion: 0.07
+Nodes (10): FrozenChangelogTests, personalize_cv(), TestCvSentinelsAreDataLocated, TestProfileSentinelIsDataLocated, SetupPathAWritesIntoSectionsTheShippedFilesHave, _completed(), _no_github_env(), UpstreamCheckoutTests (+2 more)
 
 ### Community 241 - "🧬 Assets And Packaging"
 Cohesion: 0.15
@@ -1873,12 +1920,12 @@ Cohesion: 0.20
 Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
 ### Community 273 - "remotion-best-practices/remotion-maps/techniques/mapbox/TECHNIQUE.md"
-Cohesion: 0.12
-Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
+Cohesion: 0.20
+Nodes (9): Animated flight route example, Basic map example, Camera guidance, Core rules, Lines, Markers and labels, Prerequisites, Rendering (+1 more)
 
 ### Community 274 - "remotion-best-practices/remotion-maps/techniques/maplibre/TECHNIQUE.md"
-Cohesion: 0.12
-Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
+Cohesion: 0.20
+Nodes (9): Animated flight route example, Basic map example, Camera guidance, Core rules, Lines, Markers and labels, Prerequisites, Rendering (+1 more)
 
 ### Community 275 - "Using videos in Remotion"
 Cohesion: 0.20
@@ -1893,12 +1940,12 @@ Cohesion: 0.20
 Nodes (9): 1. Provider initialization, 2. The camera path — structure & generation, 3. Camera animation per frame (position, heading, pitch, bank), 3D Flyover — architecture reference, 4. The feel — proven water-wars values, 5. The complete component, 6. Render, City (+1 more)
 
 ### Community 278 - "remotion-best-practices/remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md"
-Cohesion: 0.20
-Nodes (9): Animated flight route example, Basic map example, Camera guidance, Core rules, Lines, Markers and labels, Prerequisites, Rendering (+1 more)
+Cohesion: 0.12
+Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
 
 ### Community 279 - "remotion-best-practices/remotion-markup/remotion-maps/techniques/maplibre/TECHNIQUE.md"
-Cohesion: 0.20
-Nodes (9): Animated flight route example, Basic map example, Camera guidance, Core rules, Lines, Markers and labels, Prerequisites, Rendering (+1 more)
+Cohesion: 0.12
+Nodes (14): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification, Animated flight route example, Basic map example, Camera guidance (+6 more)
 
 ### Community 280 - "3D Flyover — architecture reference"
 Cohesion: 0.20
@@ -1956,6 +2003,10 @@ Nodes (8): Application Form Fields, Field type: hard character limits, Field typ
 Cohesion: 0.22
 Nodes (9): Custom templates, Customization, Extending the framework: portals, templates, criteria - and borrowing from other forks, Job search tools, Salary benchmarking, Starting over, Staying up to date, Updating your search queries (+1 more)
 
+### Community 294 - "live.md"
+Cohesion: 0.06
+Nodes (33): Apply at system scale, Audit before choosing, Choose a strategy, Contrast and perception, Live-mode signature params, Verify, Visitor mode, Step 1: Parse the request (+25 more)
+
 ### Community 298 - "n8n Validation Expert"
 Cohesion: 0.08
 Nodes (26): 1. Broken Connections, 2. Cycles (warning, not an error), 3. Multiple Start Nodes, 4. Disconnected Nodes, Auto-Fix Capabilities, Auto-Sanitization System, Best Practices, Common Error Types (+18 more)
@@ -2004,9 +2055,9 @@ Nodes (8): Boundaries, Intensity, Output, Persistence, Ponytail, Rules, The ladd
 Cohesion: 0.14
 Nodes (10): audit(), _cap(), _drifted(), _force_utf8_output(), is_legacy_shape(), _load_seen(), _lost_letters(), main() (+2 more)
 
-### Community 311 - "remotion-best-practices/remotion-maps/REFERENCE.md"
-Cohesion: 0.07
-Nodes (25): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+17 more)
+### Community 311 - "MapTiler maps in Remotion"
+Cohesion: 0.22
+Nodes (9): Choose the source for each map element, Files, Hybrid, Keep it minimal, MapTiler maps in Remotion, MapTiler SDK (`@maptiler/sdk`), MapTiler vector, Motion stability (+1 more)
 
 ### Community 312 - "Audio Visualization in Remotion"
 Cohesion: 0.22
@@ -2017,12 +2068,12 @@ Cohesion: 0.22
 Nodes (8): Alternative, Basic usage, Getting GIF duration, Looping behavior, Playback speed, Sizing and fit, Styling, Using Animated images in Remotion
 
 ### Community 314 - "immich_sd_sync.py"
-Cohesion: 0.20
-Nodes (12): build_config(), check_exiftool(), check_raw_dest(), Config, copy_raw(), discover_files(), format_size(), get_exif_datetime() (+4 more)
+Cohesion: 0.06
+Nodes (21): build_config(), check_exiftool(), check_raw_dest(), Config, copy_raw(), discover_files(), format_size(), get_exif_datetime() (+13 more)
 
 ### Community 315 - "remotion-best-practices/remotion-markup/remotion-maps/REFERENCE.md"
-Cohesion: 0.22
-Nodes (6): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md)
+Cohesion: 0.07
+Nodes (25): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md), Build the flight, Camera behavior (+17 more)
 
 ### Community 316 - "MapTiler maps in Remotion"
 Cohesion: 0.22
@@ -2079,6 +2130,10 @@ Nodes (8): 1. Prerequisites, Bun (for job search tools), Claude Code, LaTeX (for
 ### Community 330 - ".resolve"
 Cohesion: 0.36
 Nodes (3): ExactRankRoundingCLI, Custom effects, Custom effects
+
+### Community 334 - "showToast"
+Cohesion: 0.10
+Nodes (31): abandonForeignSession(), abandonSupersededGo(), applyOriginalAttrsToSvelteAnchor(), commitAcceptedSvelteComponentToDom(), componentModuleCandidates(), describeMountFailure(), detectDevServerBase(), discardOrphanedSession() (+23 more)
 
 ### Community 335 - "marketplace.json"
 Cohesion: 0.25
@@ -2272,6 +2327,10 @@ Nodes (25): Additional Parameters, Check Version Compatibility, Common Workflow:
 Cohesion: 0.29
 Nodes (7): 1. Fork and clone, 2. Add job portals for your market (optional), 3. Set up your profile, 4. Search for jobs, 5. Apply to a job, Quick start, What you need
 
+### Community 387 - "modern-screenshot.umd.js"
+Cohesion: 0.13
+Nodes (29): Ce(), Ct(), de(), _e(), Ee(), Et(), Gt(), Ie() (+21 more)
+
 ### Community 388 - "x-n8n-env"
 Cohesion: 0.08
 Nodes (25): x-n8n-env, DB_POSTGRESDB_DATABASE, DB_POSTGRESDB_HOST, DB_POSTGRESDB_PASSWORD, DB_POSTGRESDB_PORT, DB_POSTGRESDB_USER, DB_TYPE, EXECUTIONS_DATA_MAX_AGE (+17 more)
@@ -2392,10 +2451,6 @@ Nodes (6): 2D effect with `onPaint`, Async `onPaint`, Basic usage, Enabling WebG
 Cohesion: 0.29
 Nodes (6): Best practices, Checking text overflow, Fitting text to a width, Measuring text dimensions, Measuring text in Remotion, Prerequisites
 
-### Community 424 - "test_fetch_page.py"
-Cohesion: 0.12
-Nodes (3): _Handler, FreeFormNotesWritersStateTheRule, section()
-
 ### Community 425 - "remotion-best-practices/remotion-markup/timing.md"
 Cohesion: 0.29
 Nodes (6): Animating scale, Bézier easing, Multiple keyframes, Posterization, Spring easing, Studio-editable animation patterns
@@ -2473,8 +2528,8 @@ Cohesion: 0.33
 Nodes (5): blank_issues_enabled, contact_links, about, name, url
 
 ### Community 444 - "wait-bgm.mjs"
-Cohesion: 0.06
-Nodes (33): die(), argv, die(), dur, output, positional, withWordIds(), argv (+25 more)
+Cohesion: 0.07
+Nodes (32): die(), die(), argv, audioMetaPath, base, die(), hyperframesDir, intervalMs (+24 more)
 
 ### Community 447 - "Error Patterns - JavaScript Code Node"
 Cohesion: 0.08
@@ -2584,6 +2639,10 @@ Nodes (6): Discover, Endpoint, Errors, Example, Text-to-speech, Voices
 Cohesion: 0.33
 Nodes (6): Discover, Endpoints, Errors, Example, Speech-to-text, Supported formats
 
+### Community 486 - "updatePendingCounter"
+Cohesion: 0.17
+Nodes (28): clearStoredManualApplyState(), fetchPendingCount(), handleManualEditActivity(), hidePendingApplyDock(), manualApplyLoadingText(), manualApplyStateKey(), manualEditEventForCurrentPage(), numberOrNull() (+20 more)
+
 ### Community 487 - "Upgrade Immich"
 Cohesion: 0.17
 Nodes (11): If it goes wrong, Step 1: Find the install and record the starting point, Step 2: Back up the database, Step 3: Plan the path and read what changed, Step 4: Get the release files and check the images exist, Step 5: Keep the user's edits on top of the new files, Step 6: Bump the version, Step 7: Pull and restart (+3 more)
@@ -2600,9 +2659,9 @@ Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pat
 Cohesion: 0.33
 Nodes (5): Available options, Loading a font URL from props, Loading a local font, Loading multiple weights, Prerequisites
 
-### Community 491 - "TestResetTargetsTheHeadingsTheShippedFilesHave"
-Cohesion: 0.14
-Nodes (6): appear_in_order(), frontmatter(), h2_headings(), skeleton_block(), skeleton_step(), TestResetTargetsTheHeadingsTheShippedFilesHave
+### Community 491 - "Responsive Design"
+Cohesion: 0.07
+Nodes (26): Assess Adaptation Challenge, Breakpoints: Content-Driven, Content Adaptation, Desktop Adaptation (Mobile → Desktop), Detect Input Method, Not Just Screen Size, Email Adaptation (Web → Email), Implement Adaptations, Layout Adaptation Patterns (+18 more)
 
 ### Community 493 - "Map element data sources"
 Cohesion: 0.33
@@ -2949,8 +3008,8 @@ Cohesion: 0.22
 Nodes (9): 2. DateTime (Luxon) - Date & Time Operations, Current Date/Time, Date Arithmetic, Formatting Dates, Parsing Dates, Start/End of Period, Time Comparisons, Timezone Operations (+1 more)
 
 ### Community 599 - "argparse"
-Cohesion: 0.08
-Nodes (22): analyse(), main(), render(), render_box(), visible_window(), analyse(), main(), pretty() (+14 more)
+Cohesion: 0.07
+Nodes (25): find_bun(), _force_utf8_output(), main(), analyse(), main(), render(), render_box(), visible_window() (+17 more)
 
 ### Community 600 - "remotion-docs/SKILL.md"
 Cohesion: 0.50
@@ -3053,8 +3112,8 @@ Cohesion: 0.33
 Nodes (5): 1. Cash on the Table, 2. Flip the Board, 3. Minute One, Minute Forty, 🔍 Patterns That Work, 🖼️ Thumbnail Concepts: "Change My Mind, Win $10,000"
 
 ### Community 651 - "Webhook Processing Pattern"
-Cohesion: 0.20
-Nodes (10): Accessing Different Parts, lastNode (Custom Response), onReceived (Default), Pattern Structure, Real Template Examples, Response Modes, Standard Structure, Summary (+2 more)
+Cohesion: 0.07
+Nodes (29): 1. Use Manual Trigger, 2. Use curl, 3. Use Postman/Insomnia, 4. Webhook.site, Accessing Different Parts, Checklist for Webhook Workflows, Data Handling, Error Handling (+21 more)
 
 ### Community 652 - "Built-in Functions - JavaScript Code Node"
 Cohesion: 0.09
@@ -3112,9 +3171,9 @@ Nodes (19): 1. Missing Error Handling, 2. No Retry Logic, 3. Missing Rate Limiti
 Cohesion: 0.11
 Nodes (17): 1. Native tool node, 2. Sub-workflow as tool (`@n8n/n8n-nodes-langchain.toolWorkflow`), 3. HTTP Request Tool (`@n8n/n8n-nodes-langchain.toolHttpRequest`), 4. MCP Client Tool (`@n8n/n8n-nodes-langchain.mcpClientTool`), Agent tools, Cross-references, Decision: which tool type?, Descriptions: three parts (+9 more)
 
-### Community 676 - "plugin-cli.mjs"
-Cohesion: 0.22
-Nodes (13): isMainModule(), invocation(), isBelowFloor(), isExactRelease(), isOutside(), isPluginBundle(), manifests, npmFolder() (+5 more)
+### Community 676 - "document.md"
+Cohesion: 0.08
+Nodes (23): Component translation rules, Narrative mapping, Pitfalls, Scan mode (approach C: auto-extract, then confirm descriptive language), Schema, Seed mode, Step 1: Find the design assets, Step 1: Route through new-work's workshop (+15 more)
 
 ### Community 677 - "Agent memory"
 Cohesion: 0.12
@@ -3148,9 +3207,9 @@ Nodes (15): image, driver, networks, restart, volumes, networks, n8n_net, enviro
 Cohesion: 0.12
 Nodes (15): 1. Preflight (the cheapest failure is the one you catch here), 2. Install Docker (if absent), 3. Lay down the project, 4. Fill `.env` + generate secrets, 5. Firewall, 6. Launch, 7. Verify (don't declare success without this), 8. Hand off (+7 more)
 
-### Community 685 - "MapTiler maps in Remotion"
-Cohesion: 0.22
-Nodes (9): Choose the source for each map element, Files, Hybrid, Keep it minimal, MapTiler maps in Remotion, MapTiler SDK (`@maptiler/sdk`), MapTiler vector, Motion stability (+1 more)
+### Community 685 - "animate.md"
+Cohesion: 0.09
+Nodes (20): Accessibility and control, Choose material by meaning, Find the job, Hover, Implement to the runtime, Set the motion thesis, Timing and easing, Verify (+12 more)
 
 ### Community 686 - "Chat agent patterns: shell + core + sub-agents"
 Cohesion: 0.13
@@ -3237,8 +3296,8 @@ Cohesion: 0.17
 Nodes (12): 6 Actions, Create Credential, Delete Credential, Discover Schema, Find Which Workflows Use a Credential, Get Credential, List Credentials, n8n_manage_credentials (CREDENTIAL MANAGEMENT) (+4 more)
 
 ### Community 707 - "Workflow Management Tools Guide"
-Cohesion: 0.17
-Nodes (12): Best Practices, Do, Don't, n8n_create_workflow, n8n_deploy_template (QUICK START!), n8n_get_workflow, n8n_test_workflow (RUNNING WORKFLOWS), n8n_validate_workflow (by ID) (+4 more)
+Cohesion: 0.06
+Nodes (32): 5 Actions, Best Practices, Common Patterns from Telemetry, Create, Delete Execution, Delete Versions, Diff Two Versions, Do (+24 more)
 
 ### Community 708 - "x-n8n"
 Cohesion: 0.20
@@ -3285,8 +3344,8 @@ Cohesion: 0.18
 Nodes (11): 1. ❌ Wrong: Ignoring timezone, 2. ❌ Wrong: Overlapping executions, 3. ❌ Wrong: No error handling, 4. ❌ Wrong: Processing all data at once, 5. ❌ Wrong: Hardcoded dates, Common Gotchas, ✅ Correct: Add error workflow, ✅ Correct: Add execution lock (+3 more)
 
 ### Community 720 - "n8n Workflow Patterns"
-Cohesion: 0.11
-Nodes (18): Best Practices, Bidirectional Threshold Checking, Detailed Pattern Files, ✅ Do, ❌ Don't, Google Drive, Google Sheets, Integration-Specific Gotchas (+10 more)
+Cohesion: 0.07
+Nodes (29): Best Practices, Bidirectional Threshold Checking, Branching Flow, Data Flow Patterns, Deployment Phase, Detailed Pattern Files, ✅ Do, ❌ Don't (+21 more)
 
 ### Community 721 - "Using n8n-mcp Skills (Router)"
 Cohesion: 0.18
@@ -3299,6 +3358,10 @@ Nodes (9): `autoFix: true` and the fixer model, Common parse failures and fixes,
 ### Community 723 - "The CDN / URL Requirement for Chat Surfaces"
 Cohesion: 0.20
 Nodes (9): Cleanup, Contents, File naming, How to tell the user, Signing and expiration, The CDN / URL Requirement for Chat Surfaces, What the user needs, What the workflow does (+1 more)
+
+### Community 724 - "onboard.md"
+Cohesion: 0.09
+Nodes (22): Assess Onboarding Needs, Context Over Ceremony, Contextual Help, Design Onboarding Experiences, Documentation & Help, Empty State Design, Feature Discovery & Adoption, Guided Tours & Walkthroughs (+14 more)
 
 ### Community 725 - "n8n Code Python Skill"
 Cohesion: 0.20
@@ -3323,6 +3386,10 @@ Nodes (9): Cross-project sub-workflows, Naming and discovery, Naming at create t
 ### Community 731 - "Using the n8n-mcp Skills"
 Cohesion: 0.20
 Nodes (9): Lean on skills, not training data, n8n-mcp tools — working knowledge from turn one, Non-negotiables, Red flags: "about to ___" → invoke ___, Skill index, Strong defaults, The protocol, in order, Using the n8n-mcp Skills (+1 more)
+
+### Community 732 - "createLiveBrowserDomHelpers"
+Cohesion: 0.14
+Nodes (18): createLiveBrowserDomHelpers(), activeElementDeep(), cloneWithoutChrome(), copyTextViaSelection(), cssId(), liveUiRoot(), makeFrozenAnchor(), own() (+10 more)
 
 ### Community 733 - "n8n Custom Code Tool"
 Cohesion: 0.22
@@ -3373,8 +3440,8 @@ Cohesion: 0.25
 Nodes (8): Bulk INSERT, Database Node Configuration, Find Documents, Insert Document, MongoDB, MySQL, SELECT with JOIN, Update Document
 
 ### Community 745 - "HTTP API Integration Pattern"
-Cohesion: 0.11
-Nodes (18): 1. None (Public APIs), 2. Bearer Token (Most Common), 3. API Key (Header or Query), 4. Basic Auth, 5. OAuth2, Authentication Methods, Combine Multiple API Responses, Error Responses (400-599) (+10 more)
+Cohesion: 0.07
+Nodes (28): 1. Trigger, 2. HTTP Request Node, 3. Response Processing, 4. Action, 5. Error Handler, Checklist for API Integration, Combine Multiple API Responses, Core Components (+20 more)
 
 ### Community 746 - "Common Use Cases"
 Cohesion: 0.25
@@ -3408,9 +3475,9 @@ Nodes (7): Custom Date Format, Date Math - Future, Date Math - Past, Example 4: 
 Cohesion: 0.29
 Nodes (7): 6 Actions, Create a Folder, Delete (read this one), Folder Details (recursive totals), List Folders (with contents counts), n8n_manage_folders (FOLDER MANAGEMENT), Rename / Move
 
-### Community 756 - "n8n_workflow_versions (VERSION CONTROL)"
-Cohesion: 0.29
-Nodes (7): Delete Versions, Diff Two Versions, Get Specific Version, List Versions, n8n_workflow_versions (VERSION CONTROL), Prune Old Versions, Rollback to Previous Version
+### Community 756 - "humanize.py"
+Cohesion: 0.14
+Nodes (13): _cp(), humanize(), load_lexicon(), main(), _match_case(), pass_invisible(), pass_lexical(), pass_typographic() (+5 more)
 
 ### Community 757 - "displayOptions Structure"
 Cohesion: 0.29
@@ -3432,13 +3499,17 @@ Nodes (7): Checklist for Scheduled Workflows, Deployment, Error Handling, Implem
 Cohesion: 0.29
 Nodes (7): API Pagination, Batch Processing Pattern, Choosing batchSize (the cost lever), Cross-Iteration Data, Dry-Run / Verification Tolerance, Nested Loops, SplitInBatches Loop
 
-### Community 762 - "_asset_names"
-Cohesion: 0.33
-Nodes (5): _asset_names(), find_edited_pair(), has_edited(), _try_edited(), has_edited()
+### Community 762 - "Impeccable Asset Producer"
+Cohesion: 0.10
+Nodes (18): Core Rule, Decision Comps, Impeccable Asset Producer, Input Contract, Output Contract, Review handoff, The job, Act on the receipt (+10 more)
 
 ### Community 763 - "Immich Dedupe"
 Cohesion: 0.29
 Nodes (6): Immich Dedupe, Prerequisites, Rules are configurable, Safety, Tuning tolerances, Workflow
+
+### Community 764 - "test_posting_gate_wiring.py"
+Cohesion: 0.13
+Nodes (4): ArchiveWiring, InterviewWiring, RefusedVerdictWiring, TrustBoundaryWiring
 
 ### Community 765 - "Data Access Patterns - JavaScript Code Node"
 Cohesion: 0.29
@@ -3528,21 +3599,21 @@ Nodes (6): Data Transformation, Database Operations Pattern, Pattern Structure, 
 Cohesion: 0.33
 Nodes (6): 1. Data Fetching & Storage, 2. API to API Integration, 3. Data Enrichment, 4. Monitoring & Alerting, 5. Batch Processing, Common Use Cases
 
-### Community 788 - "CesiumJS — 3D flyovers in Remotion"
-Cohesion: 0.29
-Nodes (7): Build the flight, Camera behavior, CesiumJS — 3D flyovers in Remotion, Credentials, Files, Mechanics, Modes
+### Community 788 - "Operate mode depth (and Read notes)"
+Cohesion: 0.10
+Nodes (18): Craft floor, Refuse, Verify, Constraints, Failure modes, Flow, /impeccable hooks, Routing (+10 more)
 
 ### Community 789 - "Testing & Debugging"
 Cohesion: 0.33
 Nodes (6): 1. Test with Manual Trigger, 2. Use Postman/Insomnia First, 3. Log Responses, 4. Check Execution Data, 5. Use Binary Data Properly, Testing & Debugging
 
-### Community 790 - "Core Components"
-Cohesion: 0.33
-Nodes (6): 1. Trigger, 2. HTTP Request Node, 3. Response Processing, 4. Action, 5. Error Handler, Core Components
+### Community 790 - "The Toolkit"
+Cohesion: 0.10
+Nodes (20): Animate complex properties, Assess What "Extraordinary" Means Here, For data-heavy interfaces, For functional UI, For performance-critical UI, For visual/marketing surfaces, Implement with Discipline, Interact with the device (+12 more)
 
-### Community 791 - "Checklist for API Integration"
-Cohesion: 0.33
-Nodes (6): Checklist for API Integration, Error Handling, Implementation, Performance, Planning, Security
+### Community 791 - "createLiveBrowserSessionState"
+Cohesion: 0.19
+Nodes (17): createLiveBrowserSessionState(), clearHandled(), clearScrollY(), clearSession(), isHandled(), loadSession(), markHandled(), nextCheckpointRevision() (+9 more)
 
 ### Community 792 - "Request Configuration"
 Cohesion: 0.33
@@ -3560,9 +3631,9 @@ Nodes (6): 1. Triggers, 2. Data Sources, 3. Transformation (native first), 4. Ou
 Cohesion: 0.33
 Nodes (6): 1. Webhook Data Structure, 2. Multiple Input Items, 3. Authentication Issues, 4. Node Execution Order, 5. Expression Errors, Common Gotchas
 
-### Community 796 - "Data Flow Patterns"
-Cohesion: 0.33
-Nodes (6): Branching Flow, Data Flow Patterns, Error Handler Pattern, Linear Flow, Loop Pattern, Parallel Processing
+### Community 796 - "transcribe.mjs"
+Cohesion: 0.17
+Nodes (14): launchingCliInvocation(), resolveNpxCliPath(), resolveNpxInvocation(), mergeTokensToWords(), dist, root, atomicWrite(), inputPath (+6 more)
 
 ### Community 797 - "Quick Start Examples"
 Cohesion: 0.33
@@ -3576,13 +3647,13 @@ Nodes (6): 1. Form Submissions, 2. Payment Webhooks (Stripe, PayPal), 3. Chat Pl
 Cohesion: 0.33
 Nodes (6): 1. Webhook Node (Trigger), 2. Validation (Optional but Recommended), 3. Transformation, 4. Action, 5. Response (If responseMode: "lastNode"), Core Components
 
-### Community 800 - "Checklist for Webhook Workflows"
-Cohesion: 0.33
-Nodes (6): Checklist for Webhook Workflows, Data Handling, Error Handling, Security, Setup, Testing
+### Community 800 - "resolveLiveInjectionAnchor"
+Cohesion: 0.16
+Nodes (19): buildSvelteExpressionTextMap(), buildSveltePropValuesFromLiveElement(), buildSveltePropValuesV2(), cloneWithoutElements(), collectTextNodes(), collectVisibleTexts(), cssEscapeIdent(), elementMatchesOriginalMarkup() (+11 more)
 
-### Community 801 - "Delaying, trimming"
-Cohesion: 0.08
-Nodes (20): Adding the Basic Captions element, Displaying captions alongside video content, Displaying captions in Remotion, Prerequisites, White-space preservation, Choose the timing boundary, Delaying, trimming, `durationInFrames` (+12 more)
+### Community 801 - "Editable video timelines"
+Cohesion: 0.33
+Nodes (6): Choose the cut behavior, Editable video timelines, Keep synchronized layers on one clock, Place overlays at the scope they span, Preserve the edit when restructuring, Put music segments on a shared track
 
 ### Community 806 - "/wrap-up — Oturum Kapanışı"
 Cohesion: 0.29
@@ -3616,13 +3687,13 @@ Nodes (5): 1. Always Use {{}}, 2. Use Quotes for Spaces and Special Characters, 
 Cohesion: 0.40
 Nodes (5): Arrays, Data Type Handling, Numbers, Objects, Strings
 
-### Community 814 - "Detailed Guides"
-Cohesion: 0.40
-Nodes (5): Detailed Guides, Node Discovery Tools, Templates, Data Tables & Self-Help, Validation Tools, Workflow Management
+### Community 814 - "Extract Flow"
+Cohesion: 0.10
+Nodes (15): Before you finish, Scope is sovereign, The amplification, The skeleton test, Why it reads flat, Extract Flow, Step 1: Discover the Design System, Step 2: Identify Patterns (+7 more)
 
-### Community 815 - "n8n_manage_variables (VARIABLES)"
-Cohesion: 0.40
-Nodes (5): 5 Actions, Create, List / Get, n8n_manage_variables (VARIABLES), Update / Delete
+### Community 815 - "actOnAgentTarget"
+Cohesion: 0.29
+Nodes (17): actOnAgentTarget(), agentTargetBusyReason(), agentTargetOverlayGone(), agentTargetTaken(), claimAgentTarget(), claimAndActOnAgentTarget(), declineAgentTargetBusy(), declineAgentTargetUnresolvable() (+9 more)
 
 ### Community 816 - "Common Dependency Patterns"
 Cohesion: 0.40
@@ -3640,9 +3711,9 @@ Nodes (5): Database Nodes, Execute Query, Insert, Postgres (nodes-base.postgres)
 Cohesion: 0.40
 Nodes (5): Common Node Patterns, Pattern 1: Resource/Operation Nodes, Pattern 2: HTTP-Based Nodes, Pattern 3: Database Nodes, Pattern 4: Conditional Logic Nodes
 
-### Community 820 - "get_node Detail Levels"
-Cohesion: 0.40
-Nodes (5): Decision Tree, Full Detail (Use Sparingly), get_node Detail Levels, Search Properties Mode, Standard Detail (DEFAULT - Use This!)
+### Community 820 - "onAnnotDown"
+Cohesion: 0.20
+Nodes (17): beginEditPin(), buildAnnotationsForCapture(), buildPinElement(), cancelEditingPin(), clampPlaceholderSize(), finalizeEditingPin(), initAnnotOverlay(), localCoords() (+9 more)
 
 ### Community 821 - "1. missing_required"
 Cohesion: 0.40
@@ -3680,13 +3751,13 @@ Nodes (5): 1. Use Manual Trigger for Testing, 2. Test with Different Times, 3. D
 Cohesion: 0.40
 Nodes (5): Cron Mode (Advanced), Days & Hours Mode, Interval Mode, Schedule Configuration, Timezone Gotcha (applies to all modes)
 
-### Community 830 - "Workflow Creation Checklist"
-Cohesion: 0.40
-Nodes (5): Deployment Phase, Implementation Phase, Planning Phase, Validation Phase, Workflow Creation Checklist
+### Community 830 - "carve.mjs"
+Cohesion: 0.30
+Nodes (16): attrOf(), carveSources(), decode(), DEFAULT_STRENGTH, detectTracks(), escapeAttr(), fail(), groupSourceRefusal() (+8 more)
 
-### Community 831 - "Testing Webhooks"
-Cohesion: 0.40
-Nodes (5): 1. Use Manual Trigger, 2. Use curl, 3. Use Postman/Insomnia, 4. Webhook.site, Testing Webhooks
+### Community 831 - "Generate Report"
+Cohesion: 0.12
+Nodes (15): 1. Accessibility (A11y), 2. Performance, 3. Theming, 4. Responsive Design, 5. Implementation Integrity (CRITICAL), Audit Health Score, Detailed Findings by Severity, Diagnostic Scan (+7 more)
 
 ### Community 834 - "_quantity_range"
 Cohesion: 0.33
@@ -3696,9 +3767,9 @@ Nodes (3): _bare_number(), _currency_amount(), _quantity_range()
 Cohesion: 0.33
 Nodes (5): Common shapes, Immich SD Card Sync, Prerequisites, Safety, Workflow
 
-### Community 836 - "Moving Map Render Stability"
-Cohesion: 0.33
-Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+### Community 836 - "Handle `generate`"
+Cohesion: 0.12
+Nodes (16): 1. Read the screenshot (if present), 2. Wrap the element, 3. Load the action's reference, 4. Plan three variants: identity first, then mode, then axes, 5. Apply the freeform prompt (if present), 6. Deliver variants, 7. Parameters (composition-sized, 0-4 per variant), 8. Signal done (+8 more)
 
 ### Community 837 - "Quick Start"
 Cohesion: 0.50
@@ -3732,13 +3803,13 @@ Nodes (4): Common Error Messages, Debugging Expressions, Runtime errors don't fa
 Cohesion: 0.50
 Nodes (4): Example 1: Webhook to Slack, Example 2: HTTP Request to Email, Example 3: Format Timestamp, Working Examples
 
-### Community 845 - "Common Patterns from Telemetry"
-Cohesion: 0.50
-Nodes (4): Common Patterns from Telemetry, Pattern 1: Edit → Validate (7,841 occurrences), Pattern 2: Validate → Fix (7,266 occurrences), Pattern 3: Iterative Building (31,464 occurrences)
+### Community 845 - "new-work-world.md"
+Cohesion: 0.13
+Nodes (11): Comps, Directions, Operate, Comps, Directions, Persuade and Experience, Comps, Directions (+3 more)
 
-### Community 846 - "n8n_executions (EXECUTION MANAGEMENT)"
-Cohesion: 0.50
-Nodes (4): Delete Execution, Get Execution Details, List Executions, n8n_executions (EXECUTION MANAGEMENT)
+### Community 846 - "New visual work"
+Cohesion: 0.14
+Nodes (14): 1. Decide what is already true, 2. Ask what will change the work, 3. Choose the right amount of invention, 4. Commit the world, 5. Record the decision, 6. Build with full commitment, 7. Inspect and finish, Both paths (+6 more)
 
 ### Community 847 - "Advanced Patterns"
 Cohesion: 0.50
@@ -3772,13 +3843,13 @@ Nodes (4): Error Handling, Pattern 1: Check Rows Affected, Pattern 2: Constraint
 Cohesion: 0.50
 Nodes (4): Pattern 1: BEGIN/COMMIT/ROLLBACK, Pattern 2: Atomic Operations, Pattern 3: Error Rollback, Transaction Handling
 
-### Community 855 - "Moving Map Render Stability"
-Cohesion: 0.33
-Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+### Community 855 - "new-work-comp.md"
+Cohesion: 0.14
+Nodes (11): Comp-led: the comp is a measured contract, New visual work: the comp-led build, Containment, Painted material, Region map, What varies independently, After approval: the comp becomes a spec, Generate three compositional options (+3 more)
 
-### Community 856 - "Rate Limiting"
-Cohesion: 0.50
-Nodes (4): Pattern 1: Wait Between Requests, Pattern 2: Retries and Backoff, Pattern 3: Respect Rate Limit Headers, Rate Limiting
+### Community 856 - "optimize.md"
+Cohesion: 0.14
+Nodes (13): Animation Performance, Assess Performance Issues, Core Web Vitals Optimization, Cumulative Layout Shift (CLS < 0.1), Interaction to Next Paint (INP < 200ms), Largest Contentful Paint (LCP < 2.5s), Loading Performance, Network Optimization (+5 more)
 
 ### Community 857 - "Timezone Considerations"
 Cohesion: 0.50
@@ -3792,9 +3863,17 @@ Nodes (5): [1.3.0] - 2026-08-03, Added, Changed, Fixed, Security & privacy
 Cohesion: 0.50
 Nodes (4): 1. Header or Basic Auth (shared secret), 2. Signature Verification (HMAC), 3. IP Allowlist, Authentication & Security
 
-### Community 860 - "Error Handling"
-Cohesion: 0.50
-Nodes (4): Error Handling, Pattern 1: Try-Catch with Error Trigger, Pattern 2: Validation Early Exit, Pattern 3: Continue On Fail
+### Community 860 - "scheduleAcceptCleanup"
+Cohesion: 0.23
+Nodes (14): acceptedDomAlreadyClean(), clearHandledWrapperReloadStamp(), commitAcceptedVariantToDom(), deferredRecoverySuperseded(), ensureAcceptedDomClean(), findAcceptedRuntimeWrappers(), handledWrapperReloadKey(), reloadAfterMissingAcceptedDom() (+6 more)
+
+### Community 861 - "k"
+Cohesion: 0.21
+Nodes (14): ae(), dt(), er(), fe(), ft(), jt(), k(), Kt() (+6 more)
+
+### Community 862 - "critique.md"
+Cohesion: 0.15
+Nodes (12): Action Summary, Ask the User, Assessment A: Design Review, Assessment B: Detector + Browser Evidence, Assessment Orchestration, Deliver the Report, Hard Invariants, Persist the Snapshot (+4 more)
 
 ### Community 864 - "Return Format"
 Cohesion: 0.67
@@ -3848,33 +3927,177 @@ Nodes (4): Error Handling, Pattern 1: Error Trigger Workflow, Pattern 2: Retry w
 Cohesion: 0.50
 Nodes (4): Monitoring & Logging, Pattern 1: Execution Log Table, Pattern 2: Metrics Collection, Pattern 3: Summary Notifications
 
-### Community 879 - "Performance Considerations"
-Cohesion: 0.50
-Nodes (4): High Volume, Large Payloads, Performance Considerations, Retries
+### Community 879 - "yt-script/hookscore.py"
+Cohesion: 0.24
+Nodes (9): band(), brevity(), classify(), curiosity(), main(), report(), score(), specificity() (+1 more)
 
-### Community 880 - "Video matting"
+### Community 880 - "Simplify the Design"
+Cohesion: 0.17
+Nodes (11): Assess Current State, Code Simplification, Content Simplification, Document Removed Complexity, Information Architecture, Interaction Simplification, Layout Simplification, Plan Simplification (+3 more)
+
+### Community 882 - "Hardening Dimensions"
+Cohesion: 0.17
+Nodes (11): Accessibility Resilience, Assess Hardening Needs, Edge Cases & Boundary Conditions, Error Handling, Hardening Dimensions, Input Validation & Sanitization, Internationalization (i18n), Performance Resilience (+3 more)
+
+### Community 884 - "clarify.md"
+Cohesion: 0.18
+Nodes (10): Actions and navigation, Audit the language, Errors and permissions, Forms, Help and instructional text, Loading, empty, and success states, Rewrite by function, Set the message hierarchy (+2 more)
+
+### Community 885 - "Generate Combined Critique Report"
+Cohesion: 0.18
+Nodes (11): All Findings, Design Health Score, Design Specificity Verdict, Generate Combined Critique Report, Minor Observations, Overall Impression, Persona Red Flags, Priority Issues (+3 more)
+
+### Community 886 - "Nielsen's 10 Heuristics"
+Cohesion: 0.18
+Nodes (11): 10. Help and Documentation, 1. Visibility of System Status, 2. Match Between System and Real World, 3. User Control and Freedom, 4. Consistency and Standards, 5. Error Prevention, 6. Recognition Rather Than Recall, 7. Flexibility and Efficiency of Use (+3 more)
+
+### Community 887 - "polish.md"
+Cohesion: 0.18
+Nodes (10): 1. Establish the system, 2. Gather the evidence, 3. Triage, 4. Polish the whole path, 5. Verify and finish, Color, imagery, and icons, Content and code, Flow and hierarchy (+2 more)
+
+### Community 888 - "quieter.md"
+Cohesion: 0.18
+Nodes (10): Assess Current State, Color Refinement, Composition Refinement, Motion Reduction, Plan Refinement, Refine the Design, Simplification, Verify Quality (+2 more)
+
+### Community 889 - "L"
+Cohesion: 0.20
+Nodes (10): be(), bt(), ht(), L(), me(), q(), ut(), wt() (+2 more)
+
+### Community 890 - "Cognitive Load Assessment"
+Cohesion: 0.20
+Nodes (9): Cognitive Load Assessment, Cognitive Load Checklist, Critique rubric, Extraneous Load: Bad Design, Germane Load: Learning Effort, Heuristics Scoring Guide, Intrinsic Load: The Task Itself, The Working Memory Rule (+1 more)
+
+### Community 891 - "Init flow"
+Cohesion: 0.20
+Nodes (10): Completion gate, Init flow, Step 1: Load current state, Step 2: Explore the project, Step 3: Interview for product truth, Step 4: Write PRODUCT.md, Step 5: Record workflow defaults, Step 6: Wrap up or resume (+2 more)
+
+### Community 892 - "syncEditBadgeHitProxies"
+Cohesion: 0.27
+Nodes (10): bindEditBadgeProxy(), editBadgeProxyTargets(), initEditBadge(), initEditBadgeHitProxies(), positionEditBadge(), proxyMouseEvent(), setImportantStyle(), styleEditBadgeProxy() (+2 more)
+
+### Community 893 - "Common Cognitive Load Violations"
+Cohesion: 0.22
+Nodes (9): 1. The Wall of Options, 2. The Memory Bridge, 3. The Hidden Navigation, 4. The Jargon Barrier, 5. The Visual Noise Floor, 6. The Inconsistent Pattern, 7. The Multi-Task Demand, 8. The Context Switch (+1 more)
+
+### Community 894 - "iOS platform"
+Cohesion: 0.22
+Nodes (9): Color & materials, Components & controls, iOS platform, Layout & structure, Motion, The iOS slop test, Touch targets, Typography (+1 more)
+
+### Community 895 - "Shape"
+Cohesion: 0.22
+Nodes (8): Cadence, Confirm and stop, Phase 1: Discovery interview, Phase 2: Resolve the design direction, Phase 3: Write the brief, Round 1: purpose, people, and outcome, Round 2: material, behavior, and boundaries, Shape
+
+### Community 896 - "lint_skills.py"
 Cohesion: 0.50
-Nodes (3): Compose the result, Generate the layers, Video matting
+Nodes (5): check_command(), check_settings(), check_skill(), main(), rel()
+
+### Community 897 - "Android platform"
+Cohesion: 0.25
+Nodes (8): Android platform, Color & theming, Components & motion, Layout & structure, The Android slop test, Touch targets, Typography, Verifying the build
+
+### Community 898 - "Persona-Based Design Testing"
+Cohesion: 0.25
+Nodes (8): 1. Impatient Power User: "Alex", 2. Confused First-Timer: "Jordan", 3. Accessibility-Dependent User: "Sam", 4. Deliberate Stress Tester: "Riley", 5. Distracted Mobile User: "Casey", Persona-Based Design Testing, Project-Specific Personas, Selecting Personas
+
+### Community 899 - "Impeccable Finish Reviewer"
+Cohesion: 0.29
+Nodes (6): Checks, in order, Disposition, Impeccable Finish Reviewer, Input Contract, Output Contract, Verdict Pass
+
+### Community 900 - "Impeccable Manual Edit Applier"
+Cohesion: 0.29
+Nodes (6): Checks, Entry Atomicity, Impeccable Manual Edit Applier, Input Contract, Output Contract, Workflow
+
+### Community 901 - "Generate Report"
+Cohesion: 0.29
+Nodes (7): Audit Health Score, Detailed Findings by Severity, Executive Summary, Generate Report, Patterns & Systemic Issues, Platform Conformance Verdict, Positive Findings
+
+### Community 902 - "Impeccable Finish Reviewer"
+Cohesion: 0.29
+Nodes (6): Checks, in order, Disposition, Impeccable Finish Reviewer, Input Contract, Output Contract, Verdict Pass
+
+### Community 903 - "Impeccable Manual Edit Applier"
+Cohesion: 0.29
+Nodes (6): Checks, Entry Atomicity, Impeccable Manual Edit Applier, Input Contract, Output Contract, Workflow
+
+### Community 904 - "live-browser-ignores.js"
+Cohesion: 0.52
+Nodes (6): globToRegex(), matchesScope(), normalizeIgnoreRule(), normalizeIgnoreValue(), pageCandidates(), resolveDetectIgnores()
+
+### Community 905 - "remotion-best-practices/remotion-maps/REFERENCE.md"
+Cohesion: 0.29
+Nodes (3): Build, Overlays and Interactivity, Static map
+
+### Community 906 - "CesiumJS — 3D flyovers in Remotion"
+Cohesion: 0.29
+Nodes (7): Build the flight, Camera behavior, CesiumJS — 3D flyovers in Remotion, Credentials, Files, Mechanics, Modes
+
+### Community 907 - "Impeccable Motion Reviewer"
+Cohesion: 0.33
+Nodes (5): Checks, in order, Impeccable Motion Reviewer, Input Contract, Output Contract, Verdict Pass
+
+### Community 908 - "Diagnostic Scan"
+Cohesion: 0.33
+Nodes (6): 1. Accessibility (VoiceOver / TalkBack), 2. Performance, 3. Appearance & Theming, 4. Platform Conformance (CRITICAL), 5. Adaptivity, Diagnostic Scan
+
+### Community 909 - "Authentication Methods"
+Cohesion: 0.33
+Nodes (6): 1. None (Public APIs), 2. Bearer Token (Most Common), 3. API Key (Header or Query), 4. Basic Auth, 5. OAuth2, Authentication Methods
+
+### Community 910 - "Remotion Maps"
+Cohesion: 0.33
+Nodes (6): [CesiumJS](techniques/cesium/TECHNIQUE.md), [Mapbox](techniques/mapbox/TECHNIQUE.md), [MapLibre](techniques/maplibre/TECHNIQUE.md), [MapTiler](techniques/maptiler/TECHNIQUE.md), Remotion Maps, [Static map](techniques/static-map/TECHNIQUE.md)
+
+### Community 911 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 912 - "Moving Map Render Stability"
+Cohesion: 0.33
+Nodes (5): Moving Map Render Stability, Plate sizing and sharpness, Required pattern: fixed map plate, Symptom and cause, Verification
+
+### Community 913 - "Impeccable Documenter"
+Cohesion: 0.40
+Nodes (4): Impeccable Documenter, Input Contract, Output Contract, Workflow
+
+### Community 914 - "Adaptation Strategies"
+Cohesion: 0.40
+Nodes (5): Adaptation Strategies, Orientation & foldables, Phone → Tablet (iPad / large screens), Platform → platform (iOS ↔ Android), Web → native (porting a website or web app)
+
+### Community 915 - "/impeccable foundations"
+Cohesion: 0.40
+Nodes (4): /impeccable foundations, What "done" means, With an id: fix that one item, Without an argument: the roadmap
+
+### Community 916 - "Tool Selection Guide"
+Cohesion: 0.40
+Nodes (5): Critical: Node JSON Hygiene When Creating Workflows, Finding the Right Node, Managing Workflows, Tool Selection Guide, Validating Configuration
+
+### Community 917 - "Scoring the report"
+Cohesion: 0.50
+Nodes (4): Issue Severity (P0–P3), Reference Material, Score Summary, Scoring the report
+
+### Community 918 - "remotion-best-practices/remotion-markup/images.md"
+Cohesion: 0.50
+Nodes (3): Dynamic image paths, Getting image dimensions, Sizing and positioning
 
 ## Knowledge Gaps
 - **6 isolated node(s):** `BLENDERMCP_NO_UPDATE_CHECK`, `DISABLE_TELEMETRY`, `BLENDERMCP_NO_UPDATE_CHECK`, `DISABLE_TELEMETRY`, `npx` (+1 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7400 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **144 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7860 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **138 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `scale()` connect `detect.py` to `Color correction`, `Measuring DOM nodes in Remotion`, `remotion-markup/SKILL.md`, `remotion-markup/REFERENCE.md`, `Color correction`?**
-  _High betweenness centrality (0.052) - this node is a cross-community bridge._
+- **Why does `scale()` connect `re` to `Color correction`, `Measuring DOM nodes in Remotion`, `remotion-markup/SKILL.md`, `remotion-markup/REFERENCE.md`, `Color correction`?**
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
 - **What connects `BLENDERMCP_NO_UPDATE_CHECK`, `DISABLE_TELEMETRY`, `BLENDERMCP_NO_UPDATE_CHECK` to the rest of the system?**
   _6 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `sys` be split into smaller, more focused modules?**
-  _Cohesion score 0.03250620347394541 - nodes in this community are weakly interconnected._
-- **Why does `Available effects` connect `Color correction` to `detect.py`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
+  _Cohesion score 0.0390991554582421 - nodes in this community are weakly interconnected._
+- **Why does `frame()` connect `ref_node_fs` to `live-browser.js`?**
+  _High betweenness centrality (0.010) - this node is a cross-community bridge._
 - **Should `Table of contents` be split into smaller, more focused modules?**
   _Cohesion score 0.013986013986013986 - nodes in this community are weakly interconnected._
-- **Why does `Measuring DOM nodes in Remotion` connect `remotion-markup/REFERENCE.md` to `detect.py`?**
-  _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **Should `Table of contents` be split into smaller, more focused modules?**
   _Cohesion score 0.018518518518518517 - nodes in this community are weakly interconnected._
+- **Should `ref_node_fs` be split into smaller, more focused modules?**
+  _Cohesion score 0.042710153368278006 - nodes in this community are weakly interconnected._
